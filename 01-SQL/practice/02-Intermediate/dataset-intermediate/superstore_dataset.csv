@@ -1,0 +1,1201 @@
+OrderID,OrderDate,CustomerID,CustomerName,Segment,ProductName,Category,SubCategory,Region,State,Quantity,UnitPrice,Discount,Sales,Profit,ShipMode
+SS-00001,2024-05-13,C-0071,Kabir Kumar,Corporate,Monitor,Technology,Accessories,North,Haryana,3,11694.98,0.02,34383.24,9058.86,Second Class
+SS-00002,2024-04-24,C-0144,Aanya Singh,Home Office,Pen Pack,Office Supplies,Writing,South,Tamil Nadu,7,212.98,0.02,1461.04,427.28,Standard
+SS-00003,2025-07-31,C-0089,Aditya Joshi,Consumer,Phone,Technology,Phones,West,Maharashtra,8,28870.15,0.02,226341.98,37970.62,Same Day
+SS-00004,2025-07-31,C-0048,Aditya Joshi,Consumer,Backpack,Office Supplies,Accessories,North,Haryana,11,1709.12,0.0,18800.32,7522.24,Second Class
+SS-00005,2025-09-04,C-0007,Neha Bansal,Home Office,Headphones,Technology,Accessories,East,Bihar,8,3999.09,0.02,31352.87,14824.87,Second Class
+SS-00006,2024-03-01,C-0145,Ishaan Rao,Home Office,Desk,Furniture,Tables,Central,Madhya Pradesh,11,7342.36,0.05,76727.66,34091.77,Standard
+SS-00007,2025-04-01,C-0071,Ira Nair,Consumer,Monitor,Technology,Accessories,West,Rajasthan,7,11631.03,0.0,81417.21,31586.87,Second Class
+SS-00008,2024-06-25,C-0104,Neha Sharma,Home Office,Headphones,Technology,Accessories,South,Karnataka,6,6536.63,0.0,39219.78,16465.14,Same Day
+SS-00009,2024-04-23,C-0142,Arjun Patel,Home Office,Folder,Office Supplies,Storage,West,Maharashtra,2,218.76,0.15,371.89,65.13,Standard
+SS-00010,2024-03-09,C-0110,Aanya Das,Consumer,Folder,Office Supplies,Storage,East,Assam,2,167.51,0.25,251.26,21.5,Same Day
+SS-00011,2024-01-22,C-0039,Aanya Roy,Corporate,Monitor,Technology,Accessories,Central,Chhattisgarh,11,13953.49,0.0,153488.39,75380.69,Second Class
+SS-00012,2025-09-25,C-0104,Ira Roy,Consumer,Folder,Office Supplies,Storage,North,Haryana,7,227.35,0.15,1352.73,366.29,Same Day
+SS-00013,2025-10-07,C-0019,Kabir Sharma,Consumer,Laptop,Technology,Computers,North,Uttar Pradesh,11,66552.14,0.1,658866.19,104403.93,Standard
+SS-00014,2024-10-11,C-0151,Sanya Das,Home Office,Laptop,Technology,Computers,North,Delhi,8,67377.05,0.0,539016.4,173857.6,First Class
+SS-00015,2025-04-11,C-0009,Neha Das,Corporate,Desk,Furniture,Tables,South,Kerala,12,16531.49,0.15,168621.2,45753.08,Standard
+SS-00016,2025-12-19,C-0037,Diya Patel,Corporate,Backpack,Office Supplies,Accessories,South,Tamil Nadu,1,2977.56,0.15,2530.93,931.23,Same Day
+SS-00017,2025-07-27,C-0044,Aditya Mishra,Corporate,Chair,Furniture,Chairs,West,Goa,2,11496.99,0.02,22534.1,3839.8,Second Class
+SS-00018,2024-05-04,C-0126,Vihaan Bansal,Home Office,Backpack,Office Supplies,Accessories,East,Odisha,5,2460.07,0.25,9225.26,2942.96,Second Class
+SS-00019,2024-01-17,C-0157,Diya Verma,Home Office,Pen Pack,Office Supplies,Writing,East,Assam,12,167.62,0.02,1971.21,722.97,Same Day
+SS-00020,2024-05-05,C-0115,Vihaan Sharma,Home Office,Headphones,Technology,Accessories,West,Rajasthan,11,6674.13,0.2,58732.34,15520.05,Same Day
+SS-00021,2025-11-07,C-0147,Aarav Khanna,Home Office,Keyboard,Technology,Accessories,North,Delhi,4,2580.38,0.15,8773.29,3713.65,Standard
+SS-00022,2024-12-28,C-0029,Ishaan Das,Corporate,Notebook,Office Supplies,Paper,West,Gujarat,12,120.24,0.0,1442.88,356.88,Second Class
+SS-00023,2024-09-27,C-0076,Reyansh Mehta,Corporate,Phone,Technology,Phones,East,Odisha,12,12955.86,0.1,139923.29,14221.37,Second Class
+SS-00024,2024-04-12,C-0078,Rohan Sharma,Consumer,Phone,Technology,Phones,North,Haryana,5,44160.82,0.15,187683.48,11951.98,Second Class
+SS-00025,2025-04-27,C-0151,Tara Choudhary,Corporate,Backpack,Office Supplies,Accessories,South,Karnataka,7,2900.22,0.15,17256.31,2971.76,Second Class
+SS-00026,2024-12-22,C-0075,Reyansh Bansal,Corporate,Monitor,Technology,Accessories,Central,Madhya Pradesh,9,11944.25,0.2,85998.6,28848.96,Standard
+SS-00027,2024-12-09,C-0044,Ananya Jain,Consumer,Chair,Furniture,Chairs,Central,Chhattisgarh,8,9233.19,0.25,55399.14,17252.5,Same Day
+SS-00028,2025-10-27,C-0036,Kavya Saxena,Consumer,Backpack,Office Supplies,Accessories,West,Gujarat,7,1789.15,0.05,11897.85,4389.93,First Class
+SS-00029,2024-07-10,C-0154,Kavya Khanna,Consumer,Folder,Office Supplies,Storage,Central,Madhya Pradesh,12,307.55,0.25,2767.95,424.47,Second Class
+SS-00030,2025-09-18,C-0052,Ananya Malhotra,Corporate,Desk,Furniture,Tables,East,Assam,1,7601.27,0.05,7221.21,2806.29,Standard
+SS-00031,2025-11-05,C-0017,Diya Rao,Home Office,Phone,Technology,Phones,West,Rajasthan,2,41333.09,0.02,81012.86,15474.3,First Class
+SS-00032,2024-04-03,C-0179,Reyansh Nair,Corporate,Headphones,Technology,Accessories,South,Karnataka,7,4650.63,0.0,32554.41,5864.32,First Class
+SS-00033,2024-08-18,C-0036,Ishaan Kapoor,Home Office,Chair,Furniture,Chairs,South,Kerala,4,11830.3,0.05,44955.14,7030.18,Standard
+SS-00034,2025-01-12,C-0044,Kabir Rao,Home Office,Backpack,Office Supplies,Accessories,Central,Madhya Pradesh,6,2661.59,0.1,14372.59,3931.99,First Class
+SS-00035,2024-07-18,C-0043,Sanya Das,Corporate,Notebook,Office Supplies,Paper,East,Bihar,10,66.05,0.2,528.4,-9.6,Same Day
+SS-00036,2025-10-18,C-0029,Priya Bansal,Corporate,Folder,Office Supplies,Storage,Central,Madhya Pradesh,3,226.6,0.15,577.83,53.85,Same Day
+SS-00037,2025-05-17,C-0018,Dev Sharma,Corporate,Phone,Technology,Phones,East,Assam,2,44375.2,0.1,79875.36,18289.1,Second Class
+SS-00038,2024-10-18,C-0006,Sanya Khanna,Consumer,Backpack,Office Supplies,Accessories,South,Kerala,2,1077.75,0.25,1616.62,105.22,First Class
+SS-00039,2025-02-20,C-0049,Dev Nair,Home Office,Monitor,Technology,Accessories,South,Kerala,1,16085.11,0.1,14476.6,2275.37,Second Class
+SS-00040,2025-10-31,C-0020,Aditya Khanna,Consumer,Notebook,Office Supplies,Paper,East,Bihar,5,154.14,0.05,732.16,162.56,Standard
+SS-00041,2025-04-01,C-0111,Diya Roy,Corporate,Pen Pack,Office Supplies,Writing,West,Rajasthan,6,188.62,0.05,1075.13,503.15,Same Day
+SS-00042,2025-05-18,C-0158,Dev Choudhary,Home Office,Stapler,Office Supplies,Tools,Central,Madhya Pradesh,3,229.94,0.2,551.86,117.22,Second Class
+SS-00043,2024-12-08,C-0108,Ira Kumar,Consumer,Pen Pack,Office Supplies,Writing,Central,Madhya Pradesh,3,311.6,0.2,747.84,15.75,Same Day
+SS-00044,2025-09-13,C-0126,Rohan Patel,Home Office,Desk,Furniture,Tables,Central,Chhattisgarh,3,12781.1,0.0,38343.3,12973.89,First Class
+SS-00045,2025-09-03,C-0130,Aarav Saxena,Consumer,Keyboard,Technology,Accessories,East,Odisha,3,1454.68,0.2,3491.23,1393.54,Standard
+SS-00046,2024-05-14,C-0144,Yash Jain,Corporate,Laptop,Technology,Computers,North,Delhi,3,59397.91,0.1,160374.36,44590.86,Standard
+SS-00047,2024-08-07,C-0179,Vihaan Patel,Home Office,Keyboard,Technology,Accessories,Central,Madhya Pradesh,6,3493.84,0.0,20963.04,10428.42,First Class
+SS-00048,2025-09-25,C-0043,Diya Mehta,Corporate,Monitor,Technology,Accessories,East,Assam,8,11716.48,0.25,70298.88,23671.84,First Class
+SS-00049,2024-01-13,C-0043,Ishaan Saxena,Home Office,Keyboard,Technology,Accessories,Central,Chhattisgarh,7,3822.09,0.15,22741.44,9557.36,Second Class
+SS-00050,2025-10-20,C-0015,Aditya Saxena,Consumer,Printer,Technology,Machines,East,Bihar,12,8698.42,0.2,83504.83,4175.11,First Class
+SS-00051,2025-04-11,C-0060,Ananya Sharma,Home Office,Stapler,Office Supplies,Tools,South,Tamil Nadu,11,565.81,0.1,5601.52,1249.48,Same Day
+SS-00052,2024-06-14,C-0096,Arjun Gupta,Corporate,Printer,Technology,Machines,North,Haryana,6,14527.56,0.05,82807.09,33507.61,First Class
+SS-00053,2025-02-05,C-0169,Aditya Choudhary,Home Office,Bookcase,Furniture,Storage,South,Telangana,7,5461.05,0.25,28670.51,-1649.71,Second Class
+SS-00054,2025-05-09,C-0004,Reyansh Das,Home Office,Chair,Furniture,Chairs,West,Gujarat,7,5819.17,0.2,32587.35,11178.34,First Class
+SS-00055,2025-12-15,C-0160,Rohan Singh,Consumer,Backpack,Office Supplies,Accessories,North,Punjab,9,2047.53,0.02,18059.21,6016.58,Standard
+SS-00056,2024-04-09,C-0056,Ishaan Kapoor,Corporate,Monitor,Technology,Accessories,North,Haryana,10,11287.07,0.15,95940.1,39319.79,First Class
+SS-00057,2024-01-13,C-0015,Dev Saxena,Corporate,Headphones,Technology,Accessories,West,Goa,11,2253.12,0.15,21066.67,1861.88,Same Day
+SS-00058,2024-11-06,C-0115,Reyansh Malhotra,Consumer,Backpack,Office Supplies,Accessories,South,Telangana,7,745.52,0.0,5218.64,2389.17,Same Day
+SS-00059,2024-04-30,C-0012,Kavya Mehta,Home Office,Laptop,Technology,Computers,Central,Chhattisgarh,4,63791.49,0.02,250062.64,94861.84,Second Class
+SS-00060,2024-03-03,C-0161,Rohan Das,Home Office,Phone,Technology,Phones,West,Gujarat,2,35736.22,0.15,60751.57,22119.59,Standard
+SS-00061,2024-06-04,C-0046,Ira Mehta,Corporate,Phone,Technology,Phones,Central,Madhya Pradesh,1,21498.11,0.1,19348.3,6520.66,Second Class
+SS-00062,2025-10-31,C-0081,Rohan Kumar,Corporate,Backpack,Office Supplies,Accessories,South,Tamil Nadu,7,2966.21,0.0,20763.47,4424.14,First Class
+SS-00063,2025-07-07,C-0031,Aarav Nair,Home Office,Printer,Technology,Machines,Central,Chhattisgarh,1,6423.51,0.2,5138.81,1470.67,Standard
+SS-00064,2025-02-09,C-0052,Aanya Choudhary,Corporate,Bookcase,Furniture,Storage,East,Odisha,6,12596.37,0.1,68020.4,13103.84,Same Day
+SS-00065,2025-04-16,C-0015,Rohan Bansal,Consumer,Chair,Furniture,Chairs,East,Bihar,8,11598.36,0.25,69590.16,20100.72,Standard
+SS-00066,2024-07-30,C-0139,Rohan Das,Corporate,Notebook,Office Supplies,Paper,West,Goa,8,158.36,0.05,1203.54,229.06,First Class
+SS-00067,2025-05-10,C-0001,Diya Khanna,Corporate,Notebook,Office Supplies,Paper,North,Delhi,4,196.82,0.0,787.28,249.8,Second Class
+SS-00068,2024-06-09,C-0027,Vihaan Roy,Home Office,Stapler,Office Supplies,Tools,South,Kerala,10,444.89,0.1,4004.01,1608.91,Same Day
+SS-00069,2025-10-04,C-0018,Dev Nair,Consumer,Desk,Furniture,Tables,North,Delhi,1,10483.97,0.02,10274.29,3105.87,First Class
+SS-00070,2025-01-25,C-0106,Aanya Nair,Corporate,Headphones,Technology,Accessories,South,Kerala,8,3292.52,0.15,22389.14,3927.06,First Class
+SS-00071,2025-09-10,C-0150,Aditya Jain,Consumer,Folder,Office Supplies,Storage,East,Bihar,7,261.22,0.1,1645.69,155.53,Second Class
+SS-00072,2024-06-10,C-0025,Ananya Rao,Home Office,Notebook,Office Supplies,Paper,Central,Chhattisgarh,4,107.24,0.25,321.72,36.32,Standard
+SS-00073,2024-10-26,C-0147,Meera Saxena,Home Office,Printer,Technology,Machines,Central,Chhattisgarh,5,10505.22,0.2,42020.88,13930.43,Standard
+SS-00074,2025-10-16,C-0133,Priya Verma,Consumer,Stapler,Office Supplies,Tools,South,Telangana,4,565.11,0.1,2034.4,252.2,Second Class
+SS-00075,2025-11-29,C-0077,Aanya Kumar,Home Office,Backpack,Office Supplies,Accessories,West,Maharashtra,10,1536.12,0.1,13825.08,6176.98,Standard
+SS-00076,2025-11-19,C-0038,Kabir Rao,Home Office,Pen Pack,Office Supplies,Writing,West,Gujarat,6,180.22,0.15,919.12,260.44,Second Class
+SS-00077,2024-04-24,C-0159,Kabir Verma,Corporate,Stapler,Office Supplies,Tools,East,Assam,3,260.56,0.0,781.68,217.53,First Class
+SS-00078,2024-07-26,C-0060,Dev Saxena,Corporate,Phone,Technology,Phones,South,Tamil Nadu,7,43367.23,0.0,303570.61,96008.43,Second Class
+SS-00079,2024-06-12,C-0086,Dev Bansal,Home Office,Phone,Technology,Phones,South,Kerala,6,13661.2,0.05,77868.84,16067.04,Standard
+SS-00080,2025-04-30,C-0034,Meera Saxena,Corporate,Pen Pack,Office Supplies,Writing,South,Kerala,1,405.29,0.1,364.76,87.18,First Class
+SS-00081,2024-10-20,C-0164,Aditya Jain,Home Office,Keyboard,Technology,Accessories,South,Tamil Nadu,8,2149.74,0.15,14618.23,5114.79,Same Day
+SS-00082,2025-09-08,C-0041,Meera Kapoor,Consumer,Printer,Technology,Machines,North,Uttar Pradesh,8,6837.1,0.15,46492.28,19933.56,Same Day
+SS-00083,2024-09-06,C-0017,Meera Das,Corporate,Notebook,Office Supplies,Paper,North,Punjab,9,112.49,0.1,911.17,145.36,First Class
+SS-00084,2025-11-03,C-0047,Aarav Rao,Corporate,Backpack,Office Supplies,Accessories,South,Telangana,2,2089.07,0.02,4094.58,1652.98,First Class
+SS-00085,2025-06-16,C-0142,Priya Mehta,Corporate,Bookcase,Furniture,Storage,North,Uttar Pradesh,12,8609.38,0.02,101246.31,21893.19,Standard
+SS-00086,2025-07-06,C-0066,Aarav Jain,Consumer,Pen Pack,Office Supplies,Writing,South,Karnataka,4,392.24,0.25,1176.72,221.12,First Class
+SS-00087,2024-06-19,C-0068,Dev Rao,Home Office,Notebook,Office Supplies,Paper,North,Delhi,10,183.06,0.25,1372.95,69.85,Same Day
+SS-00088,2025-11-04,C-0149,Sanya Bansal,Consumer,Backpack,Office Supplies,Accessories,East,Bihar,9,2078.42,0.02,18331.66,8949.25,Same Day
+SS-00089,2024-03-20,C-0053,Aanya Choudhary,Home Office,Printer,Technology,Machines,East,West Bengal,4,10452.66,0.1,37629.58,14729.94,Standard
+SS-00090,2024-09-09,C-0092,Priya Nair,Consumer,Chair,Furniture,Chairs,East,Bihar,4,11643.06,0.02,45640.8,22683.12,First Class
+SS-00091,2025-01-09,C-0069,Kavya Sharma,Corporate,Stapler,Office Supplies,Tools,West,Goa,11,329.0,0.25,2714.25,-249.48,Second Class
+SS-00092,2025-03-28,C-0136,Aarav Jain,Corporate,Stapler,Office Supplies,Tools,Central,Chhattisgarh,8,540.6,0.15,3676.08,1093.2,First Class
+SS-00093,2024-09-16,C-0110,Aanya Rao,Corporate,Pen Pack,Office Supplies,Writing,West,Rajasthan,12,399.03,0.25,3591.27,54.27,Standard
+SS-00094,2025-03-26,C-0171,Diya Jain,Consumer,Chair,Furniture,Chairs,Central,Madhya Pradesh,4,4310.73,0.1,15518.63,2453.71,First Class
+SS-00095,2024-06-06,C-0014,Sanya Malhotra,Corporate,Laptop,Technology,Computers,North,Delhi,10,74933.92,0.15,636938.32,69348.62,Standard
+SS-00096,2024-05-28,C-0014,Ira Sharma,Home Office,Pen Pack,Office Supplies,Writing,East,Bihar,12,132.71,0.02,1560.67,460.15,First Class
+SS-00097,2024-07-13,C-0082,Kabir Gupta,Home Office,Printer,Technology,Machines,Central,Madhya Pradesh,6,7513.45,0.05,42826.66,13571.75,First Class
+SS-00098,2024-01-02,C-0118,Ishaan Gupta,Consumer,Monitor,Technology,Accessories,North,Haryana,7,15361.31,0.0,107529.17,32420.78,Second Class
+SS-00099,2024-01-29,C-0002,Aanya Sharma,Home Office,Backpack,Office Supplies,Accessories,North,Delhi,5,1656.99,0.05,7870.7,3022.65,First Class
+SS-00100,2024-12-12,C-0175,Aditya Kapoor,Corporate,Stapler,Office Supplies,Tools,West,Goa,11,686.22,0.05,7171.0,2822.7,First Class
+SS-00101,2024-09-14,C-0155,Ananya Malhotra,Corporate,Headphones,Technology,Accessories,West,Goa,11,3600.54,0.0,39605.94,14045.68,Second Class
+SS-00102,2025-02-25,C-0165,Kavya Sharma,Home Office,Headphones,Technology,Accessories,South,Telangana,10,4224.07,0.2,33792.56,5265.66,Second Class
+SS-00103,2025-06-25,C-0151,Kabir Singh,Consumer,Headphones,Technology,Accessories,North,Delhi,6,2729.83,0.0,16378.98,6834.84,Same Day
+SS-00104,2025-12-20,C-0148,Reyansh Verma,Home Office,Desk,Furniture,Tables,North,Haryana,5,13453.24,0.2,53812.96,6413.91,Same Day
+SS-00105,2024-04-08,C-0113,Kavya Verma,Consumer,Folder,Office Supplies,Storage,South,Karnataka,8,118.56,0.0,948.48,450.16,First Class
+SS-00106,2024-05-06,C-0038,Reyansh Das,Corporate,Phone,Technology,Phones,West,Goa,1,39161.79,0.25,29371.34,1378.65,Second Class
+SS-00107,2025-03-29,C-0176,Ananya Das,Corporate,Desk,Furniture,Tables,North,Delhi,10,7002.39,0.2,56019.12,20908.12,Same Day
+SS-00108,2025-01-03,C-0045,Meera Mehta,Corporate,Monitor,Technology,Accessories,West,Rajasthan,5,11116.32,0.2,44465.28,2982.13,Second Class
+SS-00109,2025-12-14,C-0128,Ananya Gupta,Home Office,Headphones,Technology,Accessories,East,Assam,1,3324.32,0.25,2493.24,270.2,Second Class
+SS-00110,2025-06-03,C-0066,Diya Kapoor,Corporate,Stapler,Office Supplies,Tools,North,Punjab,10,335.83,0.02,3291.13,991.73,Same Day
+SS-00111,2025-03-29,C-0111,Aarav Rao,Home Office,Pen Pack,Office Supplies,Writing,West,Maharashtra,2,293.79,0.0,587.58,163.86,Same Day
+SS-00112,2024-12-22,C-0084,Sanya Verma,Corporate,Phone,Technology,Phones,North,Punjab,9,40201.55,0.1,325632.55,98947.58,First Class
+SS-00113,2024-08-06,C-0014,Kavya Choudhary,Consumer,Headphones,Technology,Accessories,North,Punjab,5,5770.7,0.25,21640.12,5571.47,Second Class
+SS-00114,2024-06-05,C-0061,Meera Saxena,Consumer,Headphones,Technology,Accessories,South,Karnataka,12,5381.3,0.0,64575.6,21360.96,Standard
+SS-00115,2025-08-07,C-0077,Vihaan Kumar,Corporate,Phone,Technology,Phones,North,Uttar Pradesh,9,15384.62,0.0,138461.58,32331.51,Same Day
+SS-00116,2024-07-09,C-0167,Dev Nair,Home Office,Printer,Technology,Machines,North,Haryana,1,6091.19,0.15,5177.51,1545.48,First Class
+SS-00117,2025-05-29,C-0014,Ishaan Rao,Consumer,Headphones,Technology,Accessories,West,Goa,9,4869.71,0.15,37253.28,8011.92,Second Class
+SS-00118,2024-04-09,C-0105,Reyansh Kapoor,Home Office,Phone,Technology,Phones,East,Bihar,1,15435.54,0.02,15126.83,7179.01,Standard
+SS-00119,2024-05-09,C-0139,Ira Nair,Home Office,Keyboard,Technology,Accessories,South,Tamil Nadu,7,2592.33,0.25,13609.73,2894.34,Same Day
+SS-00120,2025-07-18,C-0148,Ishaan Kapoor,Consumer,Monitor,Technology,Accessories,North,Delhi,8,13059.99,0.15,88807.93,34265.61,Same Day
+SS-00121,2025-12-13,C-0096,Neha Joshi,Consumer,Desk,Furniture,Tables,West,Rajasthan,6,16024.48,0.2,76917.5,2603.24,First Class
+SS-00122,2025-05-16,C-0091,Kavya Choudhary,Consumer,Desk,Furniture,Tables,East,Bihar,6,15352.05,0.1,82901.07,22005.99,Same Day
+SS-00123,2024-02-25,C-0086,Diya Sharma,Consumer,Desk,Furniture,Tables,North,Uttar Pradesh,8,10662.14,0.15,72502.55,19103.11,First Class
+SS-00124,2025-12-04,C-0032,Aarav Nair,Consumer,Keyboard,Technology,Accessories,South,Karnataka,2,2066.36,0.15,3512.81,1053.11,Second Class
+SS-00125,2025-03-13,C-0024,Neha Patel,Home Office,Laptop,Technology,Computers,East,Assam,9,61022.03,0.02,538214.3,259720.19,Second Class
+SS-00126,2024-12-12,C-0177,Priya Rao,Consumer,Stapler,Office Supplies,Tools,Central,Madhya Pradesh,12,513.35,0.0,6160.2,2852.52,Same Day
+SS-00127,2025-11-21,C-0131,Diya Gupta,Consumer,Chair,Furniture,Chairs,West,Gujarat,7,11348.04,0.25,59577.21,17600.45,Standard
+SS-00128,2025-09-13,C-0095,Yash Rao,Home Office,Headphones,Technology,Accessories,East,Assam,12,3768.96,0.2,36182.02,9747.34,Standard
+SS-00129,2024-05-07,C-0129,Ananya Jain,Home Office,Notebook,Office Supplies,Paper,East,Odisha,5,161.97,0.15,688.37,139.17,Standard
+SS-00130,2025-06-01,C-0027,Vihaan Verma,Consumer,Laptop,Technology,Computers,East,Odisha,7,65260.39,0.02,447686.28,129455.71,First Class
+SS-00131,2024-09-11,C-0029,Kavya Jain,Corporate,Phone,Technology,Phones,North,Punjab,11,22456.21,0.0,247018.31,58141.93,Standard
+SS-00132,2024-01-17,C-0168,Dev Kumar,Consumer,Desk,Furniture,Tables,East,Bihar,2,14285.66,0.05,27142.75,8850.95,Standard
+SS-00133,2024-04-11,C-0077,Aanya Singh,Home Office,Bookcase,Furniture,Storage,North,Haryana,2,8488.79,0.02,16638.03,3643.43,Standard
+SS-00134,2025-07-24,C-0005,Reyansh Mehta,Consumer,Keyboard,Technology,Accessories,Central,Madhya Pradesh,1,2877.19,0.25,2157.89,318.5,Standard
+SS-00135,2025-09-22,C-0097,Ishaan Roy,Home Office,Notebook,Office Supplies,Paper,West,Rajasthan,2,123.69,0.0,247.38,100.48,First Class
+SS-00136,2025-11-30,C-0171,Ananya Mehta,Consumer,Headphones,Technology,Accessories,West,Goa,5,6713.14,0.2,26852.56,4518.51,Standard
+SS-00137,2025-12-14,C-0159,Yash Saxena,Home Office,Desk,Furniture,Tables,East,Assam,8,13701.56,0.0,109612.48,38337.92,Same Day
+SS-00138,2024-05-04,C-0140,Yash Mishra,Home Office,Laptop,Technology,Computers,South,Kerala,4,58389.33,0.02,228886.17,43359.49,Second Class
+SS-00139,2024-07-12,C-0060,Meera Malhotra,Consumer,Printer,Technology,Machines,West,Rajasthan,1,8078.07,0.25,6058.55,190.33,First Class
+SS-00140,2025-04-28,C-0007,Yash Roy,Corporate,Chair,Furniture,Chairs,West,Maharashtra,9,9370.58,0.25,63251.42,-4154.54,Same Day
+SS-00141,2025-03-27,C-0013,Vihaan Khanna,Corporate,Phone,Technology,Phones,West,Rajasthan,9,33154.15,0.25,223790.51,41514.77,First Class
+SS-00142,2025-08-17,C-0071,Vihaan Jain,Home Office,Monitor,Technology,Accessories,South,Tamil Nadu,1,12737.76,0.0,12737.76,5276.36,Second Class
+SS-00143,2025-01-10,C-0178,Kabir Malhotra,Corporate,Backpack,Office Supplies,Accessories,Central,Chhattisgarh,1,2654.47,0.0,2654.47,1342.06,Second Class
+SS-00144,2024-04-20,C-0044,Ananya Mehta,Consumer,Printer,Technology,Machines,Central,Madhya Pradesh,4,12107.49,0.25,36322.47,6986.15,Standard
+SS-00145,2024-07-17,C-0045,Arjun Joshi,Consumer,Folder,Office Supplies,Storage,South,Kerala,12,325.3,0.0,3903.6,1675.92,Standard
+SS-00146,2024-12-15,C-0172,Reyansh Bansal,Consumer,Notebook,Office Supplies,Paper,Central,Madhya Pradesh,10,153.23,0.25,1149.22,199.42,Standard
+SS-00147,2024-07-05,C-0126,Tara Patel,Corporate,Printer,Technology,Machines,North,Uttar Pradesh,5,11057.48,0.25,41465.55,10867.5,Same Day
+SS-00148,2024-01-29,C-0027,Ananya Mehta,Corporate,Phone,Technology,Phones,Central,Chhattisgarh,1,37875.36,0.1,34087.82,7382.53,Standard
+SS-00149,2024-02-25,C-0125,Dev Mishra,Consumer,Bookcase,Furniture,Storage,North,Uttar Pradesh,2,13819.05,0.0,27638.1,12195.16,First Class
+SS-00150,2025-05-02,C-0078,Priya Nair,Corporate,Phone,Technology,Phones,Central,Madhya Pradesh,12,23142.23,0.15,236050.75,100157.47,Standard
+SS-00151,2025-11-03,C-0133,Kavya Khanna,Home Office,Printer,Technology,Machines,West,Gujarat,3,10321.15,0.25,23222.59,7562.83,Second Class
+SS-00152,2024-10-30,C-0095,Priya Joshi,Corporate,Desk,Furniture,Tables,North,Uttar Pradesh,1,9031.76,0.02,8851.12,2560.03,Standard
+SS-00153,2024-07-31,C-0148,Aarav Patel,Consumer,Stapler,Office Supplies,Tools,West,Rajasthan,1,610.62,0.25,457.97,-33.92,Second Class
+SS-00154,2025-12-07,C-0148,Dev Roy,Home Office,Keyboard,Technology,Accessories,East,Assam,6,3949.99,0.0,23699.94,10291.68,Second Class
+SS-00155,2024-12-17,C-0036,Aanya Choudhary,Corporate,Chair,Furniture,Chairs,South,Tamil Nadu,4,3547.47,0.2,11351.9,1507.34,Standard
+SS-00156,2024-11-02,C-0134,Meera Mehta,Corporate,Chair,Furniture,Chairs,Central,Madhya Pradesh,2,7635.75,0.05,14507.92,3495.21,Same Day
+SS-00157,2024-09-29,C-0121,Kavya Sharma,Consumer,Printer,Technology,Machines,West,Gujarat,1,14252.46,0.1,12827.21,2937.49,First Class
+SS-00158,2024-03-31,C-0119,Rohan Mishra,Corporate,Bookcase,Furniture,Storage,North,Uttar Pradesh,10,13740.43,0.0,137404.3,52992.4,Standard
+SS-00159,2024-03-05,C-0148,Aditya Joshi,Consumer,Laptop,Technology,Computers,Central,Chhattisgarh,10,61998.8,0.1,557989.2,167473.1,Second Class
+SS-00160,2024-08-31,C-0130,Vihaan Saxena,Consumer,Desk,Furniture,Tables,North,Haryana,9,11932.97,0.0,107396.73,37069.65,Standard
+SS-00161,2025-01-26,C-0051,Neha Roy,Consumer,Printer,Technology,Machines,East,Assam,12,14233.81,0.25,128104.29,-2848.11,Same Day
+SS-00162,2025-11-25,C-0008,Rohan Choudhary,Consumer,Desk,Furniture,Tables,East,Odisha,12,7034.08,0.25,63306.72,5156.16,First Class
+SS-00163,2024-03-03,C-0160,Sanya Kapoor,Corporate,Pen Pack,Office Supplies,Writing,East,Assam,5,121.5,0.1,546.75,197.45,Same Day
+SS-00164,2024-11-03,C-0017,Ira Nair,Consumer,Monitor,Technology,Accessories,South,Tamil Nadu,11,10898.11,0.25,89909.41,30163.46,First Class
+SS-00165,2025-02-23,C-0108,Meera Roy,Corporate,Stapler,Office Supplies,Tools,Central,Chhattisgarh,11,271.46,0.25,2239.55,766.97,Second Class
+SS-00166,2024-12-19,C-0168,Vihaan Gupta,Consumer,Folder,Office Supplies,Storage,Central,Madhya Pradesh,1,166.41,0.1,149.77,51.41,First Class
+SS-00167,2025-12-12,C-0057,Diya Gupta,Corporate,Folder,Office Supplies,Storage,North,Uttar Pradesh,2,181.57,0.2,290.51,16.35,Second Class
+SS-00168,2025-09-21,C-0017,Ananya Khanna,Home Office,Bookcase,Furniture,Storage,East,Bihar,11,13955.12,0.15,130480.37,47447.2,Standard
+SS-00169,2025-09-13,C-0078,Rohan Gupta,Home Office,Desk,Furniture,Tables,South,Kerala,9,11442.36,0.1,92683.12,24317.5,Second Class
+SS-00170,2025-11-25,C-0163,Aanya Roy,Consumer,Folder,Office Supplies,Storage,East,West Bengal,10,140.32,0.2,1122.56,253.26,Standard
+SS-00171,2025-05-13,C-0180,Kabir Patel,Corporate,Notebook,Office Supplies,Paper,South,Tamil Nadu,10,139.37,0.0,1393.7,557.8,Same Day
+SS-00172,2024-09-19,C-0117,Kavya Verma,Home Office,Chair,Furniture,Chairs,East,Assam,4,8462.42,0.15,28772.23,1711.95,Standard
+SS-00173,2024-04-07,C-0011,Reyansh Saxena,Corporate,Chair,Furniture,Chairs,South,Karnataka,7,8570.03,0.1,53991.19,6778.08,Standard
+SS-00174,2024-06-17,C-0125,Yash Malhotra,Corporate,Bookcase,Furniture,Storage,East,Bihar,1,7384.6,0.25,5538.45,213.97,Same Day
+SS-00175,2024-07-07,C-0021,Neha Choudhary,Home Office,Backpack,Office Supplies,Accessories,Central,Chhattisgarh,10,1885.41,0.1,16968.69,6718.09,Second Class
+SS-00176,2024-04-28,C-0119,Reyansh Joshi,Corporate,Desk,Furniture,Tables,North,Haryana,1,14585.39,0.25,10939.04,1491.5,Second Class
+SS-00177,2024-04-04,C-0125,Ishaan Roy,Home Office,Headphones,Technology,Accessories,West,Rajasthan,10,2645.24,0.05,25129.78,10620.08,Second Class
+SS-00178,2024-12-10,C-0161,Sanya Verma,Home Office,Bookcase,Furniture,Storage,Central,Chhattisgarh,8,11367.37,0.02,89120.18,19325.14,Same Day
+SS-00179,2025-10-01,C-0117,Arjun Gupta,Home Office,Desk,Furniture,Tables,East,West Bengal,7,16052.6,0.05,106749.79,28685.86,Standard
+SS-00180,2025-03-17,C-0013,Rohan Khanna,Home Office,Monitor,Technology,Accessories,Central,Madhya Pradesh,9,17081.54,0.02,150659.18,34476.56,First Class
+SS-00181,2025-08-22,C-0144,Sanya Singh,Corporate,Bookcase,Furniture,Storage,North,Haryana,2,8045.58,0.15,13677.49,4550.37,Standard
+SS-00182,2025-10-19,C-0175,Dev Gupta,Consumer,Chair,Furniture,Chairs,West,Rajasthan,9,3695.14,0.2,26605.01,8568.65,Standard
+SS-00183,2025-04-20,C-0117,Rohan Verma,Home Office,Chair,Furniture,Chairs,South,Kerala,1,4202.93,0.25,3152.2,1015.65,Same Day
+SS-00184,2024-06-15,C-0030,Ishaan Choudhary,Home Office,Stapler,Office Supplies,Tools,Central,Chhattisgarh,3,649.58,0.05,1851.3,528.36,Second Class
+SS-00185,2024-07-09,C-0060,Vihaan Mishra,Consumer,Headphones,Technology,Accessories,South,Tamil Nadu,10,2340.94,0.0,23409.4,6969.2,Same Day
+SS-00186,2025-01-10,C-0139,Dev Saxena,Home Office,Desk,Furniture,Tables,North,Delhi,4,14607.25,0.05,55507.55,13335.51,Second Class
+SS-00187,2025-02-28,C-0034,Yash Kapoor,Home Office,Stapler,Office Supplies,Tools,North,Haryana,4,691.0,0.0,2764.0,932.12,Standard
+SS-00188,2025-03-06,C-0171,Aanya Bansal,Corporate,Headphones,Technology,Accessories,South,Kerala,12,1951.35,0.02,22947.88,4612.84,Same Day
+SS-00189,2025-05-27,C-0089,Dev Kapoor,Consumer,Folder,Office Supplies,Storage,West,Goa,5,120.82,0.02,592.02,201.62,Same Day
+SS-00190,2025-06-13,C-0089,Arjun Mehta,Home Office,Laptop,Technology,Computers,Central,Madhya Pradesh,5,58297.87,0.1,262340.42,46237.52,Standard
+SS-00191,2024-04-03,C-0088,Kabir Verma,Home Office,Desk,Furniture,Tables,Central,Chhattisgarh,11,7171.87,0.25,59167.93,6560.98,Same Day
+SS-00192,2024-10-21,C-0107,Rohan Malhotra,Corporate,Keyboard,Technology,Accessories,Central,Madhya Pradesh,1,2493.92,0.0,2493.92,993.22,Standard
+SS-00193,2024-04-15,C-0153,Rohan Kapoor,Consumer,Chair,Furniture,Chairs,North,Punjab,3,3566.17,0.05,10163.58,1841.46,Standard
+SS-00194,2025-05-26,C-0013,Arjun Nair,Corporate,Stapler,Office Supplies,Tools,South,Kerala,8,282.93,0.0,2263.44,620.56,Second Class
+SS-00195,2025-05-04,C-0157,Ishaan Nair,Home Office,Headphones,Technology,Accessories,West,Gujarat,10,6718.31,0.05,63823.94,27576.85,Same Day
+SS-00196,2024-01-20,C-0171,Neha Mishra,Home Office,Pen Pack,Office Supplies,Writing,South,Tamil Nadu,1,327.4,0.05,311.03,126.01,Standard
+SS-00197,2025-12-29,C-0107,Vihaan Bansal,Home Office,Pen Pack,Office Supplies,Writing,South,Kerala,12,185.93,0.05,2119.6,1026.4,Second Class
+SS-00198,2025-03-12,C-0041,Rohan Nair,Consumer,Pen Pack,Office Supplies,Writing,South,Tamil Nadu,1,431.31,0.05,409.74,193.3,Same Day
+SS-00199,2024-10-10,C-0180,Diya Khanna,Home Office,Stapler,Office Supplies,Tools,West,Rajasthan,11,399.26,0.05,4172.27,1755.57,First Class
+SS-00200,2025-11-01,C-0148,Reyansh Sharma,Home Office,Chair,Furniture,Chairs,North,Punjab,12,5522.58,0.05,62957.41,28723.09,First Class
+SS-00201,2025-10-26,C-0150,Vihaan Nair,Corporate,Desk,Furniture,Tables,West,Goa,6,16122.19,0.02,94798.48,31251.28,First Class
+SS-00202,2024-12-10,C-0139,Diya Singh,Home Office,Laptop,Technology,Computers,West,Goa,8,68443.88,0.15,465418.38,167913.74,First Class
+SS-00203,2024-08-29,C-0051,Tara Mishra,Consumer,Folder,Office Supplies,Storage,North,Uttar Pradesh,3,297.29,0.0,891.87,297.72,First Class
+SS-00204,2024-08-19,C-0091,Kavya Verma,Home Office,Keyboard,Technology,Accessories,East,Odisha,9,2642.53,0.02,23307.11,5517.89,Standard
+SS-00205,2024-03-18,C-0110,Reyansh Singh,Home Office,Printer,Technology,Machines,South,Kerala,12,9886.94,0.05,112711.12,19281.88,Second Class
+SS-00206,2025-04-16,C-0074,Tara Jain,Home Office,Headphones,Technology,Accessories,West,Maharashtra,2,5379.27,0.02,10543.37,2586.39,Same Day
+SS-00207,2024-07-15,C-0007,Ira Mishra,Consumer,Printer,Technology,Machines,South,Tamil Nadu,9,6744.02,0.2,48556.94,5502.11,First Class
+SS-00208,2025-11-19,C-0142,Kavya Kapoor,Corporate,Monitor,Technology,Accessories,West,Maharashtra,1,16806.67,0.1,15126.0,3165.68,First Class
+SS-00209,2025-04-11,C-0043,Ananya Mehta,Consumer,Folder,Office Supplies,Storage,North,Uttar Pradesh,9,246.77,0.25,1665.7,557.35,Same Day
+SS-00210,2024-08-31,C-0068,Kavya Gupta,Home Office,Keyboard,Technology,Accessories,East,West Bengal,1,2978.84,0.02,2919.26,781.14,Second Class
+SS-00211,2024-04-06,C-0140,Aanya Nair,Corporate,Headphones,Technology,Accessories,North,Haryana,4,1646.0,0.05,6254.8,2327.56,Standard
+SS-00212,2024-04-26,C-0176,Kabir Patel,Consumer,Folder,Office Supplies,Storage,South,Tamil Nadu,4,286.25,0.15,973.25,399.09,First Class
+SS-00213,2024-11-09,C-0076,Ishaan Rao,Corporate,Laptop,Technology,Computers,South,Karnataka,12,56717.16,0.25,510454.44,128410.68,Same Day
+SS-00214,2025-09-05,C-0131,Vihaan Sharma,Consumer,Laptop,Technology,Computers,West,Maharashtra,3,75939.11,0.2,182253.86,15638.36,First Class
+SS-00215,2025-05-29,C-0089,Arjun Rao,Consumer,Folder,Office Supplies,Storage,West,Goa,11,233.14,0.25,1923.4,30.74,Same Day
+SS-00216,2025-07-01,C-0102,Reyansh Bansal,Corporate,Backpack,Office Supplies,Accessories,East,West Bengal,12,2822.52,0.02,33192.84,7689.12,Standard
+SS-00217,2024-04-04,C-0065,Tara Mishra,Consumer,Printer,Technology,Machines,West,Goa,9,10859.04,0.0,97731.36,38086.74,Second Class
+SS-00218,2025-08-02,C-0143,Kabir Khanna,Corporate,Headphones,Technology,Accessories,North,Punjab,8,2016.43,0.0,16131.44,4491.44,Same Day
+SS-00219,2024-01-16,C-0136,Dev Rao,Consumer,Bookcase,Furniture,Storage,South,Telangana,2,5911.85,0.15,10050.15,3717.55,Same Day
+SS-00220,2025-02-12,C-0166,Reyansh Jain,Home Office,Folder,Office Supplies,Storage,Central,Madhya Pradesh,10,81.55,0.05,774.72,137.42,Second Class
+SS-00221,2025-02-24,C-0049,Arjun Saxena,Consumer,Printer,Technology,Machines,Central,Chhattisgarh,11,11472.83,0.0,126201.13,57307.47,Second Class
+SS-00222,2025-06-04,C-0019,Arjun Choudhary,Home Office,Laptop,Technology,Computers,South,Tamil Nadu,3,60791.64,0.1,164137.43,68457.89,Standard
+SS-00223,2024-06-06,C-0168,Aditya Choudhary,Home Office,Phone,Technology,Phones,North,Uttar Pradesh,8,18496.07,0.2,118374.85,12781.33,First Class
+SS-00224,2024-06-17,C-0017,Meera Rao,Corporate,Headphones,Technology,Accessories,East,West Bengal,7,2292.69,0.0,16048.83,7485.24,Same Day
+SS-00225,2024-04-03,C-0177,Ishaan Kapoor,Home Office,Chair,Furniture,Chairs,North,Uttar Pradesh,8,9432.97,0.0,75463.76,22344.8,Standard
+SS-00226,2024-03-10,C-0003,Meera Khanna,Corporate,Monitor,Technology,Accessories,Central,Madhya Pradesh,1,11810.34,0.02,11574.13,2564.95,First Class
+SS-00227,2025-02-27,C-0059,Ira Jain,Home Office,Desk,Furniture,Tables,East,Bihar,12,10718.91,0.1,115764.23,18021.59,Second Class
+SS-00228,2025-03-23,C-0005,Meera Singh,Corporate,Bookcase,Furniture,Storage,East,Odisha,2,12426.3,0.02,24355.55,9372.71,First Class
+SS-00229,2025-10-11,C-0011,Kavya Khanna,Corporate,Notebook,Office Supplies,Paper,North,Punjab,8,161.54,0.05,1227.7,581.38,Second Class
+SS-00230,2024-04-10,C-0084,Vihaan Choudhary,Home Office,Keyboard,Technology,Accessories,Central,Chhattisgarh,9,3527.84,0.0,31750.56,12824.37,Standard
+SS-00231,2025-04-27,C-0064,Yash Saxena,Consumer,Monitor,Technology,Accessories,Central,Madhya Pradesh,10,10457.56,0.25,78431.7,7217.2,Second Class
+SS-00232,2024-06-26,C-0018,Aanya Singh,Home Office,Bookcase,Furniture,Storage,Central,Madhya Pradesh,5,8890.96,0.02,43565.7,9542.3,Second Class
+SS-00233,2025-02-21,C-0119,Rohan Jain,Consumer,Desk,Furniture,Tables,Central,Chhattisgarh,6,8181.88,0.1,44182.15,20142.55,Standard
+SS-00234,2024-06-13,C-0061,Rohan Roy,Consumer,Chair,Furniture,Chairs,South,Karnataka,10,5780.32,0.2,46242.56,615.46,First Class
+SS-00235,2024-09-01,C-0160,Yash Mehta,Home Office,Laptop,Technology,Computers,Central,Madhya Pradesh,2,53565.5,0.02,104988.38,26535.42,Standard
+SS-00236,2025-04-04,C-0066,Priya Patel,Home Office,Bookcase,Furniture,Storage,East,Odisha,2,7144.44,0.25,10716.66,-198.66,Standard
+SS-00237,2025-09-18,C-0130,Tara Malhotra,Consumer,Bookcase,Furniture,Storage,South,Kerala,4,13750.28,0.15,46750.95,17801.51,Standard
+SS-00238,2024-03-29,C-0111,Reyansh Kumar,Home Office,Bookcase,Furniture,Storage,Central,Madhya Pradesh,11,7855.86,0.25,64810.84,15324.92,Standard
+SS-00239,2024-04-10,C-0043,Yash Das,Home Office,Chair,Furniture,Chairs,North,Delhi,7,10797.82,0.0,75584.74,35866.04,Standard
+SS-00240,2025-05-18,C-0026,Meera Gupta,Home Office,Bookcase,Furniture,Storage,Central,Madhya Pradesh,1,11021.12,0.2,8816.9,410.23,First Class
+SS-00241,2025-10-09,C-0158,Arjun Bansal,Corporate,Printer,Technology,Machines,East,Odisha,5,7333.38,0.15,31166.87,7329.67,First Class
+SS-00242,2024-06-18,C-0058,Arjun Choudhary,Consumer,Folder,Office Supplies,Storage,West,Goa,2,349.72,0.05,664.47,215.85,Standard
+SS-00243,2024-07-10,C-0152,Aanya Singh,Consumer,Notebook,Office Supplies,Paper,West,Gujarat,1,155.71,0.25,116.78,21.71,Standard
+SS-00244,2024-02-10,C-0048,Kabir Jain,Home Office,Pen Pack,Office Supplies,Writing,North,Punjab,10,121.42,0.2,971.36,279.96,Same Day
+SS-00245,2024-04-05,C-0141,Aarav Nair,Consumer,Keyboard,Technology,Accessories,South,Karnataka,6,3924.28,0.15,20013.83,2678.57,Same Day
+SS-00246,2025-03-10,C-0141,Priya Das,Home Office,Stapler,Office Supplies,Tools,South,Telangana,6,280.45,0.02,1649.05,566.77,Second Class
+SS-00247,2025-08-16,C-0123,Arjun Rao,Consumer,Pen Pack,Office Supplies,Writing,East,West Bengal,12,299.89,0.02,3526.71,1453.47,Second Class
+SS-00248,2025-01-10,C-0129,Aarav Saxena,Consumer,Folder,Office Supplies,Storage,East,Assam,3,251.08,0.02,738.18,245.61,Second Class
+SS-00249,2024-02-19,C-0095,Ishaan Khanna,Corporate,Notebook,Office Supplies,Paper,East,Odisha,6,223.58,0.1,1207.33,423.01,Same Day
+SS-00250,2024-11-03,C-0156,Meera Bansal,Consumer,Bookcase,Furniture,Storage,East,West Bengal,7,8186.04,0.02,56156.23,24727.28,Second Class
+SS-00251,2024-11-09,C-0174,Meera Kapoor,Home Office,Headphones,Technology,Accessories,North,Uttar Pradesh,12,5134.65,0.15,52373.43,5109.15,First Class
+SS-00252,2025-11-21,C-0042,Rohan Verma,Corporate,Chair,Furniture,Chairs,South,Tamil Nadu,3,11301.06,0.02,33225.12,11050.11,Standard
+SS-00253,2025-10-07,C-0069,Neha Khanna,Corporate,Bookcase,Furniture,Storage,Central,Madhya Pradesh,9,5933.86,0.15,45394.03,12853.09,Standard
+SS-00254,2025-01-29,C-0133,Dev Singh,Home Office,Monitor,Technology,Accessories,Central,Madhya Pradesh,10,11804.56,0.0,118045.6,29441.4,First Class
+SS-00255,2025-03-22,C-0078,Vihaan Rao,Corporate,Notebook,Office Supplies,Paper,Central,Madhya Pradesh,2,82.61,0.25,123.91,29.7,Same Day
+SS-00256,2025-02-02,C-0101,Rohan Verma,Corporate,Notebook,Office Supplies,Paper,West,Maharashtra,1,116.08,0.1,104.47,20.2,Standard
+SS-00257,2025-06-03,C-0077,Kavya Patel,Consumer,Printer,Technology,Machines,East,Odisha,8,13166.48,0.02,103225.2,41392.88,Same Day
+SS-00258,2025-09-07,C-0025,Kabir Jain,Home Office,Backpack,Office Supplies,Accessories,North,Delhi,11,2795.51,0.0,30750.61,8102.6,Second Class
+SS-00259,2025-04-16,C-0052,Reyansh Sharma,Corporate,Bookcase,Furniture,Storage,East,Assam,8,8966.84,0.02,70300.03,11782.27,First Class
+SS-00260,2025-03-31,C-0066,Neha Sharma,Corporate,Bookcase,Furniture,Storage,North,Delhi,12,13724.69,0.2,131757.02,39674.3,First Class
+SS-00261,2025-01-21,C-0152,Kavya Jain,Consumer,Laptop,Technology,Computers,Central,Chhattisgarh,4,54574.27,0.2,174637.66,16338.86,Standard
+SS-00262,2025-01-08,C-0068,Ishaan Verma,Consumer,Headphones,Technology,Accessories,West,Gujarat,8,2248.66,0.0,17989.28,6000.64,Same Day
+SS-00263,2025-08-20,C-0136,Rohan Kumar,Home Office,Printer,Technology,Machines,North,Haryana,1,7077.24,0.2,5661.79,237.1,Standard
+SS-00264,2025-06-21,C-0075,Sanya Malhotra,Home Office,Monitor,Technology,Accessories,North,Haryana,10,12397.01,0.05,117771.6,18103.89,Standard
+SS-00265,2024-11-12,C-0008,Ira Bansal,Home Office,Chair,Furniture,Chairs,West,Rajasthan,7,11245.73,0.0,78720.11,19796.84,Same Day
+SS-00266,2025-03-26,C-0014,Arjun Verma,Consumer,Notebook,Office Supplies,Paper,North,Punjab,4,69.35,0.2,221.92,36.96,Standard
+SS-00267,2025-09-03,C-0169,Dev Roy,Corporate,Keyboard,Technology,Accessories,North,Delhi,12,3004.33,0.25,27038.97,5263.53,Standard
+SS-00268,2025-08-11,C-0124,Priya Kapoor,Consumer,Backpack,Office Supplies,Accessories,East,Bihar,4,1095.05,0.1,3942.18,1680.58,Second Class
+SS-00269,2024-10-27,C-0033,Yash Malhotra,Corporate,Folder,Office Supplies,Storage,South,Tamil Nadu,11,281.19,0.05,2938.44,726.56,Second Class
+SS-00270,2024-06-01,C-0024,Neha Khanna,Corporate,Backpack,Office Supplies,Accessories,East,Assam,12,926.14,0.25,8335.26,2031.18,Same Day
+SS-00271,2025-03-31,C-0160,Ananya Das,Consumer,Phone,Technology,Phones,Central,Chhattisgarh,2,19002.86,0.02,37245.61,14976.25,First Class
+SS-00272,2024-10-27,C-0099,Aarav Patel,Home Office,Desk,Furniture,Tables,South,Kerala,9,16165.04,0.15,123662.56,50099.17,Standard
+SS-00273,2024-11-30,C-0168,Meera Verma,Home Office,Bookcase,Furniture,Storage,South,Telangana,12,11139.15,0.1,120302.82,33253.86,Same Day
+SS-00274,2025-02-22,C-0041,Rohan Patel,Home Office,Pen Pack,Office Supplies,Writing,North,Delhi,7,291.71,0.2,1633.58,-6.17,Standard
+SS-00275,2025-12-13,C-0138,Arjun Saxena,Consumer,Keyboard,Technology,Accessories,South,Karnataka,5,2750.7,0.25,10315.12,-458.03,Same Day
+SS-00276,2025-09-29,C-0073,Ananya Mishra,Consumer,Folder,Office Supplies,Storage,South,Tamil Nadu,12,288.47,0.02,3392.41,1265.17,First Class
+SS-00277,2024-04-16,C-0007,Dev Verma,Home Office,Phone,Technology,Phones,South,Telangana,6,33012.46,0.0,198074.76,71054.64,First Class
+SS-00278,2025-04-07,C-0158,Priya Kapoor,Home Office,Chair,Furniture,Chairs,North,Uttar Pradesh,2,5060.62,0.02,9918.82,4772.02,Standard
+SS-00279,2024-07-12,C-0148,Ishaan Rao,Consumer,Monitor,Technology,Accessories,North,Punjab,6,12346.7,0.0,74080.2,25753.92,Second Class
+SS-00280,2025-12-17,C-0118,Aanya Gupta,Corporate,Headphones,Technology,Accessories,West,Rajasthan,12,3840.41,0.2,36867.94,4580.5,Second Class
+SS-00281,2024-10-02,C-0170,Dev Mishra,Consumer,Headphones,Technology,Accessories,Central,Madhya Pradesh,11,5330.92,0.02,57467.32,15896.89,Standard
+SS-00282,2025-05-16,C-0160,Diya Jain,Corporate,Keyboard,Technology,Accessories,North,Haryana,8,1603.25,0.02,12569.48,2508.6,Standard
+SS-00283,2024-04-20,C-0044,Rohan Joshi,Home Office,Stapler,Office Supplies,Tools,West,Rajasthan,7,328.89,0.02,2256.19,1071.79,Standard
+SS-00284,2025-12-03,C-0016,Diya Choudhary,Home Office,Keyboard,Technology,Accessories,West,Rajasthan,7,1244.14,0.25,6531.74,698.57,First Class
+SS-00285,2025-01-08,C-0060,Arjun Choudhary,Corporate,Bookcase,Furniture,Storage,North,Haryana,7,5435.98,0.0,38051.86,13524.49,First Class
+SS-00286,2025-11-24,C-0078,Aanya Mehta,Home Office,Backpack,Office Supplies,Accessories,North,Uttar Pradesh,4,2213.3,0.05,8410.54,2881.1,First Class
+SS-00287,2025-02-14,C-0164,Diya Sharma,Consumer,Monitor,Technology,Accessories,South,Karnataka,12,11767.96,0.02,138391.21,51250.69,Same Day
+SS-00288,2024-04-15,C-0177,Aditya Khanna,Consumer,Bookcase,Furniture,Storage,North,Uttar Pradesh,1,12020.94,0.2,9616.75,2931.71,Same Day
+SS-00289,2025-10-23,C-0052,Sanya Kumar,Consumer,Laptop,Technology,Computers,East,Bihar,11,54493.95,0.1,539490.1,87509.34,Standard
+SS-00290,2024-09-29,C-0037,Dev Joshi,Consumer,Headphones,Technology,Accessories,East,Assam,12,3406.15,0.15,34742.73,3909.93,Same Day
+SS-00291,2025-04-18,C-0136,Tara Malhotra,Home Office,Stapler,Office Supplies,Tools,Central,Chhattisgarh,1,548.94,0.25,411.71,126.4,Standard
+SS-00292,2024-11-25,C-0077,Yash Jain,Consumer,Chair,Furniture,Chairs,South,Karnataka,2,8681.07,0.0,17362.14,7087.28,Same Day
+SS-00293,2024-10-15,C-0029,Kavya Mehta,Home Office,Notebook,Office Supplies,Paper,East,West Bengal,6,243.21,0.0,1459.26,732.3,Second Class
+SS-00294,2025-07-13,C-0146,Aanya Sharma,Home Office,Printer,Technology,Machines,West,Rajasthan,4,13870.63,0.2,44386.02,15860.74,Second Class
+SS-00295,2024-10-17,C-0106,Vihaan Sharma,Consumer,Stapler,Office Supplies,Tools,South,Tamil Nadu,7,527.13,0.25,2767.43,-204.42,Same Day
+SS-00296,2025-12-26,C-0156,Ishaan Malhotra,Consumer,Folder,Office Supplies,Storage,South,Tamil Nadu,8,255.73,0.15,1738.96,234.56,First Class
+SS-00297,2024-06-29,C-0101,Ira Choudhary,Home Office,Phone,Technology,Phones,East,Odisha,1,16973.66,0.25,12730.24,2920.9,Same Day
+SS-00298,2025-07-12,C-0090,Yash Choudhary,Consumer,Laptop,Technology,Computers,West,Maharashtra,1,52139.96,0.2,41711.97,-477.19,Same Day
+SS-00299,2025-04-02,C-0150,Aditya Gupta,Corporate,Headphones,Technology,Accessories,South,Tamil Nadu,2,6590.64,0.0,13181.28,2917.5,Standard
+SS-00300,2025-04-09,C-0071,Priya Verma,Corporate,Folder,Office Supplies,Storage,Central,Chhattisgarh,8,275.7,0.02,2161.49,892.21,First Class
+SS-00301,2025-08-21,C-0032,Aditya Patel,Home Office,Laptop,Technology,Computers,North,Haryana,6,53627.26,0.2,257410.85,76246.55,Second Class
+SS-00302,2024-01-03,C-0085,Yash Mehta,Home Office,Monitor,Technology,Accessories,East,West Bengal,4,12148.4,0.2,38874.88,-137.6,Second Class
+SS-00303,2025-09-07,C-0030,Vihaan Bansal,Consumer,Chair,Furniture,Chairs,North,Delhi,10,8236.57,0.05,78247.41,15253.02,Standard
+SS-00304,2025-12-25,C-0013,Tara Mehta,Consumer,Backpack,Office Supplies,Accessories,East,West Bengal,1,2902.16,0.2,2321.73,166.57,Same Day
+SS-00305,2024-12-17,C-0065,Aditya Verma,Consumer,Folder,Office Supplies,Storage,West,Goa,1,265.55,0.25,199.16,17.06,Standard
+SS-00306,2024-05-26,C-0092,Ishaan Patel,Consumer,Folder,Office Supplies,Storage,Central,Madhya Pradesh,1,176.38,0.0,176.38,65.69,Second Class
+SS-00307,2024-08-22,C-0177,Tara Singh,Corporate,Phone,Technology,Phones,East,Assam,3,21276.5,0.15,54255.07,14326.88,Same Day
+SS-00308,2024-06-09,C-0103,Aanya Kumar,Corporate,Stapler,Office Supplies,Tools,South,Telangana,9,257.17,0.0,2314.53,666.09,Standard
+SS-00309,2024-04-24,C-0104,Ishaan Choudhary,Corporate,Printer,Technology,Machines,Central,Chhattisgarh,9,11016.35,0.1,89232.44,22944.28,First Class
+SS-00310,2024-12-16,C-0110,Rohan Gupta,Consumer,Folder,Office Supplies,Storage,North,Uttar Pradesh,9,101.96,0.05,871.76,285.05,Same Day
+SS-00311,2024-05-07,C-0077,Kavya Gupta,Corporate,Pen Pack,Office Supplies,Writing,Central,Chhattisgarh,12,202.65,0.1,2188.62,425.1,First Class
+SS-00312,2025-02-19,C-0161,Tara Mishra,Home Office,Phone,Technology,Phones,North,Punjab,3,18954.54,0.15,48334.08,8846.82,First Class
+SS-00313,2025-12-17,C-0031,Ira Malhotra,Corporate,Notebook,Office Supplies,Paper,North,Haryana,4,202.03,0.02,791.96,233.28,Same Day
+SS-00314,2024-05-07,C-0085,Aarav Mishra,Corporate,Monitor,Technology,Accessories,East,Odisha,4,15699.66,0.25,47098.98,16671.18,Second Class
+SS-00315,2024-03-25,C-0096,Aarav Khanna,Consumer,Headphones,Technology,Accessories,Central,Madhya Pradesh,3,6942.57,0.15,17703.55,2721.16,Standard
+SS-00316,2025-12-01,C-0124,Arjun Sharma,Corporate,Desk,Furniture,Tables,South,Telangana,1,13842.24,0.25,10381.68,-132.94,Second Class
+SS-00317,2025-01-03,C-0049,Aditya Kapoor,Corporate,Folder,Office Supplies,Storage,West,Rajasthan,11,135.72,0.2,1194.34,31.75,Second Class
+SS-00318,2025-07-11,C-0038,Meera Mehta,Corporate,Printer,Technology,Machines,West,Rajasthan,7,9100.61,0.0,63704.27,21102.2,Standard
+SS-00319,2024-04-20,C-0100,Kavya Mishra,Consumer,Stapler,Office Supplies,Tools,Central,Chhattisgarh,9,681.63,0.2,4907.74,1845.85,First Class
+SS-00320,2024-12-13,C-0154,Ishaan Singh,Consumer,Headphones,Technology,Accessories,East,Odisha,4,3513.26,0.02,13771.98,5144.66,Same Day
+SS-00321,2025-11-14,C-0032,Tara Joshi,Corporate,Backpack,Office Supplies,Accessories,East,Bihar,10,2150.5,0.05,20429.75,9290.95,Second Class
+SS-00322,2024-01-29,C-0091,Neha Joshi,Home Office,Folder,Office Supplies,Storage,West,Gujarat,7,259.51,0.0,1816.57,508.06,Standard
+SS-00323,2024-12-12,C-0124,Aanya Bansal,Corporate,Monitor,Technology,Accessories,South,Karnataka,7,9947.5,0.02,68239.85,24805.83,Same Day
+SS-00324,2025-05-30,C-0090,Vihaan Kumar,Corporate,Pen Pack,Office Supplies,Writing,West,Gujarat,5,118.66,0.05,563.63,141.98,Second Class
+SS-00325,2024-05-17,C-0086,Diya Bansal,Corporate,Pen Pack,Office Supplies,Writing,Central,Chhattisgarh,2,111.07,0.2,177.71,11.93,Same Day
+SS-00326,2024-07-05,C-0087,Tara Mehta,Home Office,Folder,Office Supplies,Storage,North,Delhi,7,195.99,0.05,1303.33,216.37,First Class
+SS-00327,2025-07-12,C-0006,Tara Mehta,Home Office,Laptop,Technology,Computers,East,Assam,1,70832.95,0.25,53124.71,5177.19,First Class
+SS-00328,2025-06-07,C-0103,Aanya Verma,Home Office,Stapler,Office Supplies,Tools,Central,Madhya Pradesh,7,451.86,0.25,2372.26,449.3,First Class
+SS-00329,2025-11-19,C-0172,Aanya Bansal,Home Office,Chair,Furniture,Chairs,South,Kerala,8,6285.69,0.0,50285.52,20110.64,Standard
+SS-00330,2024-02-15,C-0098,Aarav Kapoor,Corporate,Backpack,Office Supplies,Accessories,North,Haryana,5,991.09,0.25,3716.59,592.04,Standard
+SS-00331,2024-04-23,C-0161,Ishaan Sharma,Home Office,Monitor,Technology,Accessories,Central,Chhattisgarh,7,16155.2,0.25,84814.8,15261.96,Second Class
+SS-00332,2024-01-07,C-0081,Ira Mishra,Consumer,Bookcase,Furniture,Storage,North,Delhi,8,13551.73,0.05,102993.15,27074.27,Same Day
+SS-00333,2024-06-09,C-0157,Yash Singh,Home Office,Headphones,Technology,Accessories,East,Assam,11,1751.43,0.02,18880.42,3532.23,Same Day
+SS-00334,2025-02-28,C-0174,Kabir Kumar,Home Office,Notebook,Office Supplies,Paper,West,Maharashtra,12,65.62,0.25,590.58,59.7,Second Class
+SS-00335,2024-04-25,C-0038,Diya Jain,Corporate,Stapler,Office Supplies,Tools,West,Rajasthan,4,472.51,0.2,1512.03,320.35,Second Class
+SS-00336,2024-10-30,C-0099,Dev Mehta,Corporate,Desk,Furniture,Tables,East,Bihar,2,12116.89,0.0,24233.78,5467.1,Second Class
+SS-00337,2024-07-07,C-0141,Kavya Gupta,Corporate,Chair,Furniture,Chairs,West,Maharashtra,4,3680.4,0.2,11777.28,4437.56,Same Day
+SS-00338,2024-02-17,C-0004,Sanya Malhotra,Corporate,Printer,Technology,Machines,South,Kerala,7,9290.31,0.25,48774.13,15199.05,Same Day
+SS-00339,2025-11-17,C-0055,Kavya Khanna,Home Office,Phone,Technology,Phones,Central,Madhya Pradesh,2,41212.69,0.0,82425.38,20022.26,Standard
+SS-00340,2024-04-08,C-0096,Ira Gupta,Consumer,Bookcase,Furniture,Storage,North,Punjab,6,11584.27,0.1,62555.06,17224.58,Standard
+SS-00341,2024-08-01,C-0136,Priya Rao,Home Office,Folder,Office Supplies,Storage,North,Punjab,9,126.85,0.25,856.24,-17.03,Same Day
+SS-00342,2024-06-12,C-0178,Aarav Joshi,Home Office,Keyboard,Technology,Accessories,West,Gujarat,8,3750.54,0.0,30004.32,14974.96,First Class
+SS-00343,2024-10-04,C-0178,Dev Jain,Consumer,Laptop,Technology,Computers,East,West Bengal,9,56557.84,0.2,407216.45,103847.33,Second Class
+SS-00344,2024-04-05,C-0059,Yash Rao,Home Office,Keyboard,Technology,Accessories,West,Gujarat,11,2351.25,0.0,25863.75,13104.41,Same Day
+SS-00345,2025-09-07,C-0070,Aarav Nair,Consumer,Phone,Technology,Phones,Central,Madhya Pradesh,2,38190.88,0.0,76381.76,36562.62,Same Day
+SS-00346,2025-03-03,C-0096,Diya Jain,Consumer,Desk,Furniture,Tables,West,Rajasthan,2,12052.01,0.2,19283.22,-174.28,First Class
+SS-00347,2024-10-21,C-0157,Kavya Khanna,Corporate,Keyboard,Technology,Accessories,South,Tamil Nadu,9,700.33,0.25,4727.23,187.81,Standard
+SS-00348,2024-11-09,C-0149,Neha Das,Corporate,Stapler,Office Supplies,Tools,North,Haryana,6,357.29,0.25,1607.81,426.04,Same Day
+SS-00349,2025-03-10,C-0069,Tara Roy,Consumer,Chair,Furniture,Chairs,North,Uttar Pradesh,1,5539.01,0.25,4154.26,331.86,Second Class
+SS-00350,2025-08-05,C-0096,Aanya Jain,Home Office,Printer,Technology,Machines,South,Karnataka,1,12336.75,0.02,12090.01,5854.03,Same Day
+SS-00351,2025-12-18,C-0128,Ishaan Roy,Corporate,Printer,Technology,Machines,South,Karnataka,9,12911.46,0.25,87152.35,29596.18,First Class
+SS-00352,2025-03-26,C-0127,Aanya Saxena,Consumer,Printer,Technology,Machines,Central,Chhattisgarh,5,14765.19,0.02,72349.43,25861.53,Standard
+SS-00353,2024-07-10,C-0058,Dev Malhotra,Consumer,Chair,Furniture,Chairs,Central,Madhya Pradesh,5,6293.01,0.05,29891.8,12068.95,Same Day
+SS-00354,2025-04-06,C-0104,Kavya Mishra,Consumer,Pen Pack,Office Supplies,Writing,Central,Madhya Pradesh,5,101.2,0.15,430.1,114.0,First Class
+SS-00355,2025-07-05,C-0174,Reyansh Rao,Corporate,Phone,Technology,Phones,East,Assam,12,44229.74,0.15,451143.35,116800.55,Second Class
+SS-00356,2025-02-11,C-0048,Ira Patel,Corporate,Chair,Furniture,Chairs,Central,Madhya Pradesh,8,9755.14,0.0,78041.12,30671.76,First Class
+SS-00357,2024-08-05,C-0074,Ira Mishra,Corporate,Headphones,Technology,Accessories,South,Kerala,3,2774.31,0.1,7490.64,911.25,Standard
+SS-00358,2025-05-14,C-0045,Aditya Bansal,Consumer,Folder,Office Supplies,Storage,East,Bihar,6,128.66,0.02,756.52,255.1,Standard
+SS-00359,2024-05-27,C-0165,Tara Bansal,Home Office,Monitor,Technology,Accessories,South,Tamil Nadu,9,9755.39,0.02,86042.54,27507.08,Same Day
+SS-00360,2025-03-28,C-0162,Sanya Das,Corporate,Pen Pack,Office Supplies,Writing,South,Karnataka,11,364.81,0.2,3210.33,849.18,First Class
+SS-00361,2025-08-02,C-0174,Diya Sharma,Consumer,Keyboard,Technology,Accessories,West,Rajasthan,6,2361.43,0.02,13885.21,4914.01,Standard
+SS-00362,2025-11-01,C-0048,Ananya Mehta,Corporate,Printer,Technology,Machines,South,Tamil Nadu,12,6056.11,0.15,61772.32,10225.24,Standard
+SS-00363,2024-05-29,C-0024,Diya Sharma,Home Office,Folder,Office Supplies,Storage,South,Kerala,7,105.41,0.2,590.3,79.51,Standard
+SS-00364,2025-04-26,C-0008,Meera Gupta,Consumer,Headphones,Technology,Accessories,South,Karnataka,3,4914.7,0.15,12532.48,4529.86,First Class
+SS-00365,2025-10-19,C-0054,Aditya Khanna,Home Office,Laptop,Technology,Computers,North,Uttar Pradesh,9,65667.1,0.15,502353.32,35352.41,First Class
+SS-00366,2025-04-01,C-0072,Dev Kapoor,Consumer,Bookcase,Furniture,Storage,West,Goa,11,9917.08,0.1,98179.09,19261.35,First Class
+SS-00367,2025-12-20,C-0122,Aarav Khanna,Home Office,Notebook,Office Supplies,Paper,East,Odisha,10,120.32,0.25,902.4,194.3,First Class
+SS-00368,2025-04-02,C-0134,Meera Das,Consumer,Folder,Office Supplies,Storage,North,Uttar Pradesh,3,169.87,0.1,458.65,195.34,Same Day
+SS-00369,2025-09-05,C-0140,Kavya Jain,Consumer,Backpack,Office Supplies,Accessories,East,Odisha,2,1908.79,0.05,3626.7,1424.26,Same Day
+SS-00370,2024-10-07,C-0161,Ananya Mehta,Home Office,Phone,Technology,Phones,North,Haryana,1,43661.12,0.05,41478.06,13044.61,Same Day
+SS-00371,2024-10-04,C-0035,Aditya Nair,Consumer,Printer,Technology,Machines,South,Tamil Nadu,7,7219.23,0.05,48007.88,13886.45,Second Class
+SS-00372,2024-08-05,C-0104,Vihaan Mishra,Home Office,Printer,Technology,Machines,Central,Chhattisgarh,8,13405.81,0.15,91159.51,14593.51,Second Class
+SS-00373,2025-08-26,C-0101,Ishaan Patel,Consumer,Phone,Technology,Phones,North,Delhi,8,30152.28,0.0,241218.24,79501.2,Same Day
+SS-00374,2024-05-21,C-0006,Yash Choudhary,Home Office,Headphones,Technology,Accessories,South,Tamil Nadu,9,5274.67,0.2,37977.62,-324.76,Same Day
+SS-00375,2024-09-02,C-0144,Aanya Gupta,Home Office,Printer,Technology,Machines,Central,Chhattisgarh,3,6782.79,0.05,19330.95,6242.22,First Class
+SS-00376,2025-12-24,C-0168,Priya Patel,Home Office,Pen Pack,Office Supplies,Writing,West,Gujarat,2,121.02,0.05,229.94,106.68,Same Day
+SS-00377,2024-07-30,C-0085,Yash Malhotra,Home Office,Pen Pack,Office Supplies,Writing,Central,Madhya Pradesh,5,143.21,0.2,572.84,10.89,First Class
+SS-00378,2025-06-05,C-0027,Kavya Das,Consumer,Laptop,Technology,Computers,Central,Chhattisgarh,5,70806.16,0.1,318627.72,79098.12,Standard
+SS-00379,2024-12-13,C-0016,Kabir Kapoor,Home Office,Desk,Furniture,Tables,North,Delhi,1,7859.38,0.1,7073.44,892.54,Same Day
+SS-00380,2024-01-04,C-0017,Neha Jain,Consumer,Bookcase,Furniture,Storage,West,Maharashtra,10,11384.48,0.05,108152.56,21275.36,First Class
+SS-00381,2024-02-16,C-0052,Reyansh Singh,Home Office,Backpack,Office Supplies,Accessories,Central,Chhattisgarh,11,2372.25,0.0,26094.75,4722.08,First Class
+SS-00382,2025-10-28,C-0047,Rohan Patel,Home Office,Laptop,Technology,Computers,North,Delhi,9,70486.77,0.2,507504.74,95299.34,Same Day
+SS-00383,2025-08-20,C-0018,Arjun Das,Consumer,Notebook,Office Supplies,Paper,Central,Madhya Pradesh,7,110.19,0.15,655.63,102.07,First Class
+SS-00384,2024-10-01,C-0128,Tara Nair,Corporate,Stapler,Office Supplies,Tools,East,Bihar,12,543.41,0.2,5216.74,1405.78,Second Class
+SS-00385,2025-02-10,C-0158,Vihaan Rao,Home Office,Headphones,Technology,Accessories,East,Bihar,5,6009.76,0.15,25541.48,10921.43,Second Class
+SS-00386,2024-08-26,C-0030,Reyansh Singh,Corporate,Backpack,Office Supplies,Accessories,East,Odisha,1,1468.05,0.05,1394.65,682.08,Second Class
+SS-00387,2025-04-14,C-0167,Arjun Bansal,Corporate,Pen Pack,Office Supplies,Writing,West,Goa,5,146.83,0.2,587.32,219.82,Same Day
+SS-00388,2024-01-20,C-0143,Arjun Kapoor,Consumer,Notebook,Office Supplies,Paper,East,West Bengal,10,201.51,0.0,2015.1,1012.5,Standard
+SS-00389,2024-02-22,C-0062,Diya Kumar,Home Office,Pen Pack,Office Supplies,Writing,South,Kerala,9,177.84,0.2,1280.45,-30.13,Same Day
+SS-00390,2025-05-14,C-0028,Priya Kumar,Home Office,Pen Pack,Office Supplies,Writing,North,Punjab,7,232.59,0.15,1383.91,564.42,Second Class
+SS-00391,2025-01-24,C-0157,Ira Gupta,Home Office,Notebook,Office Supplies,Paper,North,Haryana,9,117.8,0.15,901.17,382.05,Second Class
+SS-00392,2025-01-02,C-0037,Tara Khanna,Home Office,Chair,Furniture,Chairs,East,Bihar,1,5312.29,0.0,5312.29,1592.39,Standard
+SS-00393,2024-04-08,C-0172,Ishaan Das,Corporate,Headphones,Technology,Accessories,North,Haryana,12,5549.81,0.2,53278.18,15539.5,Second Class
+SS-00394,2025-05-24,C-0066,Vihaan Saxena,Home Office,Desk,Furniture,Tables,North,Haryana,2,13247.04,0.02,25964.2,8871.0,Standard
+SS-00395,2024-09-26,C-0176,Aditya Khanna,Consumer,Keyboard,Technology,Accessories,East,Bihar,8,1345.72,0.05,10227.47,4918.67,Same Day
+SS-00396,2025-10-21,C-0126,Tara Khanna,Consumer,Desk,Furniture,Tables,North,Haryana,2,13766.69,0.15,23403.37,7219.23,First Class
+SS-00397,2024-01-01,C-0125,Neha Mehta,Home Office,Keyboard,Technology,Accessories,East,West Bengal,10,3912.43,0.0,39124.3,18358.5,Second Class
+SS-00398,2025-06-17,C-0065,Reyansh Verma,Consumer,Bookcase,Furniture,Storage,North,Uttar Pradesh,2,7933.06,0.05,15072.81,7104.01,Same Day
+SS-00399,2025-11-17,C-0076,Kabir Singh,Consumer,Headphones,Technology,Accessories,East,Assam,2,1226.16,0.02,2403.27,1002.87,Standard
+SS-00400,2025-10-23,C-0146,Ishaan Bansal,Home Office,Desk,Furniture,Tables,South,Telangana,5,9671.64,0.2,38686.56,13669.06,First Class
+SS-00401,2025-06-14,C-0118,Ishaan Rao,Home Office,Pen Pack,Office Supplies,Writing,West,Goa,6,360.87,0.1,1948.7,310.4,First Class
+SS-00402,2024-08-11,C-0119,Diya Roy,Home Office,Stapler,Office Supplies,Tools,Central,Chhattisgarh,3,689.7,0.02,2027.72,663.11,Second Class
+SS-00403,2024-05-22,C-0123,Dev Kumar,Consumer,Headphones,Technology,Accessories,South,Kerala,8,6631.16,0.25,39786.96,7738.8,Standard
+SS-00404,2025-05-18,C-0160,Rohan Verma,Home Office,Headphones,Technology,Accessories,East,West Bengal,10,4948.2,0.25,37111.5,-2132.0,First Class
+SS-00405,2025-02-19,C-0009,Kavya Mehta,Home Office,Printer,Technology,Machines,North,Uttar Pradesh,1,6895.93,0.0,6895.93,1522.42,Same Day
+SS-00406,2025-09-01,C-0148,Yash Nair,Home Office,Headphones,Technology,Accessories,North,Haryana,5,2677.8,0.2,10711.2,-147.4,Second Class
+SS-00407,2024-03-26,C-0038,Sanya Jain,Corporate,Folder,Office Supplies,Storage,East,Odisha,11,161.74,0.1,1601.23,512.56,First Class
+SS-00408,2024-12-10,C-0108,Meera Das,Home Office,Notebook,Office Supplies,Paper,East,Bihar,5,112.12,0.0,560.6,121.15,Second Class
+SS-00409,2024-12-23,C-0099,Aanya Saxena,Corporate,Desk,Furniture,Tables,West,Rajasthan,9,11918.6,0.05,101904.03,41683.59,Standard
+SS-00410,2025-10-12,C-0115,Aanya Mehta,Home Office,Laptop,Technology,Computers,East,Assam,11,53252.26,0.0,585774.86,212746.49,Same Day
+SS-00411,2025-07-01,C-0158,Kavya Joshi,Consumer,Monitor,Technology,Accessories,West,Rajasthan,11,15706.88,0.2,138220.54,5240.88,Same Day
+SS-00412,2025-08-12,C-0040,Reyansh Mishra,Corporate,Bookcase,Furniture,Storage,West,Maharashtra,3,10660.5,0.25,23986.12,27.94,Same Day
+SS-00413,2024-08-14,C-0140,Rohan Kumar,Consumer,Printer,Technology,Machines,East,Odisha,11,9543.84,0.1,94484.02,22544.57,Second Class
+SS-00414,2025-06-22,C-0010,Kavya Kapoor,Corporate,Notebook,Office Supplies,Paper,North,Uttar Pradesh,4,131.9,0.1,474.84,92.12,First Class
+SS-00415,2025-03-12,C-0030,Vihaan Sharma,Corporate,Notebook,Office Supplies,Paper,North,Uttar Pradesh,9,116.79,0.02,1030.09,393.61,Standard
+SS-00416,2025-07-31,C-0030,Sanya Malhotra,Home Office,Pen Pack,Office Supplies,Writing,Central,Chhattisgarh,7,417.95,0.05,2779.37,1247.35,Same Day
+SS-00417,2024-09-14,C-0167,Neha Choudhary,Consumer,Notebook,Office Supplies,Paper,Central,Madhya Pradesh,9,183.0,0.02,1614.06,618.57,Standard
+SS-00418,2024-08-21,C-0174,Rohan Choudhary,Home Office,Backpack,Office Supplies,Accessories,North,Uttar Pradesh,6,1131.64,0.2,5431.87,1697.17,Second Class
+SS-00419,2025-12-15,C-0001,Ananya Kapoor,Corporate,Printer,Technology,Machines,East,Odisha,5,9973.11,0.05,47372.27,16529.72,Second Class
+SS-00420,2025-05-27,C-0084,Ishaan Das,Home Office,Chair,Furniture,Chairs,North,Uttar Pradesh,5,9724.24,0.25,36465.9,-1045.3,First Class
+SS-00421,2024-06-18,C-0149,Rohan Jain,Home Office,Chair,Furniture,Chairs,East,Assam,4,5421.0,0.0,21684.0,10136.28,Second Class
+SS-00422,2024-04-14,C-0022,Arjun Khanna,Home Office,Folder,Office Supplies,Storage,Central,Chhattisgarh,2,303.64,0.05,576.92,230.82,Same Day
+SS-00423,2024-07-01,C-0024,Arjun Malhotra,Home Office,Chair,Furniture,Chairs,East,Bihar,4,11431.25,0.1,41152.5,14337.34,Same Day
+SS-00424,2025-03-18,C-0010,Reyansh Kumar,Home Office,Printer,Technology,Machines,North,Uttar Pradesh,10,8902.17,0.1,80119.53,19102.53,Same Day
+SS-00425,2024-08-15,C-0055,Dev Patel,Corporate,Monitor,Technology,Accessories,East,Assam,8,17798.96,0.25,106793.76,-5833.84,Second Class
+SS-00426,2024-03-08,C-0162,Ira Das,Corporate,Chair,Furniture,Chairs,North,Uttar Pradesh,5,8567.67,0.2,34270.68,-835.72,Standard
+SS-00427,2024-09-22,C-0146,Priya Das,Home Office,Bookcase,Furniture,Storage,West,Rajasthan,11,10650.59,0.1,105440.84,46087.59,First Class
+SS-00428,2025-01-17,C-0044,Tara Patel,Corporate,Chair,Furniture,Chairs,Central,Madhya Pradesh,2,7060.76,0.02,13839.09,6267.59,Same Day
+SS-00429,2025-12-17,C-0096,Tara Verma,Home Office,Keyboard,Technology,Accessories,North,Delhi,11,1639.24,0.02,17671.01,6478.73,First Class
+SS-00430,2024-05-19,C-0156,Kabir Roy,Corporate,Phone,Technology,Phones,East,Assam,2,34777.47,0.2,55643.95,2547.99,Second Class
+SS-00431,2025-09-07,C-0153,Aarav Patel,Home Office,Headphones,Technology,Accessories,Central,Chhattisgarh,12,2809.39,0.02,33038.43,16191.87,Second Class
+SS-00432,2025-03-09,C-0074,Ishaan Das,Corporate,Backpack,Office Supplies,Accessories,Central,Madhya Pradesh,2,1005.04,0.02,1969.88,327.04,Second Class
+SS-00433,2025-05-08,C-0117,Rohan Malhotra,Home Office,Phone,Technology,Phones,West,Gujarat,3,44514.39,0.05,126866.01,39854.76,Second Class
+SS-00434,2024-02-05,C-0046,Ananya Gupta,Consumer,Keyboard,Technology,Accessories,South,Tamil Nadu,6,920.59,0.25,4142.65,481.1,Second Class
+SS-00435,2024-10-24,C-0050,Tara Roy,Corporate,Laptop,Technology,Computers,Central,Madhya Pradesh,9,75529.77,0.15,577802.74,52782.97,Second Class
+SS-00436,2025-06-30,C-0111,Vihaan Singh,Consumer,Desk,Furniture,Tables,North,Delhi,8,15361.59,0.02,120434.87,53941.99,Second Class
+SS-00437,2025-01-03,C-0123,Ishaan Saxena,Consumer,Keyboard,Technology,Accessories,East,Bihar,2,2687.41,0.2,4299.86,320.68,Second Class
+SS-00438,2024-05-03,C-0039,Aanya Gupta,Corporate,Printer,Technology,Machines,Central,Chhattisgarh,2,9243.0,0.25,13864.5,3030.74,Second Class
+SS-00439,2025-10-02,C-0178,Yash Mehta,Corporate,Backpack,Office Supplies,Accessories,North,Uttar Pradesh,12,1472.66,0.05,16788.32,5625.44,Same Day
+SS-00440,2024-09-06,C-0104,Diya Sharma,Home Office,Phone,Technology,Phones,Central,Madhya Pradesh,9,25861.36,0.02,228097.2,69600.0,Same Day
+SS-00441,2024-10-08,C-0023,Ishaan Khanna,Consumer,Laptop,Technology,Computers,East,West Bengal,6,57755.1,0.25,259897.95,-11523.57,Second Class
+SS-00442,2024-02-15,C-0051,Neha Kumar,Corporate,Phone,Technology,Phones,Central,Madhya Pradesh,6,18070.58,0.0,108423.48,21779.46,Second Class
+SS-00443,2024-12-25,C-0053,Reyansh Roy,Corporate,Backpack,Office Supplies,Accessories,South,Karnataka,4,2123.05,0.02,8322.36,4072.64,Same Day
+SS-00444,2025-10-07,C-0038,Reyansh Jain,Home Office,Printer,Technology,Machines,East,Assam,7,12310.28,0.02,84448.52,19785.53,Second Class
+SS-00445,2025-02-10,C-0093,Vihaan Singh,Home Office,Printer,Technology,Machines,West,Goa,9,6478.53,0.1,52476.09,13648.38,Second Class
+SS-00446,2024-08-18,C-0029,Kabir Jain,Consumer,Desk,Furniture,Tables,South,Telangana,6,11526.33,0.25,51868.49,-3364.7,Same Day
+SS-00447,2024-12-29,C-0163,Aarav Sharma,Corporate,Laptop,Technology,Computers,Central,Chhattisgarh,8,67409.12,0.1,485345.66,126718.22,First Class
+SS-00448,2024-10-14,C-0169,Priya Rao,Consumer,Bookcase,Furniture,Storage,Central,Madhya Pradesh,2,13963.66,0.25,20945.49,6334.65,First Class
+SS-00449,2024-12-12,C-0150,Aditya Kumar,Corporate,Bookcase,Furniture,Storage,West,Rajasthan,1,11542.65,0.25,8656.99,273.28,Standard
+SS-00450,2024-01-13,C-0129,Kavya Verma,Consumer,Desk,Furniture,Tables,South,Kerala,9,9753.13,0.1,79000.35,28961.97,First Class
+SS-00451,2024-09-14,C-0003,Vihaan Gupta,Consumer,Stapler,Office Supplies,Tools,East,Bihar,12,330.34,0.15,3369.47,592.91,First Class
+SS-00452,2025-09-28,C-0048,Tara Sharma,Consumer,Desk,Furniture,Tables,West,Gujarat,7,7409.44,0.25,38899.56,12892.11,Same Day
+SS-00453,2024-07-17,C-0103,Ishaan Sharma,Home Office,Headphones,Technology,Accessories,South,Tamil Nadu,5,1887.12,0.0,9435.6,4456.65,First Class
+SS-00454,2025-09-06,C-0025,Yash Choudhary,Consumer,Phone,Technology,Phones,Central,Madhya Pradesh,5,23010.96,0.0,115054.8,56147.25,Second Class
+SS-00455,2025-10-15,C-0116,Arjun Singh,Home Office,Printer,Technology,Machines,East,Bihar,1,11424.15,0.05,10852.94,2216.52,Second Class
+SS-00456,2024-08-12,C-0169,Kabir Choudhary,Corporate,Printer,Technology,Machines,West,Maharashtra,4,7395.0,0.02,28988.4,5086.08,Standard
+SS-00457,2024-09-14,C-0028,Aanya Roy,Home Office,Bookcase,Furniture,Storage,Central,Madhya Pradesh,1,8044.83,0.15,6838.11,1804.89,Same Day
+SS-00458,2025-09-18,C-0068,Rohan Kumar,Home Office,Bookcase,Furniture,Storage,West,Gujarat,2,10137.17,0.15,17233.19,1359.07,Same Day
+SS-00459,2024-09-08,C-0108,Kabir Gupta,Corporate,Printer,Technology,Machines,South,Telangana,11,10807.19,0.15,101047.23,8839.62,First Class
+SS-00460,2025-08-19,C-0002,Vihaan Choudhary,Corporate,Chair,Furniture,Chairs,North,Haryana,10,8262.17,0.25,61966.27,1580.27,Second Class
+SS-00461,2025-12-27,C-0142,Aanya Joshi,Consumer,Desk,Furniture,Tables,North,Haryana,5,10544.15,0.05,50084.71,14462.96,Standard
+SS-00462,2025-01-16,C-0088,Sanya Joshi,Consumer,Folder,Office Supplies,Storage,South,Karnataka,10,244.3,0.25,1832.25,54.55,Standard
+SS-00463,2024-11-17,C-0169,Reyansh Singh,Corporate,Notebook,Office Supplies,Paper,Central,Madhya Pradesh,12,239.76,0.25,2157.84,186.6,Standard
+SS-00464,2025-08-22,C-0010,Ira Nair,Home Office,Pen Pack,Office Supplies,Writing,East,Assam,7,184.81,0.0,1293.67,551.32,Same Day
+SS-00465,2024-03-13,C-0096,Aarav Mehta,Corporate,Desk,Furniture,Tables,East,Bihar,8,13310.63,0.1,95836.54,16107.42,Same Day
+SS-00466,2024-06-21,C-0058,Neha Kapoor,Home Office,Headphones,Technology,Accessories,North,Punjab,5,3982.29,0.1,17920.31,8239.85,Same Day
+SS-00467,2024-02-22,C-0164,Reyansh Sharma,Consumer,Printer,Technology,Machines,West,Maharashtra,4,6266.02,0.15,21304.47,6814.27,First Class
+SS-00468,2025-11-12,C-0008,Ishaan Kumar,Consumer,Printer,Technology,Machines,South,Telangana,12,13537.97,0.05,154332.86,75580.34,Second Class
+SS-00469,2024-11-12,C-0111,Kabir Joshi,Consumer,Monitor,Technology,Accessories,North,Uttar Pradesh,3,10973.94,0.15,27983.55,11178.72,First Class
+SS-00470,2025-08-26,C-0033,Dev Mishra,Consumer,Bookcase,Furniture,Storage,North,Delhi,4,5091.19,0.05,19346.52,3593.84,Second Class
+SS-00471,2024-11-04,C-0091,Tara Khanna,Home Office,Stapler,Office Supplies,Tools,West,Maharashtra,8,451.11,0.25,2706.66,581.78,Standard
+SS-00472,2024-07-14,C-0059,Meera Jain,Corporate,Keyboard,Technology,Accessories,East,Odisha,4,3671.32,0.02,14391.57,3921.73,Standard
+SS-00473,2025-10-19,C-0027,Neha Kumar,Corporate,Phone,Technology,Phones,East,Odisha,1,36749.3,0.1,33074.37,13024.92,Second Class
+SS-00474,2025-08-15,C-0179,Ishaan Choudhary,Corporate,Laptop,Technology,Computers,South,Karnataka,6,68696.41,0.05,391569.54,76391.7,Standard
+SS-00475,2024-06-09,C-0041,Reyansh Das,Corporate,Monitor,Technology,Accessories,North,Uttar Pradesh,8,16326.99,0.2,104492.74,2785.22,Standard
+SS-00476,2025-11-26,C-0149,Diya Choudhary,Corporate,Keyboard,Technology,Accessories,North,Uttar Pradesh,12,1847.29,0.1,19950.73,3462.97,Second Class
+SS-00477,2025-01-06,C-0023,Priya Malhotra,Consumer,Keyboard,Technology,Accessories,West,Gujarat,2,2151.04,0.02,4216.04,2126.48,First Class
+SS-00478,2025-02-15,C-0084,Neha Saxena,Consumer,Stapler,Office Supplies,Tools,South,Karnataka,1,261.52,0.15,222.29,64.62,First Class
+SS-00479,2025-08-05,C-0112,Kabir Kapoor,Home Office,Phone,Technology,Phones,East,Odisha,10,31478.11,0.25,236085.82,-18195.87,Same Day
+SS-00480,2024-05-29,C-0078,Ananya Bansal,Home Office,Phone,Technology,Phones,Central,Madhya Pradesh,10,40035.07,0.0,400350.7,187667.2,First Class
+SS-00481,2024-12-09,C-0056,Ishaan Saxena,Consumer,Stapler,Office Supplies,Tools,Central,Chhattisgarh,3,244.34,0.05,696.37,138.25,Second Class
+SS-00482,2025-09-24,C-0156,Kavya Mehta,Home Office,Chair,Furniture,Chairs,West,Rajasthan,10,4429.71,0.0,44297.1,16795.1,Standard
+SS-00483,2025-09-14,C-0083,Arjun Bansal,Corporate,Printer,Technology,Machines,South,Telangana,5,7074.78,0.2,28299.12,7083.77,Standard
+SS-00484,2025-03-14,C-0024,Sanya Joshi,Consumer,Phone,Technology,Phones,North,Delhi,10,17744.07,0.2,141952.56,2082.86,Same Day
+SS-00485,2025-04-14,C-0075,Aanya Khanna,Consumer,Folder,Office Supplies,Storage,South,Telangana,6,90.52,0.15,461.65,151.27,First Class
+SS-00486,2024-08-03,C-0164,Priya Gupta,Consumer,Folder,Office Supplies,Storage,East,Assam,12,258.15,0.05,2942.91,730.95,Same Day
+SS-00487,2025-10-29,C-0164,Vihaan Mishra,Consumer,Notebook,Office Supplies,Paper,South,Tamil Nadu,5,201.19,0.02,985.83,228.48,First Class
+SS-00488,2025-06-12,C-0143,Ishaan Mishra,Consumer,Monitor,Technology,Accessories,East,Odisha,4,10630.29,0.0,42521.16,9423.32,First Class
+SS-00489,2024-04-25,C-0115,Priya Patel,Corporate,Bookcase,Furniture,Storage,North,Delhi,10,13420.11,0.02,131517.08,42438.28,Same Day
+SS-00490,2025-09-15,C-0058,Reyansh Jain,Consumer,Laptop,Technology,Computers,South,Kerala,11,62884.36,0.0,691727.96,181465.24,Standard
+SS-00491,2025-08-07,C-0153,Ishaan Mishra,Corporate,Phone,Technology,Phones,West,Rajasthan,9,34613.37,0.25,233640.25,14010.37,Second Class
+SS-00492,2024-01-03,C-0096,Kavya Bansal,Corporate,Monitor,Technology,Accessories,Central,Madhya Pradesh,11,10469.49,0.15,97889.73,16628.77,Second Class
+SS-00493,2025-03-30,C-0089,Sanya Nair,Consumer,Phone,Technology,Phones,West,Gujarat,10,14600.21,0.15,124101.78,37440.39,Same Day
+SS-00494,2024-01-18,C-0158,Dev Rao,Home Office,Notebook,Office Supplies,Paper,North,Uttar Pradesh,5,157.67,0.2,630.68,159.88,Same Day
+SS-00495,2024-04-05,C-0037,Kabir Gupta,Home Office,Headphones,Technology,Accessories,Central,Chhattisgarh,3,1673.94,0.1,4519.64,556.04,Second Class
+SS-00496,2024-04-08,C-0107,Aarav Jain,Consumer,Notebook,Office Supplies,Paper,North,Punjab,4,88.86,0.1,319.9,53.54,Standard
+SS-00497,2025-03-27,C-0002,Reyansh Joshi,Home Office,Bookcase,Furniture,Storage,South,Kerala,12,11063.46,0.15,112847.29,39396.49,Standard
+SS-00498,2024-09-27,C-0110,Ananya Joshi,Consumer,Phone,Technology,Phones,West,Goa,10,28412.29,0.2,227298.32,55102.02,First Class
+SS-00499,2025-01-08,C-0049,Sanya Roy,Consumer,Headphones,Technology,Accessories,Central,Chhattisgarh,11,1666.72,0.15,15583.83,5802.74,Same Day
+SS-00500,2025-03-26,C-0015,Rohan Verma,Corporate,Bookcase,Furniture,Storage,West,Maharashtra,2,11059.47,0.25,16589.2,3753.62,First Class
+SS-00501,2024-03-27,C-0019,Ananya Joshi,Home Office,Chair,Furniture,Chairs,South,Tamil Nadu,8,7499.33,0.02,58794.75,16925.79,First Class
+SS-00502,2025-08-19,C-0132,Dev Jain,Home Office,Backpack,Office Supplies,Accessories,East,Bihar,8,1577.82,0.2,10098.05,2468.85,First Class
+SS-00503,2024-07-15,C-0152,Sanya Saxena,Corporate,Monitor,Technology,Accessories,North,Punjab,8,10639.16,0.02,83411.01,19362.45,Same Day
+SS-00504,2025-05-01,C-0099,Tara Saxena,Home Office,Folder,Office Supplies,Storage,South,Tamil Nadu,3,154.17,0.2,370.01,92.9,Standard
+SS-00505,2024-08-21,C-0172,Sanya Sharma,Consumer,Backpack,Office Supplies,Accessories,East,Odisha,3,1810.35,0.2,4344.84,1264.2,Standard
+SS-00506,2024-03-17,C-0036,Ira Patel,Consumer,Bookcase,Furniture,Storage,North,Punjab,1,10955.95,0.2,8764.76,287.23,First Class
+SS-00507,2024-09-27,C-0054,Ira Mehta,Consumer,Headphones,Technology,Accessories,South,Tamil Nadu,6,5526.47,0.1,29842.94,13794.92,Second Class
+SS-00508,2024-04-21,C-0009,Sanya Malhotra,Home Office,Phone,Technology,Phones,West,Goa,10,34747.59,0.0,347475.9,168795.1,Second Class
+SS-00509,2025-11-08,C-0068,Priya Sharma,Corporate,Pen Pack,Office Supplies,Writing,East,Bihar,6,186.24,0.25,838.08,31.98,Second Class
+SS-00510,2025-02-05,C-0050,Priya Rao,Home Office,Monitor,Technology,Accessories,West,Goa,2,14299.05,0.25,21448.57,3750.37,First Class
+SS-00511,2025-07-23,C-0073,Vihaan Patel,Home Office,Laptop,Technology,Computers,Central,Madhya Pradesh,1,54290.96,0.0,54290.96,24534.64,Same Day
+SS-00512,2025-11-27,C-0144,Kabir Verma,Home Office,Stapler,Office Supplies,Tools,South,Telangana,3,181.18,0.0,543.54,113.58,Second Class
+SS-00513,2025-04-07,C-0012,Vihaan Sharma,Corporate,Stapler,Office Supplies,Tools,North,Uttar Pradesh,2,224.39,0.15,381.46,62.6,First Class
+SS-00514,2025-05-31,C-0027,Aanya Nair,Home Office,Pen Pack,Office Supplies,Writing,South,Kerala,5,250.5,0.05,1189.88,468.28,First Class
+SS-00515,2024-07-18,C-0139,Vihaan Mehta,Consumer,Printer,Technology,Machines,East,Odisha,3,11840.8,0.0,35522.4,17115.54,Standard
+SS-00516,2024-12-23,C-0142,Priya Verma,Home Office,Backpack,Office Supplies,Accessories,Central,Madhya Pradesh,12,757.07,0.15,7722.11,394.55,First Class
+SS-00517,2024-07-03,C-0132,Ishaan Roy,Consumer,Backpack,Office Supplies,Accessories,Central,Chhattisgarh,10,859.88,0.05,8168.86,3289.96,First Class
+SS-00518,2024-05-28,C-0099,Rohan Sharma,Corporate,Laptop,Technology,Computers,Central,Chhattisgarh,8,57248.01,0.2,366387.26,-4196.1,Second Class
+SS-00519,2025-01-02,C-0127,Vihaan Gupta,Consumer,Chair,Furniture,Chairs,South,Tamil Nadu,2,6545.58,0.2,10472.93,-93.93,Same Day
+SS-00520,2024-07-15,C-0144,Ishaan Singh,Corporate,Stapler,Office Supplies,Tools,Central,Chhattisgarh,10,499.41,0.05,4744.4,2269.7,Same Day
+SS-00521,2025-04-13,C-0104,Rohan Choudhary,Corporate,Folder,Office Supplies,Storage,Central,Chhattisgarh,11,204.95,0.25,1690.84,183.95,Same Day
+SS-00522,2025-05-24,C-0116,Tara Patel,Corporate,Folder,Office Supplies,Storage,South,Karnataka,11,335.76,0.1,3324.02,837.03,Second Class
+SS-00523,2024-09-04,C-0029,Rohan Jain,Corporate,Printer,Technology,Machines,Central,Chhattisgarh,6,9688.25,0.1,52316.55,21386.31,Same Day
+SS-00524,2024-07-23,C-0036,Meera Kumar,Home Office,Bookcase,Furniture,Storage,East,Bihar,10,8071.81,0.1,72646.29,29915.19,Standard
+SS-00525,2024-08-11,C-0070,Ira Mehta,Corporate,Monitor,Technology,Accessories,Central,Madhya Pradesh,1,9599.29,0.2,7679.43,2192.48,First Class
+SS-00526,2024-03-05,C-0119,Arjun Joshi,Corporate,Desk,Furniture,Tables,East,Bihar,3,11808.28,0.25,26568.63,1955.88,First Class
+SS-00527,2024-10-28,C-0146,Vihaan Kapoor,Corporate,Bookcase,Furniture,Storage,East,Odisha,12,10741.44,0.05,122452.42,19337.02,First Class
+SS-00528,2024-01-16,C-0076,Kavya Joshi,Consumer,Phone,Technology,Phones,South,Tamil Nadu,12,21021.04,0.05,239639.86,90316.54,First Class
+SS-00529,2024-04-04,C-0062,Vihaan Malhotra,Home Office,Headphones,Technology,Accessories,East,Bihar,4,6197.63,0.2,19832.42,3137.22,Standard
+SS-00530,2024-11-14,C-0007,Dev Bansal,Corporate,Monitor,Technology,Accessories,Central,Chhattisgarh,5,10030.35,0.1,45136.58,11654.38,Second Class
+SS-00531,2024-05-15,C-0076,Yash Jain,Consumer,Laptop,Technology,Computers,North,Punjab,12,73357.07,0.05,836270.6,287467.52,First Class
+SS-00532,2024-08-16,C-0135,Ishaan Saxena,Consumer,Pen Pack,Office Supplies,Writing,West,Rajasthan,9,110.02,0.25,742.63,-28.75,Same Day
+SS-00533,2025-08-30,C-0111,Priya Joshi,Corporate,Notebook,Office Supplies,Paper,North,Haryana,5,150.23,0.15,638.48,262.48,Second Class
+SS-00534,2025-04-27,C-0026,Meera Das,Home Office,Laptop,Technology,Computers,South,Kerala,9,54972.9,0.05,470018.29,110835.14,Second Class
+SS-00535,2025-02-21,C-0062,Tara Mehta,Consumer,Monitor,Technology,Accessories,East,Bihar,9,13633.61,0.02,120248.44,37213.36,First Class
+SS-00536,2025-04-21,C-0121,Vihaan Mishra,Consumer,Laptop,Technology,Computers,Central,Chhattisgarh,10,65294.69,0.2,522357.52,115762.02,Second Class
+SS-00537,2024-06-14,C-0049,Arjun Jain,Corporate,Keyboard,Technology,Accessories,North,Punjab,6,3764.33,0.05,21456.68,9500.72,Same Day
+SS-00538,2024-07-17,C-0032,Sanya Rao,Consumer,Keyboard,Technology,Accessories,East,Assam,3,1535.11,0.0,4605.33,1419.57,Standard
+SS-00539,2024-06-07,C-0010,Neha Joshi,Corporate,Pen Pack,Office Supplies,Writing,South,Kerala,3,108.26,0.25,243.59,32.38,Second Class
+SS-00540,2024-07-06,C-0050,Aditya Patel,Corporate,Phone,Technology,Phones,West,Gujarat,11,14683.41,0.2,129214.01,18053.18,First Class
+SS-00541,2025-10-26,C-0097,Arjun Verma,Corporate,Stapler,Office Supplies,Tools,South,Telangana,4,695.17,0.0,2780.68,858.76,First Class
+SS-00542,2025-03-22,C-0136,Vihaan Sharma,Home Office,Folder,Office Supplies,Storage,East,Odisha,7,254.76,0.05,1694.15,356.52,Standard
+SS-00543,2024-09-20,C-0046,Aditya Choudhary,Home Office,Headphones,Technology,Accessories,West,Gujarat,12,5120.6,0.1,55302.48,5947.92,Standard
+SS-00544,2024-10-23,C-0010,Arjun Roy,Corporate,Printer,Technology,Machines,South,Kerala,4,8162.6,0.02,31997.39,11376.67,Second Class
+SS-00545,2025-08-02,C-0022,Aarav Das,Corporate,Bookcase,Furniture,Storage,East,Bihar,4,12778.89,0.0,51115.56,14392.32,First Class
+SS-00546,2024-02-08,C-0113,Kavya Jain,Consumer,Printer,Technology,Machines,North,Punjab,9,14440.86,0.2,103974.19,29123.89,Same Day
+SS-00547,2025-06-26,C-0078,Priya Joshi,Home Office,Backpack,Office Supplies,Accessories,West,Maharashtra,11,2874.17,0.15,26873.49,5037.39,Same Day
+SS-00548,2024-01-09,C-0037,Arjun Joshi,Corporate,Backpack,Office Supplies,Accessories,North,Uttar Pradesh,2,2503.5,0.1,4506.3,1744.66,Same Day
+SS-00549,2025-08-29,C-0094,Ishaan Joshi,Consumer,Monitor,Technology,Accessories,North,Haryana,12,10991.23,0.02,129256.86,36357.18,Same Day
+SS-00550,2024-07-07,C-0149,Meera Gupta,Consumer,Chair,Furniture,Chairs,North,Haryana,4,10381.46,0.05,39449.55,14385.59,First Class
+SS-00551,2024-06-30,C-0011,Ira Roy,Consumer,Headphones,Technology,Accessories,Central,Chhattisgarh,2,3282.19,0.02,6433.09,1913.01,First Class
+SS-00552,2024-09-22,C-0061,Reyansh Kumar,Consumer,Headphones,Technology,Accessories,South,Telangana,11,6181.11,0.15,57793.38,7761.2,Same Day
+SS-00553,2024-07-02,C-0109,Ananya Roy,Consumer,Printer,Technology,Machines,West,Maharashtra,4,10449.74,0.25,31349.22,7487.74,First Class
+SS-00554,2025-02-28,C-0065,Dev Mehta,Consumer,Printer,Technology,Machines,East,Assam,3,13204.99,0.02,38822.67,18855.6,Standard
+SS-00555,2025-09-26,C-0005,Meera Patel,Consumer,Pen Pack,Office Supplies,Writing,South,Karnataka,5,441.25,0.25,1654.69,-116.26,Second Class
+SS-00556,2025-05-16,C-0114,Kavya Gupta,Corporate,Desk,Furniture,Tables,East,Bihar,3,10647.99,0.2,25555.18,9446.44,Same Day
+SS-00557,2025-04-12,C-0152,Yash Verma,Corporate,Keyboard,Technology,Accessories,Central,Chhattisgarh,6,705.31,0.25,3173.89,237.67,Second Class
+SS-00558,2025-01-27,C-0040,Yash Roy,Consumer,Bookcase,Furniture,Storage,East,Odisha,6,7877.06,0.2,37809.89,373.49,First Class
+SS-00559,2024-12-07,C-0027,Ananya Nair,Consumer,Chair,Furniture,Chairs,Central,Chhattisgarh,7,11759.49,0.05,78200.61,12775.6,Same Day
+SS-00560,2025-10-10,C-0023,Aarav Kumar,Consumer,Stapler,Office Supplies,Tools,West,Goa,12,625.74,0.1,6757.99,1505.59,Second Class
+SS-00561,2025-03-08,C-0159,Diya Bansal,Consumer,Chair,Furniture,Chairs,Central,Madhya Pradesh,4,6605.73,0.15,22459.48,2913.48,Same Day
+SS-00562,2025-01-17,C-0169,Ananya Rao,Consumer,Pen Pack,Office Supplies,Writing,East,Assam,10,299.52,0.02,2935.3,1388.7,Second Class
+SS-00563,2025-05-11,C-0002,Diya Sharma,Consumer,Backpack,Office Supplies,Accessories,West,Maharashtra,8,711.89,0.2,4556.1,544.42,Standard
+SS-00564,2024-07-29,C-0170,Tara Bansal,Consumer,Laptop,Technology,Computers,North,Punjab,2,60951.07,0.25,91426.6,10362.02,Same Day
+SS-00565,2024-05-14,C-0122,Priya Kapoor,Corporate,Phone,Technology,Phones,East,Bihar,2,17815.64,0.1,32068.15,14041.27,First Class
+SS-00566,2024-07-07,C-0072,Aanya Khanna,Consumer,Phone,Technology,Phones,Central,Madhya Pradesh,6,18188.94,0.25,81850.23,16279.23,Same Day
+SS-00567,2025-08-09,C-0052,Rohan Jain,Home Office,Notebook,Office Supplies,Paper,West,Goa,3,194.21,0.25,436.97,36.23,Second Class
+SS-00568,2024-02-26,C-0008,Ishaan Mehta,Home Office,Bookcase,Furniture,Storage,East,West Bengal,12,9887.36,0.0,118648.32,43286.52,Standard
+SS-00569,2024-05-28,C-0137,Kavya Sharma,Consumer,Laptop,Technology,Computers,West,Gujarat,5,53983.63,0.02,264519.79,113265.24,Same Day
+SS-00570,2024-09-02,C-0030,Priya Choudhary,Consumer,Bookcase,Furniture,Storage,South,Kerala,11,12726.31,0.2,111991.53,5071.53,Same Day
+SS-00571,2025-03-18,C-0039,Reyansh Mishra,Corporate,Monitor,Technology,Accessories,West,Goa,11,10235.83,0.15,95705.01,27622.71,First Class
+SS-00572,2024-03-16,C-0092,Aanya Kumar,Consumer,Phone,Technology,Phones,Central,Madhya Pradesh,10,36411.43,0.15,309497.15,94865.86,Same Day
+SS-00573,2024-04-24,C-0045,Vihaan Kumar,Corporate,Stapler,Office Supplies,Tools,West,Rajasthan,10,259.72,0.1,2337.48,604.68,Standard
+SS-00574,2025-06-23,C-0080,Sanya Sharma,Home Office,Chair,Furniture,Chairs,North,Uttar Pradesh,8,9984.53,0.05,75882.43,21445.95,First Class
+SS-00575,2025-05-25,C-0108,Neha Patel,Home Office,Phone,Technology,Phones,North,Delhi,6,36574.4,0.0,219446.4,110208.12,First Class
+SS-00576,2025-03-25,C-0084,Ira Verma,Home Office,Phone,Technology,Phones,West,Rajasthan,11,44726.18,0.05,467388.58,116997.44,Standard
+SS-00577,2025-12-02,C-0103,Reyansh Das,Consumer,Laptop,Technology,Computers,South,Karnataka,4,64360.66,0.2,205954.11,44368.27,First Class
+SS-00578,2025-12-04,C-0024,Diya Roy,Consumer,Keyboard,Technology,Accessories,East,West Bengal,3,1425.77,0.15,3635.71,1448.08,First Class
+SS-00579,2024-07-27,C-0027,Ishaan Das,Home Office,Printer,Technology,Machines,East,Assam,10,9808.11,0.02,96119.48,24731.58,Second Class
+SS-00580,2025-11-29,C-0038,Kavya Kumar,Home Office,Headphones,Technology,Accessories,East,Bihar,3,5609.96,0.25,12622.41,3611.19,First Class
+SS-00581,2025-12-13,C-0148,Kavya Choudhary,Corporate,Folder,Office Supplies,Storage,North,Uttar Pradesh,3,205.92,0.02,605.4,263.7,Same Day
+SS-00582,2024-01-16,C-0041,Arjun Jain,Consumer,Laptop,Technology,Computers,South,Kerala,7,73777.35,0.2,413153.16,83726.37,Same Day
+SS-00583,2025-11-04,C-0122,Ananya Patel,Consumer,Folder,Office Supplies,Storage,East,Assam,9,135.81,0.25,916.72,108.79,Same Day
+SS-00584,2025-01-21,C-0042,Reyansh Singh,Consumer,Headphones,Technology,Accessories,South,Tamil Nadu,7,6300.02,0.1,39690.13,6856.98,Standard
+SS-00585,2025-04-07,C-0042,Diya Mishra,Home Office,Bookcase,Furniture,Storage,Central,Chhattisgarh,1,11990.73,0.0,11990.73,5606.71,Same Day
+SS-00586,2025-07-22,C-0137,Vihaan Joshi,Home Office,Printer,Technology,Machines,West,Goa,8,11507.82,0.05,87459.43,34366.79,First Class
+SS-00587,2024-01-15,C-0123,Reyansh Rao,Home Office,Pen Pack,Office Supplies,Writing,North,Punjab,4,197.01,0.0,788.04,153.76,Same Day
+SS-00588,2025-02-02,C-0040,Kavya Patel,Home Office,Printer,Technology,Machines,South,Tamil Nadu,9,11836.95,0.02,104401.9,42667.21,Second Class
+SS-00589,2024-04-09,C-0027,Meera Malhotra,Consumer,Printer,Technology,Machines,Central,Madhya Pradesh,11,9764.91,0.15,91301.91,18978.89,Same Day
+SS-00590,2024-12-12,C-0164,Aditya Nair,Consumer,Printer,Technology,Machines,South,Karnataka,11,11101.0,0.25,91583.25,16511.99,First Class
+SS-00591,2025-09-22,C-0027,Priya Joshi,Consumer,Stapler,Office Supplies,Tools,South,Kerala,9,250.91,0.02,2213.03,668.45,First Class
+SS-00592,2024-04-22,C-0052,Yash Verma,Corporate,Phone,Technology,Phones,Central,Madhya Pradesh,7,37145.68,0.25,195014.82,16774.87,Second Class
+SS-00593,2025-03-25,C-0080,Aditya Kumar,Home Office,Printer,Technology,Machines,West,Rajasthan,8,8968.58,0.1,64573.78,9057.86,Second Class
+SS-00594,2025-12-11,C-0064,Dev Saxena,Corporate,Laptop,Technology,Computers,Central,Madhya Pradesh,5,71705.04,0.05,340598.94,57394.59,Standard
+SS-00595,2024-09-25,C-0014,Reyansh Saxena,Home Office,Backpack,Office Supplies,Accessories,West,Maharashtra,12,2073.13,0.2,19902.05,7450.25,Second Class
+SS-00596,2025-03-26,C-0125,Reyansh Sharma,Corporate,Pen Pack,Office Supplies,Writing,North,Uttar Pradesh,2,324.75,0.05,617.02,124.6,Standard
+SS-00597,2024-03-01,C-0125,Ananya Verma,Corporate,Notebook,Office Supplies,Paper,Central,Madhya Pradesh,3,127.27,0.05,362.72,135.71,Same Day
+SS-00598,2025-01-01,C-0087,Vihaan Bansal,Consumer,Folder,Office Supplies,Storage,Central,Madhya Pradesh,3,327.49,0.05,933.35,213.02,Second Class
+SS-00599,2024-01-20,C-0086,Ishaan Mehta,Corporate,Bookcase,Furniture,Storage,West,Maharashtra,1,6345.78,0.2,5076.62,1369.05,Standard
+SS-00600,2024-02-01,C-0089,Dev Rao,Home Office,Chair,Furniture,Chairs,Central,Chhattisgarh,7,5493.0,0.0,38451.0,11233.25,Standard
+SS-00601,2024-03-05,C-0157,Yash Choudhary,Corporate,Printer,Technology,Machines,West,Rajasthan,8,7484.84,0.05,56884.78,9445.02,Second Class
+SS-00602,2024-01-09,C-0077,Ira Patel,Consumer,Laptop,Technology,Computers,Central,Chhattisgarh,5,55884.9,0.2,223539.6,63235.9,Standard
+SS-00603,2024-09-18,C-0015,Diya Rao,Corporate,Folder,Office Supplies,Storage,Central,Chhattisgarh,10,221.08,0.2,1768.64,-4.26,Second Class
+SS-00604,2025-11-30,C-0103,Aanya Rao,Consumer,Printer,Technology,Machines,East,Assam,4,13875.5,0.02,54391.96,18565.08,Second Class
+SS-00605,2024-01-24,C-0175,Ira Singh,Consumer,Backpack,Office Supplies,Accessories,Central,Chhattisgarh,9,1946.53,0.2,14015.02,4303.93,Same Day
+SS-00606,2024-04-21,C-0066,Aanya Kapoor,Consumer,Keyboard,Technology,Accessories,South,Karnataka,1,942.63,0.05,895.5,251.18,Second Class
+SS-00607,2025-01-29,C-0001,Kabir Gupta,Corporate,Pen Pack,Office Supplies,Writing,Central,Madhya Pradesh,9,181.29,0.0,1631.61,482.4,Same Day
+SS-00608,2024-06-08,C-0048,Aarav Joshi,Consumer,Monitor,Technology,Accessories,East,Bihar,6,12230.75,0.02,71916.81,25546.77,Second Class
+SS-00609,2024-02-04,C-0016,Ishaan Sharma,Corporate,Printer,Technology,Machines,Central,Madhya Pradesh,7,9706.42,0.15,57753.2,10737.49,Standard
+SS-00610,2025-08-02,C-0153,Ananya Choudhary,Consumer,Chair,Furniture,Chairs,South,Karnataka,4,5954.88,0.25,17864.64,4599.16,Second Class
+SS-00611,2024-11-23,C-0136,Arjun Patel,Corporate,Laptop,Technology,Computers,South,Kerala,10,73601.91,0.25,552014.33,119161.63,Same Day
+SS-00612,2024-12-28,C-0106,Kavya Singh,Consumer,Chair,Furniture,Chairs,Central,Chhattisgarh,7,4780.36,0.15,28443.14,1258.36,First Class
+SS-00613,2024-04-16,C-0037,Yash Nair,Consumer,Desk,Furniture,Tables,South,Telangana,11,10588.95,0.05,110654.53,22480.18,Standard
+SS-00614,2025-01-23,C-0027,Yash Jain,Home Office,Phone,Technology,Phones,East,Bihar,1,17852.73,0.05,16960.09,7108.79,First Class
+SS-00615,2025-10-04,C-0141,Priya Bansal,Home Office,Laptop,Technology,Computers,West,Maharashtra,1,55486.78,0.0,55486.78,23644.14,Second Class
+SS-00616,2024-08-29,C-0131,Neha Rao,Corporate,Desk,Furniture,Tables,South,Telangana,1,8212.24,0.15,6980.4,666.67,Second Class
+SS-00617,2024-10-11,C-0097,Aarav Roy,Home Office,Laptop,Technology,Computers,West,Gujarat,6,66512.95,0.0,399077.7,74015.4,Second Class
+SS-00618,2024-03-31,C-0079,Neha Saxena,Consumer,Stapler,Office Supplies,Tools,North,Haryana,9,689.25,0.25,4652.44,149.38,Standard
+SS-00619,2024-12-20,C-0044,Aanya Choudhary,Consumer,Keyboard,Technology,Accessories,West,Rajasthan,11,3491.09,0.1,34561.79,9218.78,Second Class
+SS-00620,2025-06-11,C-0008,Ananya Khanna,Corporate,Notebook,Office Supplies,Paper,East,Odisha,2,173.05,0.2,276.88,-4.28,First Class
+SS-00621,2024-06-11,C-0163,Priya Verma,Corporate,Bookcase,Furniture,Storage,West,Rajasthan,4,7092.18,0.0,28368.72,7521.64,Standard
+SS-00622,2025-01-12,C-0027,Aanya Roy,Corporate,Keyboard,Technology,Accessories,Central,Chhattisgarh,11,1069.18,0.2,9408.78,2700.65,Standard
+SS-00623,2025-06-16,C-0158,Aarav Kumar,Consumer,Chair,Furniture,Chairs,Central,Madhya Pradesh,7,6320.53,0.05,42031.52,9642.17,Second Class
+SS-00624,2024-04-08,C-0069,Tara Joshi,Corporate,Folder,Office Supplies,Storage,East,Assam,1,164.21,0.1,147.79,30.4,First Class
+SS-00625,2025-05-17,C-0077,Meera Verma,Consumer,Stapler,Office Supplies,Tools,South,Karnataka,4,520.73,0.1,1874.63,547.23,Standard
+SS-00626,2025-11-11,C-0135,Priya Nair,Corporate,Chair,Furniture,Chairs,North,Punjab,11,9907.44,0.1,98083.66,35577.59,First Class
+SS-00627,2024-11-07,C-0023,Priya Mehta,Corporate,Laptop,Technology,Computers,West,Goa,5,63733.48,0.1,286800.66,87365.06,Second Class
+SS-00628,2024-11-01,C-0053,Priya Mehta,Corporate,Headphones,Technology,Accessories,North,Punjab,4,4432.86,0.1,15958.3,5222.26,First Class
+SS-00629,2024-08-01,C-0102,Tara Gupta,Consumer,Backpack,Office Supplies,Accessories,East,Odisha,12,827.2,0.02,9727.87,4712.71,Second Class
+SS-00630,2024-08-08,C-0148,Rohan Bansal,Corporate,Headphones,Technology,Accessories,East,West Bengal,9,1320.52,0.2,9507.74,673.52,Second Class
+SS-00631,2025-08-02,C-0161,Ananya Saxena,Home Office,Backpack,Office Supplies,Accessories,South,Tamil Nadu,1,1995.79,0.05,1896.0,656.54,First Class
+SS-00632,2024-03-04,C-0074,Priya Saxena,Corporate,Bookcase,Furniture,Storage,West,Maharashtra,6,11225.81,0.05,63987.12,20356.62,Second Class
+SS-00633,2025-11-04,C-0146,Vihaan Malhotra,Home Office,Backpack,Office Supplies,Accessories,South,Tamil Nadu,2,1628.41,0.25,2442.62,18.4,Second Class
+SS-00634,2025-09-14,C-0100,Aditya Malhotra,Corporate,Printer,Technology,Machines,South,Karnataka,2,12380.71,0.0,24761.42,8213.0,Second Class
+SS-00635,2025-01-28,C-0139,Reyansh Patel,Consumer,Chair,Furniture,Chairs,Central,Chhattisgarh,5,5080.24,0.15,21591.02,1717.22,Same Day
+SS-00636,2024-09-06,C-0149,Aditya Kapoor,Consumer,Chair,Furniture,Chairs,West,Maharashtra,7,6271.16,0.1,39508.31,13576.18,Second Class
+SS-00637,2024-12-04,C-0173,Priya Mishra,Consumer,Chair,Furniture,Chairs,South,Kerala,7,9063.01,0.0,63441.07,31636.99,Second Class
+SS-00638,2025-07-02,C-0132,Neha Gupta,Corporate,Pen Pack,Office Supplies,Writing,West,Maharashtra,4,233.25,0.05,886.35,384.87,Standard
+SS-00639,2024-09-11,C-0160,Ishaan Malhotra,Corporate,Notebook,Office Supplies,Paper,North,Haryana,8,68.81,0.15,467.91,92.07,Same Day
+SS-00640,2025-11-15,C-0170,Neha Sharma,Consumer,Phone,Technology,Phones,North,Uttar Pradesh,8,40633.25,0.15,276306.1,77940.82,Second Class
+SS-00641,2025-03-08,C-0011,Reyansh Mishra,Home Office,Stapler,Office Supplies,Tools,East,Assam,12,277.32,0.05,3161.45,1138.01,Second Class
+SS-00642,2024-05-01,C-0031,Aditya Jain,Corporate,Stapler,Office Supplies,Tools,West,Goa,11,491.43,0.0,5405.73,2660.35,Same Day
+SS-00643,2024-09-05,C-0069,Reyansh Khanna,Corporate,Headphones,Technology,Accessories,North,Haryana,10,6678.53,0.15,56767.5,12521.9,First Class
+SS-00644,2025-10-24,C-0125,Ishaan Jain,Corporate,Notebook,Office Supplies,Paper,Central,Chhattisgarh,5,140.34,0.1,631.53,73.48,Standard
+SS-00645,2024-09-23,C-0138,Kabir Mehta,Home Office,Phone,Technology,Phones,West,Rajasthan,5,29725.83,0.2,118903.32,-2572.68,First Class
+SS-00646,2025-01-07,C-0155,Yash Jain,Corporate,Keyboard,Technology,Accessories,West,Gujarat,5,1188.99,0.25,4458.71,353.31,Second Class
+SS-00647,2024-02-04,C-0166,Meera Kapoor,Consumer,Bookcase,Furniture,Storage,Central,Chhattisgarh,9,12784.97,0.05,109311.49,25290.46,Same Day
+SS-00648,2024-08-27,C-0071,Ira Gupta,Home Office,Bookcase,Furniture,Storage,North,Uttar Pradesh,6,5907.67,0.0,35446.02,16206.0,Second Class
+SS-00649,2024-02-14,C-0094,Yash Kumar,Consumer,Bookcase,Furniture,Storage,North,Delhi,2,13234.99,0.2,21175.98,704.12,Second Class
+SS-00650,2025-01-26,C-0112,Aarav Kapoor,Corporate,Desk,Furniture,Tables,East,Assam,5,17009.64,0.02,83347.24,36921.39,Same Day
+SS-00651,2024-08-09,C-0039,Vihaan Roy,Consumer,Monitor,Technology,Accessories,West,Gujarat,4,17298.76,0.1,62275.54,14502.78,Standard
+SS-00652,2025-12-12,C-0061,Arjun Das,Home Office,Laptop,Technology,Computers,Central,Chhattisgarh,4,53925.86,0.02,211389.37,51688.17,First Class
+SS-00653,2024-02-21,C-0164,Kavya Nair,Corporate,Folder,Office Supplies,Storage,West,Maharashtra,10,300.38,0.0,3003.8,1245.5,Second Class
+SS-00654,2025-07-21,C-0073,Ira Roy,Home Office,Bookcase,Furniture,Storage,North,Punjab,6,13337.78,0.25,60020.01,-4252.95,First Class
+SS-00655,2024-09-20,C-0009,Rohan Choudhary,Consumer,Notebook,Office Supplies,Paper,East,Bihar,4,194.1,0.25,582.3,177.34,Second Class
+SS-00656,2025-08-27,C-0010,Dev Jain,Consumer,Backpack,Office Supplies,Accessories,East,West Bengal,3,1084.31,0.25,2439.7,27.73,First Class
+SS-00657,2025-10-24,C-0171,Vihaan Khanna,Corporate,Pen Pack,Office Supplies,Writing,North,Punjab,3,243.23,0.0,729.69,249.78,First Class
+SS-00658,2025-07-31,C-0062,Ananya Kapoor,Home Office,Printer,Technology,Machines,South,Tamil Nadu,1,8873.63,0.2,7098.9,1334.44,Second Class
+SS-00659,2024-01-26,C-0160,Neha Singh,Consumer,Folder,Office Supplies,Storage,West,Maharashtra,9,209.94,0.05,1794.99,669.72,First Class
+SS-00660,2025-05-22,C-0052,Ishaan Nair,Corporate,Desk,Furniture,Tables,South,Tamil Nadu,8,17714.37,0.0,141714.96,36234.88,First Class
+SS-00661,2025-04-27,C-0137,Ira Kumar,Consumer,Pen Pack,Office Supplies,Writing,East,Assam,2,189.79,0.05,360.6,88.54,Same Day
+SS-00662,2025-04-23,C-0119,Vihaan Malhotra,Home Office,Monitor,Technology,Accessories,Central,Chhattisgarh,10,16256.08,0.05,154432.76,55581.76,Second Class
+SS-00663,2024-10-04,C-0056,Kabir Choudhary,Corporate,Bookcase,Furniture,Storage,West,Rajasthan,8,11641.47,0.0,93131.76,43730.64,Second Class
+SS-00664,2025-01-30,C-0064,Aditya Roy,Consumer,Backpack,Office Supplies,Accessories,East,Odisha,3,867.3,0.02,2549.86,1260.88,First Class
+SS-00665,2024-02-11,C-0083,Ananya Patel,Consumer,Printer,Technology,Machines,West,Goa,5,9902.45,0.0,49512.25,18161.0,Same Day
+SS-00666,2025-01-19,C-0104,Neha Jain,Corporate,Phone,Technology,Phones,North,Haryana,1,23320.71,0.1,20988.64,5278.65,Standard
+SS-00667,2024-07-15,C-0073,Vihaan Kapoor,Corporate,Bookcase,Furniture,Storage,West,Goa,7,11630.65,0.25,61060.91,16297.87,First Class
+SS-00668,2025-12-19,C-0145,Aditya Jain,Consumer,Notebook,Office Supplies,Paper,South,Kerala,4,139.78,0.02,547.94,228.42,First Class
+SS-00669,2025-10-10,C-0136,Aanya Das,Consumer,Printer,Technology,Machines,Central,Madhya Pradesh,4,6192.47,0.05,23531.39,9949.59,Standard
+SS-00670,2024-06-29,C-0030,Neha Gupta,Consumer,Pen Pack,Office Supplies,Writing,West,Goa,9,212.44,0.2,1529.57,177.68,Standard
+SS-00671,2024-04-28,C-0148,Aanya Saxena,Corporate,Folder,Office Supplies,Storage,West,Rajasthan,11,117.98,0.02,1271.82,611.6,Same Day
+SS-00672,2025-11-22,C-0159,Vihaan Rao,Consumer,Desk,Furniture,Tables,East,West Bengal,6,16263.41,0.15,82943.39,16921.97,Standard
+SS-00673,2025-12-14,C-0143,Arjun Das,Consumer,Stapler,Office Supplies,Tools,North,Haryana,9,278.24,0.02,2454.08,1239.98,First Class
+SS-00674,2025-07-29,C-0120,Reyansh Mishra,Home Office,Bookcase,Furniture,Storage,South,Kerala,2,9160.23,0.0,18320.46,8290.1,Standard
+SS-00675,2025-12-08,C-0139,Aditya Kumar,Home Office,Monitor,Technology,Accessories,West,Rajasthan,7,13113.03,0.02,89955.39,33313.49,Standard
+SS-00676,2025-12-05,C-0087,Vihaan Roy,Home Office,Desk,Furniture,Tables,North,Haryana,12,15786.6,0.05,179967.24,69789.6,First Class
+SS-00677,2024-06-06,C-0045,Priya Kumar,Home Office,Chair,Furniture,Chairs,South,Karnataka,3,9435.47,0.05,26891.09,5619.62,First Class
+SS-00678,2024-06-14,C-0125,Rohan Rao,Consumer,Laptop,Technology,Computers,Central,Chhattisgarh,11,68267.29,0.02,735921.39,338187.9,Standard
+SS-00679,2025-06-21,C-0011,Vihaan Patel,Home Office,Notebook,Office Supplies,Paper,East,Assam,3,111.39,0.1,300.75,49.83,Standard
+SS-00680,2025-01-06,C-0039,Aarav Mishra,Corporate,Pen Pack,Office Supplies,Writing,West,Gujarat,12,155.7,0.25,1401.3,73.5,First Class
+SS-00681,2025-02-01,C-0129,Aditya Khanna,Consumer,Stapler,Office Supplies,Tools,West,Gujarat,12,594.99,0.05,6782.89,2489.89,Second Class
+SS-00682,2024-05-01,C-0005,Neha Mishra,Home Office,Phone,Technology,Phones,Central,Chhattisgarh,10,41513.23,0.05,394375.68,169130.29,Same Day
+SS-00683,2024-05-16,C-0180,Ira Mishra,Home Office,Laptop,Technology,Computers,Central,Chhattisgarh,4,65625.66,0.15,223127.24,91532.6,Standard
+SS-00684,2025-03-16,C-0172,Sanya Das,Home Office,Laptop,Technology,Computers,Central,Chhattisgarh,12,56982.24,0.1,615408.19,76737.91,Second Class
+SS-00685,2025-09-21,C-0157,Priya Choudhary,Corporate,Phone,Technology,Phones,East,Assam,4,40438.2,0.2,129402.24,20021.04,Standard
+SS-00686,2025-10-07,C-0097,Diya Patel,Home Office,Backpack,Office Supplies,Accessories,West,Rajasthan,9,2735.87,0.15,20929.41,7685.19,Standard
+SS-00687,2025-08-29,C-0001,Rohan Verma,Consumer,Printer,Technology,Machines,West,Maharashtra,3,11038.77,0.05,31460.49,14436.84,Same Day
+SS-00688,2024-05-31,C-0155,Rohan Khanna,Consumer,Folder,Office Supplies,Storage,North,Punjab,5,201.24,0.25,754.65,-59.25,Standard
+SS-00689,2024-10-21,C-0146,Aditya Nair,Consumer,Stapler,Office Supplies,Tools,Central,Madhya Pradesh,3,359.6,0.25,809.1,-8.49,First Class
+SS-00690,2025-07-22,C-0103,Tara Choudhary,Corporate,Printer,Technology,Machines,South,Tamil Nadu,11,13206.16,0.0,145267.76,33357.39,First Class
+SS-00691,2025-01-09,C-0180,Aditya Mishra,Consumer,Phone,Technology,Phones,West,Rajasthan,9,22003.14,0.0,198028.26,67331.34,Second Class
+SS-00692,2024-06-14,C-0161,Sanya Malhotra,Home Office,Stapler,Office Supplies,Tools,Central,Chhattisgarh,5,440.98,0.2,1763.92,219.02,Standard
+SS-00693,2024-11-12,C-0057,Meera Roy,Consumer,Bookcase,Furniture,Storage,East,Odisha,6,7244.96,0.0,43469.76,21756.6,First Class
+SS-00694,2024-09-06,C-0166,Vihaan Roy,Home Office,Notebook,Office Supplies,Paper,North,Haryana,11,145.83,0.1,1443.72,495.08,First Class
+SS-00695,2024-09-10,C-0022,Meera Sharma,Home Office,Monitor,Technology,Accessories,North,Delhi,2,12517.23,0.0,25034.46,6353.4,Same Day
+SS-00696,2024-05-29,C-0011,Dev Malhotra,Consumer,Monitor,Technology,Accessories,West,Rajasthan,3,13735.45,0.0,41206.35,14174.22,First Class
+SS-00697,2025-03-22,C-0024,Arjun Mishra,Consumer,Headphones,Technology,Accessories,East,Odisha,3,1789.28,0.02,5260.48,1871.14,Second Class
+SS-00698,2025-05-05,C-0098,Neha Joshi,Corporate,Headphones,Technology,Accessories,North,Uttar Pradesh,11,6492.52,0.15,60705.06,24375.69,Second Class
+SS-00699,2024-06-28,C-0004,Sanya Jain,Home Office,Desk,Furniture,Tables,South,Telangana,10,10986.35,0.2,87890.8,24873.3,First Class
+SS-00700,2025-09-22,C-0180,Aditya Patel,Consumer,Chair,Furniture,Chairs,Central,Chhattisgarh,12,5978.91,0.2,57397.54,14176.18,Same Day
+SS-00701,2024-11-26,C-0164,Sanya Joshi,Home Office,Laptop,Technology,Computers,South,Kerala,12,77428.71,0.1,836230.07,341331.71,Standard
+SS-00702,2024-11-24,C-0091,Vihaan Roy,Home Office,Stapler,Office Supplies,Tools,South,Karnataka,8,661.34,0.25,3968.04,-285.4,Standard
+SS-00703,2024-08-22,C-0098,Vihaan Jain,Home Office,Monitor,Technology,Accessories,East,Odisha,12,15241.53,0.02,179240.39,56849.39,Standard
+SS-00704,2025-07-04,C-0011,Aditya Saxena,Corporate,Chair,Furniture,Chairs,East,Assam,5,4297.2,0.1,19337.4,8524.0,Standard
+SS-00705,2024-04-22,C-0144,Kabir Choudhary,Corporate,Chair,Furniture,Chairs,West,Maharashtra,10,11331.86,0.05,107652.67,52126.67,Same Day
+SS-00706,2025-12-07,C-0133,Dev Kapoor,Consumer,Desk,Furniture,Tables,South,Kerala,5,16091.12,0.25,60341.7,6317.15,Second Class
+SS-00707,2024-06-10,C-0042,Tara Roy,Home Office,Printer,Technology,Machines,South,Tamil Nadu,11,12053.74,0.0,132591.14,38961.23,Second Class
+SS-00708,2024-05-09,C-0072,Vihaan Kapoor,Consumer,Backpack,Office Supplies,Accessories,South,Karnataka,12,2229.75,0.0,26757.0,8151.84,Same Day
+SS-00709,2024-03-02,C-0005,Tara Kumar,Corporate,Laptop,Technology,Computers,Central,Chhattisgarh,9,67376.73,0.15,515431.98,42369.12,Same Day
+SS-00710,2025-03-14,C-0020,Arjun Kumar,Home Office,Keyboard,Technology,Accessories,Central,Madhya Pradesh,10,2133.08,0.15,18131.18,2830.48,Standard
+SS-00711,2024-10-21,C-0024,Kavya Kapoor,Home Office,Laptop,Technology,Computers,West,Maharashtra,5,67736.67,0.25,254012.51,29854.36,First Class
+SS-00712,2025-08-26,C-0082,Priya Gupta,Home Office,Monitor,Technology,Accessories,South,Kerala,10,9278.89,0.05,88149.45,23460.45,Same Day
+SS-00713,2024-08-01,C-0031,Ananya Jain,Corporate,Stapler,Office Supplies,Tools,Central,Chhattisgarh,8,365.91,0.15,2488.19,363.63,Second Class
+SS-00714,2025-10-29,C-0055,Meera Mehta,Corporate,Phone,Technology,Phones,North,Uttar Pradesh,6,30554.95,0.15,155830.24,14198.87,Second Class
+SS-00715,2024-12-26,C-0155,Ira Mehta,Home Office,Notebook,Office Supplies,Paper,South,Telangana,11,162.44,0.15,1518.81,414.08,Standard
+SS-00716,2025-05-20,C-0065,Rohan Rao,Corporate,Laptop,Technology,Computers,South,Kerala,5,63468.71,0.0,317343.55,76994.6,Standard
+SS-00717,2024-06-30,C-0011,Kabir Roy,Corporate,Pen Pack,Office Supplies,Writing,West,Maharashtra,5,357.89,0.1,1610.5,253.35,Standard
+SS-00718,2024-06-17,C-0066,Yash Mishra,Home Office,Chair,Furniture,Chairs,West,Goa,3,5625.01,0.25,12656.27,2493.71,Second Class
+SS-00719,2024-05-16,C-0092,Aanya Singh,Consumer,Printer,Technology,Machines,North,Uttar Pradesh,3,11668.0,0.02,34303.92,13511.76,First Class
+SS-00720,2025-01-14,C-0042,Priya Malhotra,Home Office,Stapler,Office Supplies,Tools,West,Goa,6,322.9,0.25,1453.05,190.59,Standard
+SS-00721,2025-11-04,C-0115,Dev Singh,Consumer,Backpack,Office Supplies,Accessories,West,Maharashtra,1,2126.54,0.02,2084.01,417.43,First Class
+SS-00722,2024-02-15,C-0110,Aarav Kapoor,Consumer,Chair,Furniture,Chairs,South,Kerala,9,7308.7,0.1,59200.47,7471.98,Second Class
+SS-00723,2024-11-29,C-0028,Meera Verma,Corporate,Phone,Technology,Phones,South,Kerala,7,29726.58,0.1,187277.45,42391.38,Second Class
+SS-00724,2024-06-13,C-0031,Reyansh Gupta,Corporate,Laptop,Technology,Computers,East,West Bengal,3,54173.16,0.0,162519.48,50634.39,Second Class
+SS-00725,2024-06-06,C-0023,Aditya Saxena,Home Office,Monitor,Technology,Accessories,East,Bihar,7,12488.5,0.05,83048.52,23472.99,Standard
+SS-00726,2025-10-17,C-0069,Priya Kapoor,Corporate,Bookcase,Furniture,Storage,East,West Bengal,9,5992.12,0.02,52850.5,12688.54,First Class
+SS-00727,2025-02-09,C-0042,Kabir Mishra,Home Office,Stapler,Office Supplies,Tools,East,Bihar,6,547.29,0.05,3119.55,1330.89,Same Day
+SS-00728,2025-04-04,C-0180,Arjun Joshi,Corporate,Laptop,Technology,Computers,West,Goa,12,62301.96,0.1,672861.17,258017.57,Standard
+SS-00729,2025-03-02,C-0021,Ira Malhotra,Consumer,Chair,Furniture,Chairs,South,Karnataka,8,4863.11,0.05,36959.64,14109.88,First Class
+SS-00730,2025-05-16,C-0011,Kavya Khanna,Home Office,Pen Pack,Office Supplies,Writing,South,Telangana,1,369.17,0.0,369.17,104.51,Same Day
+SS-00731,2024-06-29,C-0017,Aarav Saxena,Corporate,Laptop,Technology,Computers,West,Gujarat,5,71902.84,0.2,287611.36,106858.16,First Class
+SS-00732,2024-10-08,C-0020,Ishaan Verma,Home Office,Pen Pack,Office Supplies,Writing,East,Odisha,9,386.09,0.05,3301.07,875.3,Standard
+SS-00733,2025-02-24,C-0084,Arjun Mishra,Corporate,Printer,Technology,Machines,East,West Bengal,1,6635.07,0.05,6303.32,2484.32,Standard
+SS-00734,2024-01-03,C-0063,Rohan Roy,Home Office,Monitor,Technology,Accessories,West,Goa,6,15698.94,0.05,89483.96,21620.66,Standard
+SS-00735,2024-04-09,C-0115,Vihaan Kapoor,Home Office,Bookcase,Furniture,Storage,West,Rajasthan,4,12433.44,0.02,48739.08,16473.8,Same Day
+SS-00736,2025-05-25,C-0152,Arjun Singh,Corporate,Notebook,Office Supplies,Paper,North,Haryana,1,137.96,0.1,124.16,48.92,First Class
+SS-00737,2025-03-21,C-0012,Tara Sharma,Corporate,Laptop,Technology,Computers,South,Tamil Nadu,3,57367.61,0.0,172102.83,67055.04,Second Class
+SS-00738,2024-06-16,C-0090,Ira Khanna,Corporate,Bookcase,Furniture,Storage,West,Gujarat,7,8961.17,0.2,50182.55,6522.36,Same Day
+SS-00739,2024-01-02,C-0046,Reyansh Choudhary,Corporate,Phone,Technology,Phones,Central,Madhya Pradesh,2,17479.88,0.25,26219.82,-714.46,Second Class
+SS-00740,2024-04-11,C-0129,Ananya Malhotra,Corporate,Backpack,Office Supplies,Accessories,North,Haryana,8,1877.43,0.15,12766.52,2186.44,Same Day
+SS-00741,2024-10-24,C-0044,Priya Das,Corporate,Folder,Office Supplies,Storage,North,Delhi,7,139.54,0.1,879.1,186.94,Standard
+SS-00742,2025-07-13,C-0039,Ira Verma,Home Office,Notebook,Office Supplies,Paper,East,West Bengal,1,194.02,0.05,184.32,77.96,First Class
+SS-00743,2025-10-27,C-0162,Vihaan Rao,Corporate,Bookcase,Furniture,Storage,South,Telangana,3,8841.47,0.05,25198.19,4230.11,Same Day
+SS-00744,2024-03-15,C-0102,Neha Nair,Consumer,Pen Pack,Office Supplies,Writing,South,Telangana,3,123.82,0.05,352.89,148.59,First Class
+SS-00745,2024-04-29,C-0055,Aditya Khanna,Home Office,Notebook,Office Supplies,Paper,Central,Chhattisgarh,6,203.07,0.0,1218.42,436.74,First Class
+SS-00746,2025-07-04,C-0135,Vihaan Sharma,Consumer,Monitor,Technology,Accessories,North,Punjab,3,12570.43,0.15,32054.6,13551.14,Same Day
+SS-00747,2025-10-21,C-0118,Aditya Nair,Corporate,Backpack,Office Supplies,Accessories,West,Gujarat,5,1190.78,0.1,5358.51,1656.91,Second Class
+SS-00748,2024-01-30,C-0083,Diya Verma,Home Office,Stapler,Office Supplies,Tools,West,Goa,8,337.67,0.1,2431.22,667.22,Same Day
+SS-00749,2024-04-13,C-0023,Ira Patel,Corporate,Phone,Technology,Phones,Central,Chhattisgarh,10,39143.75,0.1,352293.75,74511.05,First Class
+SS-00750,2024-10-23,C-0014,Ishaan Mishra,Corporate,Chair,Furniture,Chairs,Central,Chhattisgarh,6,5079.66,0.1,27430.16,4836.2,Standard
+SS-00751,2025-01-03,C-0078,Ira Rao,Corporate,Bookcase,Furniture,Storage,North,Punjab,2,9243.62,0.2,14789.79,2687.71,Same Day
+SS-00752,2024-05-29,C-0088,Yash Mishra,Home Office,Notebook,Office Supplies,Paper,East,Odisha,6,192.5,0.05,1097.25,436.53,Standard
+SS-00753,2025-09-15,C-0164,Neha Choudhary,Home Office,Pen Pack,Office Supplies,Writing,North,Delhi,2,283.51,0.2,453.62,177.4,Standard
+SS-00754,2025-11-12,C-0131,Dev Singh,Consumer,Phone,Technology,Phones,South,Karnataka,8,16711.54,0.25,100269.24,-1757.16,Standard
+SS-00755,2025-02-08,C-0134,Priya Bansal,Corporate,Stapler,Office Supplies,Tools,West,Rajasthan,11,311.9,0.0,3430.9,1506.89,Standard
+SS-00756,2024-05-18,C-0141,Meera Verma,Home Office,Pen Pack,Office Supplies,Writing,West,Goa,10,235.59,0.02,2308.78,571.48,Second Class
+SS-00757,2025-03-13,C-0088,Neha Mehta,Home Office,Bookcase,Furniture,Storage,Central,Chhattisgarh,2,13855.57,0.15,23554.47,913.33,First Class
+SS-00758,2025-02-27,C-0116,Tara Roy,Consumer,Headphones,Technology,Accessories,East,West Bengal,9,2486.77,0.2,17904.74,4148.06,Second Class
+SS-00759,2025-11-08,C-0162,Arjun Mehta,Home Office,Keyboard,Technology,Accessories,Central,Chhattisgarh,4,2948.89,0.05,11205.78,4822.14,Same Day
+SS-00760,2024-01-07,C-0128,Kavya Sharma,Corporate,Laptop,Technology,Computers,North,Punjab,2,59406.16,0.02,116436.07,51106.67,Standard
+SS-00761,2024-09-02,C-0092,Yash Khanna,Corporate,Laptop,Technology,Computers,North,Punjab,11,64232.34,0.2,565244.59,123756.51,First Class
+SS-00762,2024-04-14,C-0176,Ishaan Singh,Corporate,Notebook,Office Supplies,Paper,North,Uttar Pradesh,8,72.54,0.15,493.27,146.87,Second Class
+SS-00763,2024-03-13,C-0113,Ira Jain,Corporate,Backpack,Office Supplies,Accessories,East,Odisha,6,1207.11,0.0,7242.66,2492.22,Standard
+SS-00764,2024-02-02,C-0176,Ishaan Mishra,Home Office,Folder,Office Supplies,Storage,South,Kerala,11,250.81,0.1,2483.02,480.36,Second Class
+SS-00765,2025-12-03,C-0119,Ishaan Kapoor,Home Office,Folder,Office Supplies,Storage,East,West Bengal,11,238.79,0.05,2495.36,1181.52,Second Class
+SS-00766,2025-01-19,C-0146,Rohan Saxena,Consumer,Notebook,Office Supplies,Paper,South,Telangana,3,134.18,0.02,394.49,110.45,Second Class
+SS-00767,2024-11-16,C-0042,Ira Patel,Corporate,Desk,Furniture,Tables,East,Bihar,6,13829.82,0.05,78829.97,11664.35,Standard
+SS-00768,2024-07-29,C-0068,Aditya Saxena,Consumer,Notebook,Office Supplies,Paper,West,Maharashtra,3,60.2,0.15,153.51,57.0,Same Day
+SS-00769,2024-07-12,C-0176,Kabir Gupta,Corporate,Pen Pack,Office Supplies,Writing,West,Goa,6,127.76,0.0,766.56,398.1,Same Day
+SS-00770,2024-03-24,C-0007,Rohan Khanna,Consumer,Phone,Technology,Phones,West,Gujarat,11,41215.75,0.0,453373.25,83360.75,Same Day
+SS-00771,2024-04-01,C-0146,Tara Khanna,Corporate,Laptop,Technology,Computers,West,Goa,2,55694.13,0.05,105818.85,48301.31,Second Class
+SS-00772,2024-06-13,C-0050,Diya Nair,Corporate,Laptop,Technology,Computers,West,Gujarat,5,53372.74,0.2,213490.96,17754.16,Standard
+SS-00773,2024-11-28,C-0090,Yash Das,Consumer,Laptop,Technology,Computers,Central,Chhattisgarh,7,64067.7,0.2,358779.12,116104.1,Standard
+SS-00774,2025-03-01,C-0159,Vihaan Patel,Home Office,Desk,Furniture,Tables,Central,Chhattisgarh,10,17679.58,0.05,167956.01,55435.71,Same Day
+SS-00775,2024-12-29,C-0147,Diya Mishra,Corporate,Chair,Furniture,Chairs,West,Goa,11,9347.51,0.15,87399.22,35345.24,Second Class
+SS-00776,2024-07-12,C-0073,Aditya Rao,Home Office,Keyboard,Technology,Accessories,West,Maharashtra,8,2927.13,0.2,18733.63,3292.51,Same Day
+SS-00777,2024-01-13,C-0178,Arjun Verma,Corporate,Folder,Office Supplies,Storage,South,Telangana,4,85.53,0.25,256.59,36.35,Same Day
+SS-00778,2025-06-24,C-0099,Aarav Nair,Corporate,Desk,Furniture,Tables,South,Karnataka,1,14944.25,0.25,11208.19,2322.02,First Class
+SS-00779,2024-02-08,C-0090,Rohan Das,Corporate,Printer,Technology,Machines,East,Odisha,5,7343.85,0.0,36719.25,18500.7,First Class
+SS-00780,2024-01-16,C-0175,Meera Nair,Home Office,Keyboard,Technology,Accessories,North,Uttar Pradesh,4,2194.0,0.02,8600.48,2870.64,Same Day
+SS-00781,2024-05-31,C-0086,Aditya Verma,Home Office,Folder,Office Supplies,Storage,North,Delhi,1,296.07,0.1,266.46,40.85,Second Class
+SS-00782,2024-05-19,C-0030,Neha Gupta,Consumer,Printer,Technology,Machines,Central,Chhattisgarh,10,10049.31,0.25,75369.82,7547.72,First Class
+SS-00783,2025-08-12,C-0096,Reyansh Jain,Corporate,Notebook,Office Supplies,Paper,East,Odisha,11,189.45,0.2,1667.16,306.02,Standard
+SS-00784,2024-07-23,C-0092,Kavya Sharma,Home Office,Phone,Technology,Phones,West,Goa,6,20372.95,0.0,122237.7,31183.56,Second Class
+SS-00785,2025-04-30,C-0037,Priya Rao,Home Office,Laptop,Technology,Computers,West,Maharashtra,6,58161.53,0.05,331520.72,151283.12,First Class
+SS-00786,2024-02-27,C-0041,Kavya Mehta,Consumer,Headphones,Technology,Accessories,East,Assam,6,6866.73,0.05,39140.36,19054.16,Second Class
+SS-00787,2024-10-30,C-0032,Arjun Jain,Consumer,Chair,Furniture,Chairs,West,Gujarat,12,6939.37,0.25,62454.33,1806.93,Second Class
+SS-00788,2024-03-05,C-0107,Ishaan Das,Consumer,Laptop,Technology,Computers,Central,Chhattisgarh,4,57766.46,0.02,226444.52,113029.16,Second Class
+SS-00789,2024-05-04,C-0156,Dev Joshi,Consumer,Laptop,Technology,Computers,South,Tamil Nadu,4,75259.78,0.0,301039.12,154023.64,Second Class
+SS-00790,2025-12-07,C-0017,Diya Kumar,Corporate,Pen Pack,Office Supplies,Writing,East,West Bengal,3,290.81,0.05,828.81,329.19,First Class
+SS-00791,2025-03-09,C-0053,Arjun Choudhary,Consumer,Printer,Technology,Machines,South,Tamil Nadu,2,9768.49,0.15,16606.43,6941.81,Same Day
+SS-00792,2025-09-24,C-0099,Priya Nair,Home Office,Notebook,Office Supplies,Paper,North,Haryana,11,150.16,0.1,1486.58,217.73,Same Day
+SS-00793,2024-01-17,C-0053,Ananya Sharma,Consumer,Backpack,Office Supplies,Accessories,Central,Chhattisgarh,7,1259.44,0.25,6612.06,2351.02,Second Class
+SS-00794,2025-01-29,C-0072,Meera Saxena,Corporate,Stapler,Office Supplies,Tools,West,Rajasthan,8,193.7,0.0,1549.6,489.44,Standard
+SS-00795,2025-03-14,C-0161,Vihaan Malhotra,Home Office,Notebook,Office Supplies,Paper,Central,Madhya Pradesh,3,210.75,0.02,619.61,177.65,First Class
+SS-00796,2024-07-31,C-0004,Rohan Singh,Corporate,Desk,Furniture,Tables,South,Tamil Nadu,2,12262.47,0.0,24524.94,11084.78,Same Day
+SS-00797,2024-01-23,C-0083,Ishaan Joshi,Corporate,Folder,Office Supplies,Storage,West,Maharashtra,12,108.64,0.02,1277.61,591.57,Standard
+SS-00798,2025-02-27,C-0019,Ishaan Verma,Home Office,Headphones,Technology,Accessories,Central,Madhya Pradesh,6,1520.07,0.15,7752.36,3343.02,Second Class
+SS-00799,2025-05-30,C-0009,Rohan Sharma,Corporate,Printer,Technology,Machines,East,Bihar,1,13003.14,0.0,13003.14,3721.11,Second Class
+SS-00800,2024-11-03,C-0052,Neha Patel,Corporate,Folder,Office Supplies,Storage,South,Telangana,2,142.41,0.02,279.12,129.68,Standard
+SS-00801,2025-06-06,C-0033,Reyansh Patel,Home Office,Laptop,Technology,Computers,West,Goa,1,71020.01,0.15,60367.01,21465.46,First Class
+SS-00802,2025-01-29,C-0064,Sanya Jain,Corporate,Phone,Technology,Phones,East,Bihar,12,38179.2,0.2,366520.32,123945.24,Same Day
+SS-00803,2024-01-11,C-0169,Ira Khanna,Consumer,Headphones,Technology,Accessories,Central,Madhya Pradesh,4,4362.15,0.1,15703.74,6631.58,Second Class
+SS-00804,2024-08-03,C-0100,Tara Jain,Home Office,Notebook,Office Supplies,Paper,North,Haryana,3,236.94,0.0,710.82,250.2,Same Day
+SS-00805,2025-02-14,C-0030,Dev Joshi,Consumer,Headphones,Technology,Accessories,East,Assam,3,4250.52,0.25,9563.67,2706.18,Same Day
+SS-00806,2025-05-18,C-0022,Tara Gupta,Home Office,Backpack,Office Supplies,Accessories,North,Punjab,3,2989.51,0.05,8520.1,2952.31,First Class
+SS-00807,2024-04-14,C-0139,Diya Rao,Corporate,Phone,Technology,Phones,West,Maharashtra,6,25439.12,0.05,145002.98,58211.66,Second Class
+SS-00808,2024-02-03,C-0095,Kavya Nair,Consumer,Printer,Technology,Machines,East,Bihar,2,6581.69,0.15,11188.87,3985.67,Second Class
+SS-00809,2025-08-22,C-0140,Sanya Choudhary,Corporate,Pen Pack,Office Supplies,Writing,South,Tamil Nadu,12,304.47,0.1,3288.28,452.8,Standard
+SS-00810,2025-07-21,C-0168,Aanya Patel,Home Office,Pen Pack,Office Supplies,Writing,Central,Madhya Pradesh,5,326.24,0.25,1223.4,251.65,Second Class
+SS-00811,2025-05-14,C-0068,Aditya Nair,Corporate,Notebook,Office Supplies,Paper,North,Delhi,5,83.41,0.05,396.2,145.1,Same Day
+SS-00812,2024-02-12,C-0029,Diya Khanna,Home Office,Pen Pack,Office Supplies,Writing,West,Gujarat,4,195.22,0.0,780.88,258.64,Same Day
+SS-00813,2025-01-05,C-0084,Tara Sharma,Home Office,Printer,Technology,Machines,East,Assam,1,12721.01,0.2,10176.81,3122.3,Second Class
+SS-00814,2025-03-21,C-0045,Neha Mishra,Home Office,Folder,Office Supplies,Storage,East,Bihar,8,302.93,0.15,2059.92,698.24,First Class
+SS-00815,2025-02-18,C-0125,Meera Bansal,Corporate,Stapler,Office Supplies,Tools,South,Telangana,9,341.58,0.02,3012.74,763.91,First Class
+SS-00816,2025-04-03,C-0165,Dev Roy,Corporate,Laptop,Technology,Computers,East,Bihar,12,65845.74,0.05,750641.44,266808.04,First Class
+SS-00817,2025-08-07,C-0074,Reyansh Rao,Consumer,Stapler,Office Supplies,Tools,North,Uttar Pradesh,10,514.71,0.25,3860.33,1270.62,First Class
+SS-00818,2024-12-14,C-0007,Ishaan Patel,Consumer,Pen Pack,Office Supplies,Writing,West,Goa,12,234.68,0.05,2675.35,1261.27,Second Class
+SS-00819,2024-04-14,C-0120,Reyansh Khanna,Consumer,Keyboard,Technology,Accessories,Central,Madhya Pradesh,5,1718.24,0.0,8591.2,3927.7,First Class
+SS-00820,2024-06-06,C-0035,Aarav Bansal,Home Office,Desk,Furniture,Tables,East,Assam,10,12120.97,0.25,90907.27,27655.17,Same Day
+SS-00821,2024-03-19,C-0083,Ishaan Bansal,Consumer,Backpack,Office Supplies,Accessories,West,Gujarat,8,2581.45,0.15,17553.86,4519.14,Standard
+SS-00822,2024-04-30,C-0174,Neha Malhotra,Consumer,Chair,Furniture,Chairs,East,Assam,1,6013.92,0.02,5893.64,1944.96,First Class
+SS-00823,2025-09-06,C-0096,Arjun Nair,Consumer,Folder,Office Supplies,Storage,North,Haryana,2,200.42,0.02,392.82,125.02,Same Day
+SS-00824,2024-04-27,C-0018,Rohan Joshi,Corporate,Desk,Furniture,Tables,West,Gujarat,4,14135.79,0.1,50888.84,10228.44,Second Class
+SS-00825,2025-09-03,C-0161,Neha Bansal,Corporate,Monitor,Technology,Accessories,North,Haryana,6,13905.63,0.02,81765.1,29296.66,Second Class
+SS-00826,2024-11-17,C-0126,Dev Jain,Home Office,Bookcase,Furniture,Storage,East,Assam,6,9767.45,0.2,46883.76,15625.2,First Class
+SS-00827,2025-01-29,C-0125,Ishaan Das,Corporate,Phone,Technology,Phones,East,Bihar,12,33740.23,0.15,344150.35,129985.51,Same Day
+SS-00828,2025-07-27,C-0034,Dev Sharma,Home Office,Printer,Technology,Machines,West,Goa,7,8157.16,0.1,51390.11,7477.71,First Class
+SS-00829,2025-04-18,C-0110,Sanya Mehta,Corporate,Backpack,Office Supplies,Accessories,Central,Chhattisgarh,1,2903.35,0.2,2322.68,466.84,Second Class
+SS-00830,2024-11-14,C-0164,Aanya Kapoor,Home Office,Headphones,Technology,Accessories,South,Telangana,4,3353.11,0.2,10729.95,2763.23,Standard
+SS-00831,2025-08-16,C-0136,Dev Nair,Corporate,Desk,Furniture,Tables,North,Delhi,12,12218.85,0.02,143693.68,24730.36,Second Class
+SS-00832,2024-12-30,C-0013,Kabir Khanna,Home Office,Chair,Furniture,Chairs,North,Uttar Pradesh,10,8959.73,0.2,71677.84,27011.74,Same Day
+SS-00833,2024-04-09,C-0171,Ananya Bansal,Consumer,Pen Pack,Office Supplies,Writing,South,Kerala,7,421.54,0.0,2950.78,1187.27,Standard
+SS-00834,2024-07-19,C-0122,Kavya Sharma,Corporate,Folder,Office Supplies,Storage,South,Karnataka,8,333.93,0.02,2618.01,584.81,Same Day
+SS-00835,2024-10-17,C-0161,Ira Patel,Corporate,Laptop,Technology,Computers,East,Bihar,8,66798.14,0.15,454227.35,152069.75,First Class
+SS-00836,2025-09-12,C-0142,Aarav Bansal,Home Office,Monitor,Technology,Accessories,West,Rajasthan,5,17775.78,0.25,66659.17,13379.12,Same Day
+SS-00837,2025-02-09,C-0112,Meera Saxena,Corporate,Monitor,Technology,Accessories,South,Telangana,8,11279.54,0.25,67677.24,8971.8,First Class
+SS-00838,2024-07-17,C-0119,Rohan Sharma,Corporate,Folder,Office Supplies,Storage,North,Uttar Pradesh,10,349.34,0.05,3318.73,877.03,First Class
+SS-00839,2024-01-14,C-0102,Ananya Saxena,Corporate,Pen Pack,Office Supplies,Writing,West,Gujarat,6,223.56,0.0,1341.36,588.06,First Class
+SS-00840,2024-05-18,C-0113,Aarav Joshi,Corporate,Folder,Office Supplies,Storage,South,Karnataka,4,252.43,0.0,1009.72,495.36,First Class
+SS-00841,2024-03-12,C-0175,Tara Jain,Home Office,Bookcase,Furniture,Storage,West,Gujarat,1,8692.38,0.05,8257.76,1170.03,First Class
+SS-00842,2024-08-27,C-0030,Tara Choudhary,Corporate,Folder,Office Supplies,Storage,North,Haryana,1,296.55,0.25,222.41,5.15,Same Day
+SS-00843,2024-06-24,C-0121,Ananya Jain,Home Office,Chair,Furniture,Chairs,Central,Chhattisgarh,1,8842.19,0.25,6631.64,1333.11,Same Day
+SS-00844,2025-02-18,C-0174,Meera Mishra,Home Office,Monitor,Technology,Accessories,Central,Madhya Pradesh,2,13244.71,0.0,26489.42,8259.92,Second Class
+SS-00845,2025-01-25,C-0002,Vihaan Rao,Home Office,Pen Pack,Office Supplies,Writing,West,Goa,2,376.68,0.05,715.69,208.93,Same Day
+SS-00846,2024-07-22,C-0056,Kabir Nair,Consumer,Folder,Office Supplies,Storage,South,Tamil Nadu,8,297.73,0.15,2024.56,863.84,Standard
+SS-00847,2025-07-20,C-0061,Tara Jain,Home Office,Pen Pack,Office Supplies,Writing,Central,Madhya Pradesh,7,200.06,0.0,1400.42,688.59,Standard
+SS-00848,2025-12-15,C-0171,Meera Mishra,Home Office,Keyboard,Technology,Accessories,East,Assam,2,1281.71,0.02,2512.15,1129.23,Second Class
+SS-00849,2024-07-25,C-0153,Aanya Singh,Corporate,Desk,Furniture,Tables,North,Uttar Pradesh,4,10997.9,0.1,39592.44,18444.08,Same Day
+SS-00850,2024-11-02,C-0048,Ishaan Khanna,Corporate,Pen Pack,Office Supplies,Writing,West,Gujarat,9,233.55,0.02,2059.91,520.1,Second Class
+SS-00851,2025-01-13,C-0014,Kavya Verma,Consumer,Pen Pack,Office Supplies,Writing,Central,Chhattisgarh,10,331.67,0.2,2653.36,588.36,Standard
+SS-00852,2024-01-11,C-0011,Dev Roy,Corporate,Bookcase,Furniture,Storage,North,Punjab,1,5684.65,0.2,4547.72,556.21,First Class
+SS-00853,2025-05-04,C-0070,Kavya Malhotra,Consumer,Stapler,Office Supplies,Tools,East,West Bengal,2,679.22,0.2,1086.75,332.17,Standard
+SS-00854,2024-06-30,C-0075,Ira Joshi,Corporate,Phone,Technology,Phones,West,Goa,10,15659.26,0.25,117444.45,14205.55,Second Class
+SS-00855,2025-05-20,C-0084,Sanya Verma,Consumer,Stapler,Office Supplies,Tools,Central,Madhya Pradesh,1,606.66,0.02,594.53,255.98,Second Class
+SS-00856,2024-12-27,C-0139,Ira Bansal,Home Office,Backpack,Office Supplies,Accessories,South,Kerala,4,2657.74,0.2,8504.77,2049.13,Second Class
+SS-00857,2025-03-24,C-0054,Diya Verma,Consumer,Printer,Technology,Machines,North,Delhi,4,12471.09,0.2,39907.49,1956.93,Standard
+SS-00858,2024-02-12,C-0045,Sanya Verma,Home Office,Laptop,Technology,Computers,Central,Madhya Pradesh,2,77092.36,0.15,131057.01,41989.49,First Class
+SS-00859,2025-04-13,C-0155,Dev Singh,Consumer,Folder,Office Supplies,Storage,South,Tamil Nadu,8,275.25,0.05,2091.9,623.74,Same Day
+SS-00860,2025-12-22,C-0176,Vihaan Das,Consumer,Pen Pack,Office Supplies,Writing,Central,Chhattisgarh,2,159.09,0.0,318.18,143.2,Same Day
+SS-00861,2025-01-09,C-0004,Diya Roy,Consumer,Keyboard,Technology,Accessories,West,Gujarat,1,2671.56,0.1,2404.4,972.56,Same Day
+SS-00862,2025-12-06,C-0082,Priya Patel,Home Office,Printer,Technology,Machines,East,Assam,12,11784.1,0.25,106056.9,6110.82,Same Day
+SS-00863,2025-08-15,C-0013,Dev Kumar,Corporate,Laptop,Technology,Computers,West,Goa,2,68795.87,0.2,110073.39,21426.27,First Class
+SS-00864,2024-04-01,C-0087,Ananya Verma,Consumer,Stapler,Office Supplies,Tools,North,Haryana,3,699.37,0.15,1783.39,378.91,Second Class
+SS-00865,2024-02-11,C-0047,Aditya Gupta,Corporate,Stapler,Office Supplies,Tools,East,Assam,10,401.1,0.25,3008.25,57.05,Second Class
+SS-00866,2025-11-19,C-0134,Dev Malhotra,Home Office,Notebook,Office Supplies,Paper,East,Bihar,9,193.46,0.15,1479.97,103.42,First Class
+SS-00867,2025-12-15,C-0021,Yash Khanna,Consumer,Headphones,Technology,Accessories,North,Punjab,10,3548.03,0.25,26610.23,4064.23,Second Class
+SS-00868,2025-01-13,C-0139,Priya Gupta,Home Office,Phone,Technology,Phones,Central,Chhattisgarh,11,26178.48,0.05,273565.12,114012.98,Second Class
+SS-00869,2025-01-27,C-0120,Yash Jain,Home Office,Printer,Technology,Machines,South,Telangana,1,7688.39,0.2,6150.71,2131.06,Same Day
+SS-00870,2024-01-23,C-0039,Yash Malhotra,Home Office,Backpack,Office Supplies,Accessories,South,Telangana,7,2309.28,0.1,14548.46,3575.05,Same Day
+SS-00871,2025-01-01,C-0121,Sanya Verma,Home Office,Keyboard,Technology,Accessories,East,West Bengal,10,891.83,0.15,7580.56,2495.36,Standard
+SS-00872,2024-11-29,C-0160,Kabir Malhotra,Corporate,Printer,Technology,Machines,West,Rajasthan,2,9109.35,0.05,17307.76,8234.95,Same Day
+SS-00873,2024-06-17,C-0044,Priya Choudhary,Home Office,Laptop,Technology,Computers,West,Maharashtra,6,52731.44,0.1,284749.78,56233.06,Second Class
+SS-00874,2024-02-03,C-0059,Aanya Rao,Consumer,Backpack,Office Supplies,Accessories,South,Tamil Nadu,9,1205.62,0.15,9222.99,3137.73,First Class
+SS-00875,2024-03-01,C-0070,Dev Gupta,Corporate,Phone,Technology,Phones,East,Assam,5,29805.43,0.15,126673.08,22467.93,Standard
+SS-00876,2025-05-12,C-0025,Diya Sharma,Corporate,Printer,Technology,Machines,East,West Bengal,1,8187.81,0.25,6140.86,1079.59,Standard
+SS-00877,2025-03-17,C-0070,Dev Verma,Consumer,Monitor,Technology,Accessories,East,Bihar,3,17753.43,0.25,39945.22,5856.58,Second Class
+SS-00878,2024-02-23,C-0025,Diya Verma,Corporate,Bookcase,Furniture,Storage,North,Haryana,6,9782.78,0.25,44022.51,119.49,Standard
+SS-00879,2025-05-21,C-0106,Tara Rao,Consumer,Backpack,Office Supplies,Accessories,West,Maharashtra,4,1190.68,0.2,3810.18,896.1,Standard
+SS-00880,2024-11-25,C-0133,Yash Gupta,Corporate,Monitor,Technology,Accessories,Central,Chhattisgarh,2,13386.17,0.25,20079.26,-592.22,Second Class
+SS-00881,2024-12-14,C-0125,Arjun Jain,Corporate,Desk,Furniture,Tables,South,Karnataka,12,9594.2,0.02,112827.79,57133.51,First Class
+SS-00882,2024-10-09,C-0138,Aarav Saxena,Home Office,Backpack,Office Supplies,Accessories,West,Goa,8,2283.14,0.1,16438.61,7444.37,Standard
+SS-00883,2024-08-08,C-0115,Reyansh Khanna,Home Office,Printer,Technology,Machines,Central,Chhattisgarh,7,14019.05,0.1,88320.01,38324.89,Second Class
+SS-00884,2025-01-07,C-0052,Aditya Khanna,Home Office,Stapler,Office Supplies,Tools,Central,Madhya Pradesh,9,362.16,0.15,2770.52,185.54,First Class
+SS-00885,2024-10-19,C-0118,Tara Saxena,Corporate,Bookcase,Furniture,Storage,East,Bihar,3,13197.98,0.05,37614.24,9406.71,Same Day
+SS-00886,2025-01-13,C-0137,Tara Das,Home Office,Desk,Furniture,Tables,South,Tamil Nadu,9,16576.53,0.0,149188.77,75323.43,Standard
+SS-00887,2025-10-14,C-0006,Arjun Malhotra,Corporate,Notebook,Office Supplies,Paper,East,Assam,8,95.14,0.1,685.01,267.09,Same Day
+SS-00888,2024-10-03,C-0040,Reyansh Das,Consumer,Keyboard,Technology,Accessories,South,Telangana,6,924.97,0.1,4994.84,494.78,Second Class
+SS-00889,2024-08-14,C-0101,Priya Saxena,Home Office,Notebook,Office Supplies,Paper,East,Assam,7,137.79,0.02,945.24,470.99,Second Class
+SS-00890,2024-11-03,C-0015,Arjun Kapoor,Consumer,Stapler,Office Supplies,Tools,South,Tamil Nadu,11,646.8,0.05,6759.06,3337.62,Second Class
+SS-00891,2024-04-15,C-0076,Diya Das,Home Office,Notebook,Office Supplies,Paper,South,Tamil Nadu,7,192.35,0.15,1144.48,247.43,Standard
+SS-00892,2025-09-09,C-0072,Ira Sharma,Consumer,Chair,Furniture,Chairs,Central,Chhattisgarh,10,6543.19,0.1,58888.71,11615.31,Same Day
+SS-00893,2025-07-15,C-0041,Vihaan Mishra,Home Office,Headphones,Technology,Accessories,West,Rajasthan,10,3602.94,0.15,30624.99,3839.19,First Class
+SS-00894,2024-03-17,C-0021,Ananya Bansal,Corporate,Headphones,Technology,Accessories,Central,Chhattisgarh,6,5384.89,0.02,31663.15,14646.25,Second Class
+SS-00895,2024-07-15,C-0141,Tara Sharma,Home Office,Stapler,Office Supplies,Tools,South,Tamil Nadu,4,581.85,0.0,2327.4,1041.88,First Class
+SS-00896,2025-02-20,C-0045,Reyansh Gupta,Home Office,Printer,Technology,Machines,Central,Madhya Pradesh,6,8876.95,0.05,50598.62,14917.46,First Class
+SS-00897,2025-12-01,C-0091,Arjun Nair,Corporate,Phone,Technology,Phones,Central,Madhya Pradesh,10,19783.55,0.02,193878.79,82268.99,Same Day
+SS-00898,2024-07-23,C-0089,Aditya Malhotra,Home Office,Headphones,Technology,Accessories,Central,Madhya Pradesh,8,3410.27,0.1,24553.94,5667.46,First Class
+SS-00899,2025-10-08,C-0034,Aditya Saxena,Home Office,Phone,Technology,Phones,West,Maharashtra,3,37851.7,0.15,96521.83,24268.72,First Class
+SS-00900,2024-01-05,C-0040,Aditya Sharma,Consumer,Phone,Technology,Phones,West,Gujarat,8,32529.89,0.05,247227.16,94564.2,Same Day
+SS-00901,2025-12-22,C-0159,Ishaan Patel,Home Office,Stapler,Office Supplies,Tools,North,Delhi,5,380.11,0.1,1710.5,342.95,Standard
+SS-00902,2024-10-07,C-0051,Ira Bansal,Consumer,Stapler,Office Supplies,Tools,Central,Chhattisgarh,10,560.12,0.25,4200.9,984.3,Second Class
+SS-00903,2024-05-17,C-0157,Dev Mishra,Consumer,Stapler,Office Supplies,Tools,East,West Bengal,1,673.16,0.0,673.16,126.24,Same Day
+SS-00904,2024-03-06,C-0034,Rohan Khanna,Corporate,Headphones,Technology,Accessories,North,Haryana,6,5697.15,0.0,34182.9,7508.64,First Class
+SS-00905,2025-08-31,C-0073,Diya Nair,Consumer,Headphones,Technology,Accessories,Central,Chhattisgarh,3,3378.69,0.02,9933.35,4938.77,First Class
+SS-00906,2025-09-10,C-0161,Aanya Patel,Consumer,Headphones,Technology,Accessories,North,Haryana,2,6693.88,0.15,11379.6,3774.94,Same Day
+SS-00907,2025-10-31,C-0154,Aarav Kapoor,Home Office,Monitor,Technology,Accessories,Central,Chhattisgarh,9,12030.69,0.15,92034.78,15901.98,Second Class
+SS-00908,2025-02-03,C-0047,Priya Rao,Home Office,Pen Pack,Office Supplies,Writing,South,Kerala,3,375.52,0.2,901.25,299.54,Same Day
+SS-00909,2024-06-11,C-0061,Ishaan Singh,Corporate,Bookcase,Furniture,Storage,West,Gujarat,5,10877.81,0.25,40791.79,9281.99,Standard
+SS-00910,2025-03-23,C-0066,Vihaan Kapoor,Corporate,Printer,Technology,Machines,South,Tamil Nadu,6,6271.09,0.15,31982.56,2687.32,Standard
+SS-00911,2025-02-19,C-0161,Aarav Mehta,Corporate,Notebook,Office Supplies,Paper,West,Goa,12,80.1,0.15,817.02,351.42,First Class
+SS-00912,2024-05-26,C-0035,Vihaan Khanna,Consumer,Monitor,Technology,Accessories,North,Delhi,2,14702.16,0.0,29404.32,5868.96,First Class
+SS-00913,2025-09-02,C-0086,Neha Saxena,Home Office,Laptop,Technology,Computers,East,West Bengal,8,64082.36,0.0,512658.88,239282.64,Same Day
+SS-00914,2024-02-19,C-0057,Ira Roy,Home Office,Monitor,Technology,Accessories,South,Kerala,9,11528.79,0.25,77819.33,7607.63,Standard
+SS-00915,2025-03-01,C-0079,Aarav Malhotra,Home Office,Folder,Office Supplies,Storage,Central,Chhattisgarh,1,185.27,0.05,176.01,31.11,First Class
+SS-00916,2025-11-06,C-0140,Aditya Khanna,Consumer,Folder,Office Supplies,Storage,West,Gujarat,9,149.58,0.1,1211.6,111.89,First Class
+SS-00917,2025-01-05,C-0078,Arjun Choudhary,Consumer,Phone,Technology,Phones,North,Uttar Pradesh,6,24506.22,0.0,147037.32,66034.08,Same Day
+SS-00918,2025-10-31,C-0059,Yash Singh,Corporate,Keyboard,Technology,Accessories,East,Odisha,8,2679.44,0.25,16076.64,3610.08,Second Class
+SS-00919,2025-08-22,C-0123,Vihaan Sharma,Home Office,Monitor,Technology,Accessories,South,Kerala,4,12659.92,0.02,49626.89,12843.21,Standard
+SS-00920,2025-06-28,C-0092,Aditya Sharma,Home Office,Laptop,Technology,Computers,East,Assam,4,69536.27,0.02,272582.18,53392.62,First Class
+SS-00921,2024-09-12,C-0161,Kavya Mehta,Home Office,Folder,Office Supplies,Storage,East,Bihar,12,339.53,0.25,3055.77,515.85,Second Class
+SS-00922,2025-12-22,C-0152,Priya Das,Corporate,Desk,Furniture,Tables,West,Rajasthan,1,11846.22,0.0,11846.22,4574.56,First Class
+SS-00923,2025-08-07,C-0161,Ira Verma,Corporate,Headphones,Technology,Accessories,North,Haryana,3,3314.75,0.0,9944.25,2044.05,Second Class
+SS-00924,2024-11-10,C-0126,Neha Rao,Corporate,Backpack,Office Supplies,Accessories,East,Bihar,7,2022.47,0.25,10617.97,3527.25,Second Class
+SS-00925,2024-10-27,C-0154,Diya Roy,Consumer,Monitor,Technology,Accessories,East,Bihar,10,13739.55,0.0,137395.5,69834.4,Same Day
+SS-00926,2024-05-13,C-0084,Ira Mehta,Consumer,Headphones,Technology,Accessories,Central,Chhattisgarh,9,6515.06,0.05,55703.76,19904.55,Standard
+SS-00927,2024-11-24,C-0023,Kabir Joshi,Home Office,Monitor,Technology,Accessories,West,Goa,10,14200.94,0.1,127808.46,49904.16,Second Class
+SS-00928,2025-02-28,C-0029,Reyansh Jain,Corporate,Desk,Furniture,Tables,North,Haryana,10,13930.42,0.02,136518.12,35809.12,Same Day
+SS-00929,2025-12-18,C-0006,Aditya Khanna,Corporate,Pen Pack,Office Supplies,Writing,South,Karnataka,6,180.7,0.2,867.36,319.62,Second Class
+SS-00930,2025-07-30,C-0070,Arjun Rao,Corporate,Headphones,Technology,Accessories,North,Delhi,5,3089.5,0.1,13902.75,1944.85,Same Day
+SS-00931,2024-05-19,C-0010,Arjun Nair,Corporate,Folder,Office Supplies,Storage,North,Delhi,4,144.85,0.2,463.52,9.96,Standard
+SS-00932,2024-04-18,C-0136,Aditya Mehta,Home Office,Backpack,Office Supplies,Accessories,Central,Madhya Pradesh,2,2055.74,0.2,3289.18,509.84,First Class
+SS-00933,2024-02-21,C-0179,Aditya Sharma,Corporate,Folder,Office Supplies,Storage,South,Tamil Nadu,11,270.74,0.0,2978.14,1218.8,Second Class
+SS-00934,2025-09-18,C-0005,Rohan Khanna,Consumer,Keyboard,Technology,Accessories,North,Delhi,3,1025.4,0.1,2768.58,1101.87,Second Class
+SS-00935,2024-10-08,C-0069,Aanya Das,Corporate,Stapler,Office Supplies,Tools,West,Rajasthan,4,337.41,0.1,1214.68,319.68,Second Class
+SS-00936,2025-02-14,C-0050,Arjun Patel,Home Office,Keyboard,Technology,Accessories,West,Rajasthan,8,2338.98,0.15,15905.06,2582.18,First Class
+SS-00937,2025-10-21,C-0021,Reyansh Singh,Consumer,Pen Pack,Office Supplies,Writing,Central,Chhattisgarh,10,371.6,0.1,3344.4,1428.9,Same Day
+SS-00938,2024-09-13,C-0162,Priya Das,Corporate,Keyboard,Technology,Accessories,East,Bihar,10,2967.0,0.25,22252.5,2236.1,Same Day
+SS-00939,2024-02-20,C-0152,Neha Rao,Home Office,Headphones,Technology,Accessories,North,Uttar Pradesh,10,6287.26,0.02,61615.15,26024.55,First Class
+SS-00940,2025-05-23,C-0142,Tara Kumar,Consumer,Folder,Office Supplies,Storage,East,Assam,11,337.6,0.25,2785.2,-158.29,Standard
+SS-00941,2024-02-17,C-0173,Kavya Gupta,Consumer,Notebook,Office Supplies,Paper,South,Karnataka,6,90.53,0.0,543.18,190.68,Same Day
+SS-00942,2024-08-23,C-0023,Neha Das,Corporate,Headphones,Technology,Accessories,South,Telangana,6,2905.51,0.15,14818.1,3312.32,Same Day
+SS-00943,2025-10-17,C-0039,Kavya Kumar,Consumer,Pen Pack,Office Supplies,Writing,East,Assam,12,211.84,0.15,2160.77,447.41,First Class
+SS-00944,2024-10-02,C-0127,Sanya Choudhary,Consumer,Bookcase,Furniture,Storage,East,Assam,1,9116.74,0.25,6837.56,2281.12,First Class
+SS-00945,2025-11-18,C-0018,Dev Choudhary,Home Office,Notebook,Office Supplies,Paper,North,Uttar Pradesh,7,142.58,0.2,798.45,-19.29,Second Class
+SS-00946,2024-06-24,C-0073,Diya Sharma,Home Office,Headphones,Technology,Accessories,South,Tamil Nadu,7,1308.32,0.15,7784.5,2800.99,Standard
+SS-00947,2024-08-15,C-0094,Kabir Joshi,Home Office,Chair,Furniture,Chairs,South,Telangana,9,11302.24,0.25,76290.12,-414.36,First Class
+SS-00948,2025-12-21,C-0005,Arjun Gupta,Home Office,Monitor,Technology,Accessories,North,Uttar Pradesh,10,15498.17,0.25,116236.28,19389.37,First Class
+SS-00949,2024-10-30,C-0035,Kavya Choudhary,Home Office,Chair,Furniture,Chairs,South,Telangana,11,9093.28,0.02,98025.56,39596.64,First Class
+SS-00950,2025-03-11,C-0126,Sanya Roy,Corporate,Folder,Office Supplies,Storage,South,Kerala,6,311.54,0.15,1588.85,204.77,Standard
+SS-00951,2024-04-19,C-0024,Kabir Sharma,Consumer,Chair,Furniture,Chairs,East,Odisha,7,8245.87,0.2,46176.87,16842.04,Same Day
+SS-00952,2024-08-23,C-0011,Kavya Bansal,Corporate,Pen Pack,Office Supplies,Writing,Central,Madhya Pradesh,6,223.38,0.2,1072.22,312.92,Second Class
+SS-00953,2025-05-18,C-0035,Neha Das,Consumer,Notebook,Office Supplies,Paper,South,Kerala,9,222.61,0.05,1903.32,615.06,Standard
+SS-00954,2024-03-15,C-0149,Aanya Gupta,Home Office,Pen Pack,Office Supplies,Writing,West,Gujarat,11,398.02,0.2,3502.58,180.36,First Class
+SS-00955,2024-12-26,C-0164,Rohan Singh,Corporate,Backpack,Office Supplies,Accessories,East,Odisha,6,2689.97,0.0,16139.82,5435.1,Same Day
+SS-00956,2024-10-18,C-0147,Ananya Gupta,Consumer,Laptop,Technology,Computers,South,Kerala,8,54504.33,0.05,414232.91,92577.55,First Class
+SS-00957,2024-09-12,C-0087,Tara Verma,Home Office,Monitor,Technology,Accessories,West,Goa,8,13638.17,0.02,106923.25,22900.69,Same Day
+SS-00958,2024-12-11,C-0141,Kabir Saxena,Consumer,Folder,Office Supplies,Storage,East,Odisha,11,211.14,0.1,2090.29,469.33,First Class
+SS-00959,2025-09-08,C-0156,Tara Choudhary,Home Office,Keyboard,Technology,Accessories,North,Delhi,7,2916.08,0.25,15309.42,-676.62,First Class
+SS-00960,2024-07-22,C-0049,Kavya Das,Consumer,Printer,Technology,Machines,North,Delhi,1,11537.77,0.0,11537.77,4760.53,First Class
+SS-00961,2025-06-02,C-0094,Aditya Malhotra,Corporate,Bookcase,Furniture,Storage,North,Uttar Pradesh,2,7082.2,0.02,13881.11,2654.23,Same Day
+SS-00962,2025-03-12,C-0159,Yash Nair,Home Office,Desk,Furniture,Tables,South,Telangana,3,17141.86,0.2,41140.46,3705.92,First Class
+SS-00963,2025-09-23,C-0087,Ishaan Sharma,Consumer,Bookcase,Furniture,Storage,East,Assam,10,6814.18,0.02,66778.96,32071.86,Second Class
+SS-00964,2024-07-15,C-0127,Vihaan Singh,Home Office,Monitor,Technology,Accessories,Central,Madhya Pradesh,12,13362.64,0.02,157144.65,66647.49,Same Day
+SS-00965,2025-06-13,C-0027,Neha Kapoor,Corporate,Desk,Furniture,Tables,North,Haryana,8,8059.9,0.25,48359.4,-1670.2,Second Class
+SS-00966,2024-03-26,C-0124,Aanya Nair,Corporate,Folder,Office Supplies,Storage,East,West Bengal,4,298.37,0.15,1014.46,154.58,Same Day
+SS-00967,2024-03-14,C-0150,Yash Jain,Home Office,Chair,Furniture,Chairs,North,Delhi,12,7381.17,0.25,66430.53,15492.45,First Class
+SS-00968,2024-07-22,C-0147,Diya Roy,Consumer,Headphones,Technology,Accessories,North,Uttar Pradesh,11,2670.06,0.05,27902.13,12948.07,Same Day
+SS-00969,2024-05-31,C-0067,Dev Joshi,Consumer,Folder,Office Supplies,Storage,West,Goa,3,207.44,0.15,528.97,51.4,Second Class
+SS-00970,2024-08-24,C-0067,Tara Kumar,Home Office,Bookcase,Furniture,Storage,East,Assam,5,5890.68,0.05,27980.73,5239.08,First Class
+SS-00971,2025-10-28,C-0024,Priya Kapoor,Corporate,Pen Pack,Office Supplies,Writing,East,Bihar,10,435.83,0.2,3486.64,424.24,Same Day
+SS-00972,2024-11-23,C-0036,Ishaan Choudhary,Consumer,Chair,Furniture,Chairs,North,Punjab,6,3805.12,0.1,20547.65,6331.25,First Class
+SS-00973,2025-01-28,C-0024,Aditya Malhotra,Consumer,Keyboard,Technology,Accessories,South,Telangana,6,2800.55,0.0,16803.3,4071.66,Standard
+SS-00974,2025-06-30,C-0063,Ananya Verma,Corporate,Stapler,Office Supplies,Tools,North,Punjab,5,645.13,0.02,3161.14,805.09,First Class
+SS-00975,2024-02-21,C-0026,Sanya Roy,Home Office,Chair,Furniture,Chairs,East,Bihar,3,10987.94,0.2,26371.06,4248.1,Standard
+SS-00976,2025-01-23,C-0064,Kabir Gupta,Home Office,Keyboard,Technology,Accessories,Central,Madhya Pradesh,8,1819.3,0.15,12371.24,1147.88,Standard
+SS-00977,2025-02-07,C-0005,Vihaan Jain,Corporate,Printer,Technology,Machines,East,Assam,7,11032.12,0.02,75680.34,32464.02,Standard
+SS-00978,2024-02-22,C-0112,Neha Choudhary,Consumer,Bookcase,Furniture,Storage,North,Uttar Pradesh,9,7593.03,0.05,64920.41,13179.05,Same Day
+SS-00979,2024-04-02,C-0017,Kabir Joshi,Corporate,Stapler,Office Supplies,Tools,Central,Chhattisgarh,11,505.85,0.0,5564.35,1321.54,Same Day
+SS-00980,2024-08-28,C-0171,Kabir Bansal,Corporate,Pen Pack,Office Supplies,Writing,South,Kerala,1,263.57,0.0,263.57,124.3,First Class
+SS-00981,2025-03-13,C-0055,Diya Bansal,Corporate,Backpack,Office Supplies,Accessories,East,West Bengal,12,2364.32,0.15,24116.06,8739.26,Standard
+SS-00982,2025-07-21,C-0132,Dev Jain,Corporate,Folder,Office Supplies,Storage,West,Rajasthan,3,252.69,0.2,606.46,192.01,Standard
+SS-00983,2024-03-09,C-0008,Ira Bansal,Home Office,Monitor,Technology,Accessories,Central,Chhattisgarh,11,16961.49,0.1,167918.75,34811.82,Same Day
+SS-00984,2024-12-01,C-0017,Arjun Gupta,Home Office,Headphones,Technology,Accessories,South,Telangana,2,2206.2,0.25,3309.3,-70.1,Standard
+SS-00985,2024-04-17,C-0141,Diya Kapoor,Consumer,Bookcase,Furniture,Storage,Central,Chhattisgarh,7,11740.34,0.05,78073.26,37056.55,Standard
+SS-00986,2025-05-30,C-0057,Vihaan Rao,Consumer,Backpack,Office Supplies,Accessories,South,Karnataka,7,2791.74,0.1,17587.96,7335.34,First Class
+SS-00987,2025-01-05,C-0104,Ira Jain,Home Office,Bookcase,Furniture,Storage,Central,Chhattisgarh,2,8937.75,0.02,17517.99,8723.53,First Class
+SS-00988,2024-07-29,C-0132,Dev Singh,Home Office,Laptop,Technology,Computers,East,Odisha,4,65674.43,0.05,249562.83,90667.67,Second Class
+SS-00989,2024-12-28,C-0180,Aarav Malhotra,Corporate,Stapler,Office Supplies,Tools,Central,Madhya Pradesh,5,631.2,0.05,2998.2,700.2,Second Class
+SS-00990,2024-07-03,C-0061,Ishaan Mehta,Corporate,Phone,Technology,Phones,South,Kerala,12,25060.14,0.05,285685.6,110301.64,Second Class
+SS-00991,2024-12-20,C-0013,Tara Mishra,Home Office,Bookcase,Furniture,Storage,West,Gujarat,2,9985.96,0.1,17974.73,1974.61,First Class
+SS-00992,2024-05-20,C-0012,Diya Saxena,Consumer,Notebook,Office Supplies,Paper,West,Goa,9,94.1,0.05,804.55,130.0,Second Class
+SS-00993,2024-04-15,C-0178,Aditya Nair,Corporate,Bookcase,Furniture,Storage,North,Uttar Pradesh,5,9575.41,0.02,46919.51,19441.66,First Class
+SS-00994,2024-08-17,C-0075,Arjun Sharma,Home Office,Bookcase,Furniture,Storage,Central,Madhya Pradesh,7,5644.06,0.25,29631.32,-257.21,First Class
+SS-00995,2024-11-06,C-0064,Sanya Choudhary,Consumer,Phone,Technology,Phones,Central,Madhya Pradesh,2,37088.1,0.15,63049.77,12707.79,Same Day
+SS-00996,2024-02-22,C-0078,Ishaan Saxena,Corporate,Folder,Office Supplies,Storage,West,Gujarat,12,138.94,0.05,1583.92,227.8,Standard
+SS-00997,2025-06-23,C-0106,Tara Kumar,Home Office,Bookcase,Furniture,Storage,Central,Madhya Pradesh,2,9956.8,0.05,18917.92,6757.74,Same Day
+SS-00998,2024-07-08,C-0164,Ishaan Khanna,Corporate,Notebook,Office Supplies,Paper,East,Assam,2,118.86,0.0,237.72,97.94,First Class
+SS-00999,2025-08-10,C-0094,Vihaan Choudhary,Consumer,Keyboard,Technology,Accessories,East,Bihar,12,3836.01,0.0,46032.12,9482.16,Same Day
+SS-01000,2024-08-27,C-0044,Rohan Malhotra,Home Office,Monitor,Technology,Accessories,North,Punjab,8,15229.48,0.2,97468.67,6627.31,Standard
+SS-01001,2024-01-30,C-0099,Kavya Mishra,Home Office,Printer,Technology,Machines,East,West Bengal,1,9929.49,0.25,7447.12,2045.33,Same Day
+SS-01002,2024-12-22,C-0132,Tara Singh,Corporate,Folder,Office Supplies,Storage,East,West Bengal,8,158.24,0.1,1139.33,298.85,Standard
+SS-01003,2024-08-30,C-0087,Vihaan Patel,Home Office,Backpack,Office Supplies,Accessories,East,Bihar,4,1203.41,0.15,4091.59,1128.95,Same Day
+SS-01004,2025-10-11,C-0028,Vihaan Rao,Corporate,Folder,Office Supplies,Storage,West,Maharashtra,8,198.82,0.1,1431.5,380.54,Second Class
+SS-01005,2024-09-16,C-0028,Ira Rao,Corporate,Phone,Technology,Phones,South,Tamil Nadu,7,31720.87,0.25,166534.57,38635.75,First Class
+SS-01006,2024-05-15,C-0173,Tara Malhotra,Consumer,Desk,Furniture,Tables,North,Haryana,12,15939.79,0.15,162585.86,20050.82,First Class
+SS-01007,2025-01-23,C-0032,Rohan Malhotra,Corporate,Printer,Technology,Machines,South,Karnataka,10,11466.05,0.15,97461.43,34857.12,First Class
+SS-01008,2024-04-13,C-0012,Tara Malhotra,Corporate,Printer,Technology,Machines,North,Delhi,8,14163.53,0.0,113308.24,28321.2,Standard
+SS-01009,2024-01-22,C-0008,Ira Singh,Corporate,Bookcase,Furniture,Storage,East,West Bengal,4,11342.67,0.25,34028.01,1269.33,First Class
+SS-01010,2024-07-11,C-0093,Priya Rao,Home Office,Folder,Office Supplies,Storage,Central,Madhya Pradesh,1,241.44,0.05,229.37,34.08,Second Class
+SS-01011,2025-12-13,C-0097,Tara Saxena,Corporate,Monitor,Technology,Accessories,West,Gujarat,12,10119.62,0.2,97148.35,13117.87,Second Class
+SS-01012,2025-09-12,C-0002,Reyansh Joshi,Consumer,Backpack,Office Supplies,Accessories,South,Tamil Nadu,11,2467.04,0.15,23066.82,8396.34,First Class
+SS-01013,2024-08-20,C-0164,Aditya Kumar,Home Office,Headphones,Technology,Accessories,West,Goa,6,4719.32,0.2,22652.74,2753.68,Second Class
+SS-01014,2024-08-31,C-0118,Aditya Khanna,Consumer,Phone,Technology,Phones,Central,Madhya Pradesh,8,40433.7,0.1,291122.64,38146.48,Second Class
+SS-01015,2025-03-14,C-0136,Yash Mehta,Consumer,Phone,Technology,Phones,Central,Madhya Pradesh,4,30079.34,0.0,120317.36,60483.68,Standard
+SS-01016,2024-08-03,C-0174,Ananya Sharma,Corporate,Keyboard,Technology,Accessories,South,Kerala,1,1584.9,0.15,1347.16,516.81,Second Class
+SS-01017,2024-01-30,C-0111,Aanya Khanna,Home Office,Folder,Office Supplies,Storage,Central,Chhattisgarh,8,82.74,0.15,562.63,153.43,Standard
+SS-01018,2024-03-09,C-0112,Aditya Joshi,Home Office,Laptop,Technology,Computers,Central,Madhya Pradesh,8,53758.11,0.2,344051.9,115683.66,Same Day
+SS-01019,2024-04-17,C-0151,Reyansh Jain,Home Office,Bookcase,Furniture,Storage,South,Karnataka,6,12773.75,0.15,65146.12,28310.44,First Class
+SS-01020,2024-11-18,C-0163,Rohan Rao,Home Office,Headphones,Technology,Accessories,East,Bihar,7,3599.54,0.1,22677.1,4832.84,Standard
+SS-01021,2024-07-18,C-0074,Ishaan Bansal,Consumer,Stapler,Office Supplies,Tools,East,Assam,9,181.63,0.02,1601.98,318.67,Standard
+SS-01022,2025-04-02,C-0064,Aarav Nair,Consumer,Phone,Technology,Phones,North,Punjab,2,36672.62,0.2,58676.19,8300.85,Same Day
+SS-01023,2024-12-15,C-0114,Ira Joshi,Corporate,Monitor,Technology,Accessories,South,Tamil Nadu,6,12739.53,0.0,76437.18,30240.18,Second Class
+SS-01024,2024-12-06,C-0038,Priya Gupta,Home Office,Backpack,Office Supplies,Accessories,North,Delhi,2,1333.5,0.02,2613.66,877.58,Standard
+SS-01025,2024-10-10,C-0050,Dev Khanna,Home Office,Desk,Furniture,Tables,South,Telangana,3,15266.13,0.15,38928.63,7808.55,Same Day
+SS-01026,2025-07-26,C-0150,Aditya Sharma,Consumer,Monitor,Technology,Accessories,Central,Chhattisgarh,4,15388.71,0.25,46166.13,7051.77,Same Day
+SS-01027,2024-10-14,C-0123,Ira Jain,Consumer,Chair,Furniture,Chairs,South,Karnataka,7,9927.67,0.2,55594.95,6835.82,Second Class
+SS-01028,2024-01-23,C-0019,Diya Gupta,Home Office,Headphones,Technology,Accessories,North,Delhi,12,3297.97,0.2,31660.51,9461.95,First Class
+SS-01029,2025-01-16,C-0156,Yash Nair,Consumer,Keyboard,Technology,Accessories,Central,Chhattisgarh,9,1521.34,0.2,10953.65,365.42,Same Day
+SS-01030,2024-04-22,C-0123,Aarav Patel,Home Office,Desk,Furniture,Tables,South,Tamil Nadu,8,13306.78,0.15,90486.1,30725.7,Second Class
+SS-01031,2024-12-28,C-0113,Rohan Patel,Home Office,Bookcase,Furniture,Storage,South,Tamil Nadu,5,12924.96,0.1,58162.32,19256.62,Standard
+SS-01032,2024-02-09,C-0134,Rohan Choudhary,Home Office,Folder,Office Supplies,Storage,Central,Madhya Pradesh,2,346.48,0.15,589.02,200.4,Standard
+SS-01033,2025-08-29,C-0069,Dev Rao,Home Office,Printer,Technology,Machines,Central,Chhattisgarh,5,10630.01,0.0,53150.05,15804.7,Second Class
+SS-01034,2025-06-24,C-0148,Diya Mishra,Home Office,Stapler,Office Supplies,Tools,South,Tamil Nadu,4,560.65,0.2,1794.08,-2.24,Second Class
+SS-01035,2025-01-10,C-0107,Meera Sharma,Home Office,Desk,Furniture,Tables,East,Odisha,12,14990.22,0.05,170888.51,36924.23,Standard
+SS-01036,2024-08-04,C-0100,Arjun Gupta,Consumer,Desk,Furniture,Tables,East,Assam,3,14793.46,0.05,42161.36,20452.1,Second Class
+SS-01037,2024-04-22,C-0111,Diya Verma,Home Office,Backpack,Office Supplies,Accessories,North,Punjab,2,1958.63,0.2,3133.81,80.39,Standard
+SS-01038,2025-03-16,C-0036,Kavya Verma,Consumer,Monitor,Technology,Accessories,South,Kerala,8,17141.2,0.2,109703.68,12288.48,Second Class
+SS-01039,2025-12-14,C-0085,Neha Verma,Corporate,Headphones,Technology,Accessories,North,Uttar Pradesh,8,1826.29,0.05,13879.8,2327.08,Standard
+SS-01040,2024-01-02,C-0054,Vihaan Mishra,Consumer,Pen Pack,Office Supplies,Writing,East,Assam,10,308.49,0.02,3023.2,1031.8,First Class
+SS-01041,2024-05-29,C-0026,Ishaan Malhotra,Home Office,Backpack,Office Supplies,Accessories,Central,Madhya Pradesh,4,2007.87,0.25,6023.61,-537.87,Same Day
+SS-01042,2025-07-19,C-0104,Reyansh Roy,Consumer,Laptop,Technology,Computers,Central,Madhya Pradesh,1,74435.21,0.02,72946.51,22037.18,Standard
+SS-01043,2024-09-19,C-0100,Ananya Singh,Consumer,Stapler,Office Supplies,Tools,South,Karnataka,8,292.2,0.25,1753.2,80.24,Second Class
+SS-01044,2025-01-28,C-0014,Vihaan Bansal,Home Office,Backpack,Office Supplies,Accessories,South,Telangana,11,2772.53,0.0,30497.83,9447.35,Standard
+SS-01045,2024-12-17,C-0133,Sanya Sharma,Home Office,Bookcase,Furniture,Storage,North,Delhi,9,13110.58,0.2,94396.18,19910.83,Standard
+SS-01046,2025-10-08,C-0069,Priya Singh,Consumer,Notebook,Office Supplies,Paper,North,Uttar Pradesh,12,107.45,0.15,1095.99,58.71,Standard
+SS-01047,2025-10-07,C-0132,Vihaan Patel,Home Office,Notebook,Office Supplies,Paper,East,Bihar,2,72.36,0.25,108.54,1.18,Second Class
+SS-01048,2024-07-06,C-0131,Ira Roy,Consumer,Bookcase,Furniture,Storage,North,Uttar Pradesh,7,9774.68,0.05,65001.62,9525.43,Second Class
+SS-01049,2025-03-24,C-0003,Aanya Sharma,Consumer,Backpack,Office Supplies,Accessories,South,Kerala,9,2016.85,0.0,18151.65,7336.35,Standard
+SS-01050,2025-07-21,C-0050,Kabir Jain,Home Office,Keyboard,Technology,Accessories,North,Delhi,8,789.81,0.1,5686.63,2101.11,Same Day
+SS-01051,2025-11-19,C-0110,Kavya Gupta,Home Office,Keyboard,Technology,Accessories,South,Karnataka,5,3964.79,0.02,19427.47,5952.07,Standard
+SS-01052,2024-07-18,C-0105,Sanya Roy,Home Office,Phone,Technology,Phones,West,Rajasthan,2,44454.69,0.15,75572.97,4935.51,Second Class
+SS-01053,2025-05-29,C-0140,Ananya Nair,Corporate,Chair,Furniture,Chairs,South,Telangana,11,4800.0,0.1,47520.0,5958.7,Standard
+SS-01054,2025-12-23,C-0121,Aarav Saxena,Corporate,Printer,Technology,Machines,West,Maharashtra,7,8223.57,0.15,48930.24,8395.62,Same Day
+SS-01055,2025-05-31,C-0057,Sanya Joshi,Corporate,Keyboard,Technology,Accessories,West,Maharashtra,1,3081.3,0.2,2465.04,600.86,Second Class
+SS-01056,2024-03-10,C-0114,Aarav Kumar,Home Office,Printer,Technology,Machines,East,West Bengal,12,14805.51,0.25,133249.59,5162.55,First Class
+SS-01057,2024-07-14,C-0015,Sanya Choudhary,Corporate,Printer,Technology,Machines,Central,Chhattisgarh,3,13767.12,0.0,41301.36,9750.54,Standard
+SS-01058,2024-12-31,C-0012,Dev Sharma,Consumer,Folder,Office Supplies,Storage,South,Telangana,4,314.44,0.2,1006.21,164.85,First Class
+SS-01059,2024-09-04,C-0140,Ananya Sharma,Home Office,Phone,Technology,Phones,North,Uttar Pradesh,1,31047.33,0.2,24837.86,6887.13,Same Day
+SS-01060,2025-07-19,C-0052,Ananya Patel,Home Office,Stapler,Office Supplies,Tools,South,Tamil Nadu,10,502.65,0.15,4272.52,901.82,Standard
+SS-01061,2024-11-09,C-0090,Diya Bansal,Corporate,Desk,Furniture,Tables,West,Rajasthan,4,12084.9,0.2,38671.68,145.68,Same Day
+SS-01062,2025-06-17,C-0168,Diya Kapoor,Corporate,Bookcase,Furniture,Storage,Central,Madhya Pradesh,7,6142.35,0.25,32247.34,5248.9,First Class
+SS-01063,2024-05-25,C-0139,Rohan Jain,Consumer,Printer,Technology,Machines,North,Uttar Pradesh,4,11450.74,0.2,36642.37,8315.57,Same Day
+SS-01064,2025-08-24,C-0145,Kabir Saxena,Home Office,Headphones,Technology,Accessories,South,Tamil Nadu,8,2612.12,0.25,15672.72,3012.24,Second Class
+SS-01065,2025-06-27,C-0138,Yash Choudhary,Home Office,Chair,Furniture,Chairs,North,Uttar Pradesh,7,8403.91,0.2,47061.9,11675.36,Same Day
+SS-01066,2024-01-21,C-0163,Neha Malhotra,Consumer,Headphones,Technology,Accessories,West,Rajasthan,7,4820.66,0.2,26995.7,3388.06,Same Day
+SS-01067,2025-06-23,C-0125,Ishaan Roy,Consumer,Backpack,Office Supplies,Accessories,West,Maharashtra,9,1621.74,0.05,13865.88,2680.14,First Class
+SS-01068,2024-02-18,C-0024,Diya Mishra,Consumer,Backpack,Office Supplies,Accessories,South,Telangana,5,1753.74,0.2,7014.96,476.31,Standard
+SS-01069,2024-07-16,C-0147,Aarav Verma,Home Office,Notebook,Office Supplies,Paper,North,Delhi,7,178.33,0.2,998.65,217.94,First Class
+SS-01070,2024-05-31,C-0106,Reyansh Gupta,Corporate,Printer,Technology,Machines,Central,Chhattisgarh,2,11819.7,0.2,18911.52,6608.0,Second Class
+SS-01071,2024-07-07,C-0121,Reyansh Malhotra,Consumer,Phone,Technology,Phones,East,West Bengal,8,21464.63,0.02,168282.7,68350.62,Same Day
+SS-01072,2024-01-25,C-0142,Neha Nair,Home Office,Phone,Technology,Phones,East,West Bengal,10,44885.85,0.2,359086.8,30738.0,Standard
+SS-01073,2025-12-28,C-0028,Kavya Kumar,Consumer,Headphones,Technology,Accessories,East,Assam,9,2246.92,0.05,19211.17,7367.44,First Class
+SS-01074,2025-04-18,C-0131,Aarav Sharma,Home Office,Stapler,Office Supplies,Tools,West,Rajasthan,5,515.08,0.2,2060.32,49.12,Second Class
+SS-01075,2024-11-23,C-0157,Neha Khanna,Corporate,Folder,Office Supplies,Storage,East,Odisha,9,222.46,0.25,1501.61,285.61,First Class
+SS-01076,2025-02-07,C-0090,Ananya Patel,Corporate,Phone,Technology,Phones,North,Delhi,3,40117.37,0.25,90264.08,23094.74,Second Class
+SS-01077,2024-08-11,C-0011,Arjun Kumar,Corporate,Pen Pack,Office Supplies,Writing,East,Odisha,2,148.94,0.25,223.41,2.47,Same Day
+SS-01078,2025-01-02,C-0009,Aanya Gupta,Corporate,Notebook,Office Supplies,Paper,Central,Chhattisgarh,1,228.95,0.0,228.95,60.99,Standard
+SS-01079,2025-09-15,C-0144,Ira Bansal,Corporate,Notebook,Office Supplies,Paper,Central,Madhya Pradesh,11,62.86,0.1,622.31,111.14,Second Class
+SS-01080,2024-09-08,C-0009,Tara Roy,Home Office,Backpack,Office Supplies,Accessories,West,Rajasthan,11,2052.14,0.15,19187.51,2742.29,Same Day
+SS-01081,2025-06-21,C-0037,Aanya Saxena,Corporate,Backpack,Office Supplies,Accessories,North,Haryana,6,1952.19,0.05,11127.48,2791.68,Standard
+SS-01082,2024-08-14,C-0165,Tara Gupta,Consumer,Printer,Technology,Machines,South,Karnataka,11,12711.63,0.02,137031.37,46049.27,Standard
+SS-01083,2024-12-29,C-0093,Ananya Saxena,Home Office,Folder,Office Supplies,Storage,East,Assam,10,338.38,0.05,3214.61,1364.61,Same Day
+SS-01084,2024-10-23,C-0028,Tara Singh,Home Office,Laptop,Technology,Computers,East,Odisha,12,62508.04,0.05,712591.66,136573.66,First Class
+SS-01085,2024-09-02,C-0123,Aarav Joshi,Corporate,Keyboard,Technology,Accessories,East,Bihar,8,3236.36,0.2,20712.7,1533.9,Second Class
+SS-01086,2024-04-08,C-0089,Sanya Choudhary,Home Office,Phone,Technology,Phones,Central,Chhattisgarh,5,41480.14,0.05,197030.67,71139.61,Second Class
+SS-01087,2024-07-21,C-0177,Ishaan Das,Consumer,Chair,Furniture,Chairs,West,Goa,8,9973.3,0.15,67818.44,4370.44,Second Class
+SS-01088,2025-11-02,C-0159,Diya Singh,Home Office,Bookcase,Furniture,Storage,East,West Bengal,5,12887.06,0.2,51548.24,18722.09,Standard
+SS-01089,2024-01-26,C-0050,Ishaan Joshi,Corporate,Notebook,Office Supplies,Paper,East,Bihar,6,103.97,0.02,611.34,252.06,Second Class
+SS-01090,2024-01-17,C-0076,Diya Saxena,Home Office,Phone,Technology,Phones,West,Maharashtra,7,13909.82,0.15,82763.43,34959.45,First Class
+SS-01091,2025-11-28,C-0069,Arjun Roy,Corporate,Bookcase,Furniture,Storage,Central,Madhya Pradesh,7,13671.16,0.02,93784.16,39630.9,Same Day
+SS-01092,2024-09-02,C-0065,Dev Saxena,Consumer,Desk,Furniture,Tables,North,Punjab,1,8007.24,0.0,8007.24,3636.78,Same Day
+SS-01093,2025-12-29,C-0078,Dev Jain,Consumer,Folder,Office Supplies,Storage,West,Maharashtra,3,149.84,0.0,449.52,124.35,First Class
+SS-01094,2025-06-18,C-0033,Rohan Das,Corporate,Backpack,Office Supplies,Accessories,Central,Chhattisgarh,8,1355.25,0.2,8673.6,818.32,Same Day
+SS-01095,2024-10-24,C-0005,Ananya Kapoor,Corporate,Stapler,Office Supplies,Tools,Central,Madhya Pradesh,10,357.37,0.02,3502.23,1363.33,Same Day
+SS-01096,2025-06-13,C-0110,Reyansh Nair,Consumer,Printer,Technology,Machines,East,West Bengal,4,14516.05,0.02,56902.92,23925.08,Same Day
+SS-01097,2024-04-05,C-0014,Aarav Kapoor,Consumer,Desk,Furniture,Tables,West,Rajasthan,5,7083.19,0.2,28332.76,4104.86,Standard
+SS-01098,2025-10-18,C-0058,Rohan Khanna,Home Office,Stapler,Office Supplies,Tools,East,West Bengal,6,262.39,0.25,1180.75,-51.05,Standard
+SS-01099,2024-08-19,C-0086,Kabir Khanna,Consumer,Folder,Office Supplies,Storage,West,Rajasthan,6,221.01,0.15,1127.15,254.51,Second Class
+SS-01100,2025-09-09,C-0081,Sanya Verma,Corporate,Headphones,Technology,Accessories,West,Gujarat,4,6828.1,0.05,25946.78,4440.1,Second Class
+SS-01101,2024-08-16,C-0071,Ananya Kumar,Home Office,Desk,Furniture,Tables,Central,Madhya Pradesh,3,7066.14,0.25,15898.82,-1306.37,Second Class
+SS-01102,2024-03-27,C-0047,Sanya Roy,Home Office,Monitor,Technology,Accessories,East,West Bengal,6,17320.2,0.25,77940.9,5027.94,Standard
+SS-01103,2025-08-07,C-0159,Neha Gupta,Home Office,Notebook,Office Supplies,Paper,West,Gujarat,6,179.48,0.1,969.19,239.47,First Class
+SS-01104,2024-10-05,C-0055,Reyansh Gupta,Consumer,Backpack,Office Supplies,Accessories,East,Bihar,5,724.37,0.0,3621.85,1805.9,Same Day
+SS-01105,2024-11-10,C-0156,Yash Choudhary,Consumer,Headphones,Technology,Accessories,Central,Madhya Pradesh,1,2657.16,0.2,2125.73,682.23,First Class
+SS-01106,2024-03-18,C-0076,Rohan Khanna,Home Office,Desk,Furniture,Tables,South,Karnataka,7,13683.53,0.0,95784.71,43059.31,First Class
+SS-01107,2025-09-22,C-0059,Ishaan Choudhary,Consumer,Bookcase,Furniture,Storage,South,Karnataka,5,7578.69,0.1,34104.1,13229.55,Standard
+SS-01108,2025-09-01,C-0118,Sanya Das,Corporate,Backpack,Office Supplies,Accessories,North,Haryana,2,1206.49,0.25,1809.74,95.94,Second Class
+SS-01109,2025-01-23,C-0073,Ishaan Joshi,Home Office,Bookcase,Furniture,Storage,North,Punjab,11,12466.96,0.25,102852.42,24723.71,Standard
+SS-01110,2024-06-08,C-0107,Meera Roy,Home Office,Stapler,Office Supplies,Tools,South,Telangana,11,254.06,0.0,2794.66,685.3,First Class
+SS-01111,2025-05-22,C-0064,Neha Mishra,Home Office,Stapler,Office Supplies,Tools,Central,Madhya Pradesh,1,431.6,0.25,323.7,-9.68,Standard
+SS-01112,2025-02-19,C-0090,Yash Singh,Consumer,Chair,Furniture,Chairs,North,Delhi,6,5570.29,0.2,26737.39,5404.03,Standard
+SS-01113,2025-04-07,C-0037,Vihaan Gupta,Corporate,Chair,Furniture,Chairs,North,Delhi,9,7120.73,0.25,48064.93,220.57,Same Day
+SS-01114,2024-07-23,C-0033,Diya Kumar,Consumer,Backpack,Office Supplies,Accessories,Central,Madhya Pradesh,2,1225.91,0.2,1961.46,472.96,Second Class
+SS-01115,2024-10-12,C-0041,Diya Rao,Corporate,Desk,Furniture,Tables,South,Kerala,8,10929.01,0.1,78688.87,28729.75,Second Class
+SS-01116,2025-08-13,C-0145,Aarav Gupta,Home Office,Bookcase,Furniture,Storage,West,Goa,11,13147.3,0.1,130158.27,57871.0,First Class
+SS-01117,2024-05-28,C-0093,Aarav Malhotra,Consumer,Pen Pack,Office Supplies,Writing,South,Kerala,7,317.95,0.02,2181.14,896.99,Same Day
+SS-01118,2024-08-22,C-0112,Sanya Gupta,Consumer,Backpack,Office Supplies,Accessories,South,Telangana,5,1131.14,0.0,5655.7,1325.15,Second Class
+SS-01119,2024-07-17,C-0016,Aditya Kumar,Home Office,Monitor,Technology,Accessories,West,Rajasthan,1,12738.37,0.05,12101.45,3234.86,Second Class
+SS-01120,2025-09-23,C-0118,Priya Jain,Home Office,Bookcase,Furniture,Storage,West,Rajasthan,12,13845.66,0.05,157840.52,62643.56,Second Class
+SS-01121,2024-10-30,C-0087,Sanya Verma,Home Office,Keyboard,Technology,Accessories,East,Bihar,12,1714.4,0.25,15429.6,535.08,Standard
+SS-01122,2024-11-17,C-0083,Arjun Das,Corporate,Printer,Technology,Machines,North,Punjab,12,6488.03,0.2,62285.09,21313.61,First Class
+SS-01123,2025-10-13,C-0142,Arjun Verma,Consumer,Desk,Furniture,Tables,East,Odisha,11,11209.57,0.05,117140.01,44529.34,Same Day
+SS-01124,2025-10-07,C-0034,Rohan Nair,Consumer,Stapler,Office Supplies,Tools,West,Goa,2,641.0,0.2,1025.6,124.28,First Class
+SS-01125,2025-03-14,C-0103,Ira Nair,Consumer,Stapler,Office Supplies,Tools,North,Punjab,12,201.67,0.2,1936.03,222.67,First Class
+SS-01126,2024-09-08,C-0020,Meera Kumar,Corporate,Monitor,Technology,Accessories,East,Odisha,6,17311.38,0.05,98674.87,24987.61,Same Day
+SS-01127,2024-05-27,C-0170,Kabir Malhotra,Home Office,Backpack,Office Supplies,Accessories,East,Bihar,5,1903.91,0.0,9519.55,3408.65,Same Day
+SS-01128,2024-04-23,C-0121,Aditya Kapoor,Home Office,Stapler,Office Supplies,Tools,North,Haryana,5,375.72,0.25,1408.95,158.9,Second Class
+SS-01129,2024-01-24,C-0132,Ira Verma,Corporate,Chair,Furniture,Chairs,South,Kerala,11,5866.75,0.0,64534.25,16659.17,Second Class
+SS-01130,2025-08-16,C-0104,Arjun Mishra,Corporate,Monitor,Technology,Accessories,North,Punjab,12,16825.12,0.2,161521.15,-635.21,Same Day
+SS-01131,2024-09-07,C-0170,Ananya Choudhary,Consumer,Monitor,Technology,Accessories,South,Kerala,4,9488.11,0.0,37952.44,9152.16,Same Day
+SS-01132,2025-04-04,C-0010,Aarav Sharma,Home Office,Bookcase,Furniture,Storage,North,Punjab,9,12105.22,0.0,108946.98,34816.41,Same Day
+SS-01133,2024-03-11,C-0086,Reyansh Khanna,Home Office,Headphones,Technology,Accessories,West,Goa,7,1346.68,0.25,7070.07,-406.28,Second Class
+SS-01134,2025-04-09,C-0044,Ira Rao,Consumer,Phone,Technology,Phones,Central,Madhya Pradesh,6,36847.28,0.1,198975.31,18076.33,Second Class
+SS-01135,2025-06-10,C-0093,Tara Saxena,Home Office,Folder,Office Supplies,Storage,South,Tamil Nadu,3,164.91,0.15,420.52,37.99,Same Day
+SS-01136,2024-06-28,C-0071,Ishaan Malhotra,Consumer,Monitor,Technology,Accessories,West,Gujarat,2,17506.39,0.1,31511.5,11534.42,Standard
+SS-01137,2025-11-25,C-0111,Ananya Joshi,Consumer,Folder,Office Supplies,Storage,North,Uttar Pradesh,5,230.1,0.15,977.92,222.67,Second Class
+SS-01138,2025-06-13,C-0146,Diya Kapoor,Corporate,Printer,Technology,Machines,South,Tamil Nadu,5,14439.18,0.2,57756.72,21398.52,Standard
+SS-01139,2025-10-24,C-0028,Meera Kapoor,Consumer,Laptop,Technology,Computers,South,Tamil Nadu,12,63933.36,0.2,613760.26,106966.18,Second Class
+SS-01140,2025-04-14,C-0108,Arjun Kumar,Home Office,Pen Pack,Office Supplies,Writing,North,Haryana,7,370.41,0.1,2333.58,978.73,First Class
+SS-01141,2025-05-27,C-0176,Ananya Joshi,Home Office,Notebook,Office Supplies,Paper,North,Uttar Pradesh,8,132.67,0.15,902.16,252.16,Same Day
+SS-01142,2025-03-10,C-0100,Aditya Malhotra,Corporate,Folder,Office Supplies,Storage,East,Bihar,10,178.29,0.05,1693.75,691.45,Standard
+SS-01143,2025-03-30,C-0160,Meera Nair,Consumer,Pen Pack,Office Supplies,Writing,North,Haryana,2,146.22,0.15,248.57,50.19,Same Day
+SS-01144,2025-01-25,C-0060,Priya Verma,Home Office,Laptop,Technology,Computers,South,Telangana,5,71119.88,0.05,337819.43,65199.93,Standard
+SS-01145,2024-04-09,C-0021,Aanya Mishra,Home Office,Phone,Technology,Phones,Central,Chhattisgarh,4,18886.26,0.2,60436.03,14631.51,Standard
+SS-01146,2025-09-30,C-0010,Kabir Khanna,Consumer,Pen Pack,Office Supplies,Writing,West,Rajasthan,8,330.4,0.0,2643.2,662.88,Standard
+SS-01147,2025-12-10,C-0155,Priya Rao,Home Office,Keyboard,Technology,Accessories,West,Gujarat,1,2689.65,0.05,2555.17,1216.48,Standard
+SS-01148,2025-05-21,C-0110,Tara Nair,Corporate,Monitor,Technology,Accessories,South,Telangana,3,9658.59,0.2,23180.62,8764.3,Standard
+SS-01149,2025-09-08,C-0107,Sanya Kapoor,Consumer,Stapler,Office Supplies,Tools,North,Haryana,9,675.84,0.1,5474.3,1131.35,Second Class
+SS-01150,2024-03-22,C-0010,Aditya Malhotra,Home Office,Notebook,Office Supplies,Paper,North,Punjab,8,213.44,0.2,1366.02,432.9,Standard
+SS-01151,2025-09-24,C-0014,Sanya Das,Corporate,Pen Pack,Office Supplies,Writing,East,Bihar,12,303.15,0.05,3455.91,774.15,Standard
+SS-01152,2024-06-27,C-0071,Ira Patel,Home Office,Keyboard,Technology,Accessories,North,Haryana,7,831.95,0.02,5707.18,1798.66,First Class
+SS-01153,2025-10-01,C-0171,Reyansh Mishra,Home Office,Notebook,Office Supplies,Paper,South,Tamil Nadu,4,71.48,0.0,285.92,99.8,Same Day
+SS-01154,2024-10-01,C-0127,Kavya Mehta,Corporate,Phone,Technology,Phones,West,Gujarat,4,31643.46,0.0,126573.84,45961.88,Same Day
+SS-01155,2025-06-03,C-0056,Aanya Rao,Home Office,Printer,Technology,Machines,Central,Chhattisgarh,4,14171.93,0.25,42515.79,-612.05,Standard
+SS-01156,2024-10-14,C-0084,Yash Kumar,Home Office,Laptop,Technology,Computers,Central,Madhya Pradesh,8,73490.34,0.0,587922.72,160111.12,Standard
+SS-01157,2024-06-19,C-0086,Rohan Roy,Corporate,Bookcase,Furniture,Storage,South,Tamil Nadu,2,8901.59,0.25,13352.39,-577.77,Second Class
+SS-01158,2024-05-18,C-0072,Dev Mishra,Home Office,Printer,Technology,Machines,South,Telangana,9,9602.68,0.15,73460.5,23383.24,Same Day
+SS-01159,2024-03-06,C-0168,Meera Khanna,Consumer,Phone,Technology,Phones,North,Delhi,11,35223.62,0.2,309967.86,107649.92,First Class
+SS-01160,2025-01-20,C-0115,Dev Das,Corporate,Keyboard,Technology,Accessories,West,Rajasthan,4,3019.25,0.0,12077.0,3113.72,Same Day
+SS-01161,2025-12-18,C-0019,Sanya Mehta,Consumer,Bookcase,Furniture,Storage,West,Gujarat,2,5865.79,0.0,11731.58,5640.78,Second Class
+SS-01162,2025-10-28,C-0147,Meera Bansal,Home Office,Backpack,Office Supplies,Accessories,Central,Chhattisgarh,7,2403.1,0.0,16821.7,7175.98,Second Class
+SS-01163,2024-05-08,C-0131,Diya Khanna,Home Office,Monitor,Technology,Accessories,Central,Chhattisgarh,7,9740.51,0.0,68183.57,28796.04,Same Day
+SS-01164,2025-05-28,C-0124,Aarav Patel,Home Office,Notebook,Office Supplies,Paper,Central,Madhya Pradesh,8,188.76,0.15,1283.57,536.85,Standard
+SS-01165,2024-06-23,C-0111,Meera Khanna,Home Office,Monitor,Technology,Accessories,North,Delhi,1,14058.4,0.2,11246.72,1949.54,Same Day
+SS-01166,2025-02-24,C-0163,Aarav Kumar,Consumer,Monitor,Technology,Accessories,South,Karnataka,10,13327.89,0.0,133278.9,66932.5,First Class
+SS-01167,2025-06-23,C-0037,Rohan Joshi,Corporate,Keyboard,Technology,Accessories,Central,Chhattisgarh,1,2740.06,0.02,2685.26,1309.92,Same Day
+SS-01168,2024-04-06,C-0062,Tara Joshi,Corporate,Laptop,Technology,Computers,South,Tamil Nadu,8,71329.01,0.1,513568.87,223026.55,Second Class
+SS-01169,2024-01-08,C-0167,Vihaan Gupta,Home Office,Laptop,Technology,Computers,East,Odisha,2,75787.17,0.1,136416.91,53982.75,First Class
+SS-01170,2025-05-07,C-0018,Ira Kapoor,Consumer,Notebook,Office Supplies,Paper,South,Karnataka,1,225.54,0.0,225.54,93.1,Same Day
+SS-01171,2025-03-30,C-0001,Priya Nair,Home Office,Laptop,Technology,Computers,East,West Bengal,3,68127.39,0.1,183943.95,42360.39,Same Day
+SS-01172,2024-12-12,C-0141,Meera Mishra,Consumer,Printer,Technology,Machines,North,Haryana,10,6931.74,0.2,55453.92,15149.72,Second Class
+SS-01173,2024-11-29,C-0138,Aanya Saxena,Home Office,Laptop,Technology,Computers,East,West Bengal,10,62310.17,0.0,623101.7,306744.8,First Class
+SS-01174,2025-03-30,C-0076,Ananya Joshi,Home Office,Backpack,Office Supplies,Accessories,North,Haryana,4,2632.73,0.05,10004.37,2319.25,First Class
+SS-01175,2025-01-31,C-0088,Aditya Das,Consumer,Bookcase,Furniture,Storage,North,Haryana,10,11514.17,0.15,97870.44,37611.54,Second Class
+SS-01176,2025-10-01,C-0121,Yash Sharma,Consumer,Laptop,Technology,Computers,West,Maharashtra,4,76607.26,0.25,229821.78,30684.1,Standard
+SS-01177,2025-10-21,C-0060,Kabir Kumar,Home Office,Bookcase,Furniture,Storage,East,Assam,3,12124.37,0.1,32735.8,3283.66,First Class
+SS-01178,2024-06-07,C-0038,Dev Jain,Consumer,Laptop,Technology,Computers,North,Uttar Pradesh,4,54173.69,0.05,205860.02,75780.98,First Class
+SS-01179,2025-12-16,C-0024,Neha Bansal,Corporate,Laptop,Technology,Computers,North,Punjab,4,52503.81,0.25,157511.43,19902.07,Standard
+SS-01180,2024-10-22,C-0112,Neha Bansal,Corporate,Backpack,Office Supplies,Accessories,West,Rajasthan,6,2173.81,0.0,13042.86,4051.32,Same Day
+SS-01181,2025-10-19,C-0018,Ishaan Nair,Home Office,Phone,Technology,Phones,West,Gujarat,5,34545.66,0.02,169273.73,71462.83,First Class
+SS-01182,2024-02-29,C-0088,Neha Kumar,Corporate,Printer,Technology,Machines,Central,Madhya Pradesh,4,14331.42,0.15,48726.83,15891.75,First Class
+SS-01183,2025-12-19,C-0083,Kavya Gupta,Home Office,Headphones,Technology,Accessories,East,Assam,9,5462.45,0.02,48178.81,13825.18,First Class
+SS-01184,2025-02-15,C-0149,Ananya Verma,Corporate,Folder,Office Supplies,Storage,West,Gujarat,4,201.09,0.15,683.71,129.19,Standard
+SS-01185,2024-10-13,C-0065,Arjun Singh,Consumer,Desk,Furniture,Tables,North,Delhi,4,8974.82,0.15,30514.39,10096.47,First Class
+SS-01186,2025-12-09,C-0086,Priya Roy,Home Office,Headphones,Technology,Accessories,Central,Chhattisgarh,1,2700.04,0.0,2700.04,1392.44,Same Day
+SS-01187,2025-01-05,C-0003,Neha Jain,Consumer,Stapler,Office Supplies,Tools,East,Bihar,2,321.02,0.2,513.63,30.55,Standard
+SS-01188,2024-07-03,C-0070,Ishaan Gupta,Consumer,Desk,Furniture,Tables,North,Uttar Pradesh,6,11419.24,0.25,51386.58,11907.24,Standard
+SS-01189,2025-03-24,C-0115,Aanya Das,Home Office,Monitor,Technology,Accessories,West,Maharashtra,12,15265.0,0.2,146544.0,51189.12,Standard
+SS-01190,2024-03-15,C-0053,Aditya Joshi,Home Office,Printer,Technology,Machines,North,Haryana,3,9646.26,0.15,24597.96,7457.1,Same Day
+SS-01191,2025-12-20,C-0168,Yash Gupta,Consumer,Folder,Office Supplies,Storage,Central,Chhattisgarh,2,94.98,0.2,151.97,14.15,First Class
+SS-01192,2024-06-04,C-0061,Ishaan Mehta,Home Office,Backpack,Office Supplies,Accessories,North,Punjab,4,2589.2,0.02,10149.66,4134.02,First Class
+SS-01193,2025-05-19,C-0020,Kabir Mishra,Consumer,Phone,Technology,Phones,West,Goa,12,39249.88,0.0,470998.56,123264.72,Standard
+SS-01194,2025-10-20,C-0062,Reyansh Mishra,Corporate,Phone,Technology,Phones,East,Bihar,3,41582.72,0.02,122253.2,36334.49,Second Class
+SS-01195,2024-10-26,C-0153,Diya Patel,Corporate,Folder,Office Supplies,Storage,South,Karnataka,8,138.85,0.1,999.72,400.28,Same Day
+SS-01196,2025-10-12,C-0180,Arjun Nair,Consumer,Backpack,Office Supplies,Accessories,North,Uttar Pradesh,1,1218.12,0.0,1218.12,393.93,Standard
+SS-01197,2025-07-22,C-0033,Ishaan Jain,Home Office,Keyboard,Technology,Accessories,North,Haryana,9,3242.24,0.15,24803.14,9915.34,First Class
+SS-01198,2024-02-21,C-0051,Sanya Khanna,Consumer,Backpack,Office Supplies,Accessories,East,Assam,9,1667.29,0.15,12754.77,1646.88,Same Day
+SS-01199,2025-03-01,C-0173,Aarav Nair,Consumer,Laptop,Technology,Computers,North,Punjab,9,77139.19,0.25,520689.53,94395.44,Same Day
+SS-01200,2025-03-03,C-0162,Aditya Roy,Consumer,Desk,Furniture,Tables,Central,Madhya Pradesh,7,16941.23,0.05,112659.18,41215.78,First Class
