@@ -67,22 +67,22 @@ Calculate total sales for each state and display the states from highest to lowe
 ## Section 3: HAVING
 
 ### Q052 — Categories with High Sales
-Display categories whose total sales exceed ₹100,000.
+Display categories whose total sales exceed ₹1500000.
 
 ### Q053 — Regions with Profitable Performance
-Find regions whose total profit is greater than ₹10,000.
+Find regions whose total profit is greater than ₹4000000.
 
 ### Q054 — Customer Segments with High Sales
-Display customer segments whose average sales are greater than ₹500.
+Display customer segments whose average sales are greater than ₹65000.
 
 ### Q055 — States with Multiple Orders
-Find states having more than 20 records in the dataset.
+Find states having more than 60 records in the dataset.
 
 ### Q056 — Categories with High Average Profit
-Display categories whose average profit exceeds ₹100.
+Display categories whose average profit exceeds ₹10000.
 
 ### Q057 — High-Performing Region and Segment Combinations
-Find combinations of `Region` and `Segment` whose total sales exceed ₹50,000.
+Find combinations of `Region` and `Segment` whose total sales exceed ₹4,500,000.
 
 ---
 
