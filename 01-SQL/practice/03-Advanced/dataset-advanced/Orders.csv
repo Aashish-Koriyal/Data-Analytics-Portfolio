@@ -1,0 +1,301 @@
+OrderID,CustomerID,OrderDate,OrderStatus,OrderChannel
+O00001,C0044,2025-05-18,Pending,Marketplace
+O00002,C0147,2025-06-08,Completed,Mobile App
+O00003,C0057,2025-09-17,Returned,Marketplace
+O00004,C0094,2024-06-29,Completed,Marketplace
+O00005,C0145,2024-08-20,Returned,Marketplace
+O00006,C0002,2024-05-07,Cancelled,Marketplace
+O00007,C0115,2025-01-07,Returned,Web
+O00008,C0052,2025-02-20,Completed,Marketplace
+O00009,C0005,2024-04-15,Completed,Web
+O00010,C0134,2024-08-08,Completed,Marketplace
+O00011,C0015,2025-07-16,Returned,Marketplace
+O00012,C0071,2025-11-17,Returned,Web
+O00013,C0120,2025-01-02,Returned,Marketplace
+O00014,C0038,2024-02-13,Completed,Marketplace
+O00015,C0143,2024-06-16,Completed,Marketplace
+O00016,C0008,2024-11-04,Pending,Marketplace
+O00017,C0133,2025-07-25,Cancelled,Marketplace
+O00018,C0104,2024-05-16,Returned,Mobile App
+O00019,C0018,2024-03-09,Cancelled,Web
+O00020,C0062,2024-02-23,Cancelled,Mobile App
+O00021,C0089,2025-02-15,Completed,Marketplace
+O00022,C0121,2024-09-14,Returned,Web
+O00023,C0141,2024-12-23,Completed,Web
+O00024,C0099,2024-06-27,Returned,Mobile App
+O00025,C0010,2024-11-01,Returned,Web
+O00026,C0032,2024-06-23,Completed,Marketplace
+O00027,C0057,2024-08-04,Returned,Web
+O00028,C0019,2024-04-17,Completed,Web
+O00029,C0016,2025-02-02,Completed,Web
+O00030,C0046,2024-01-16,Completed,Web
+O00031,C0106,2024-06-03,Completed,Mobile App
+O00032,C0060,2025-03-21,Cancelled,Marketplace
+O00033,C0071,2024-09-03,Completed,Web
+O00034,C0136,2025-03-12,Completed,Web
+O00035,C0034,2024-05-16,Cancelled,Web
+O00036,C0107,2024-05-29,Cancelled,Web
+O00037,C0004,2024-10-13,Completed,Web
+O00038,C0113,2024-04-19,Completed,Mobile App
+O00039,C0118,2024-11-24,Cancelled,Mobile App
+O00040,C0063,2025-11-05,Completed,Mobile App
+O00041,C0021,2025-02-23,Completed,Mobile App
+O00042,C0132,2025-11-04,Pending,Mobile App
+O00043,C0105,2025-09-18,Completed,Mobile App
+O00044,C0084,2024-05-06,Pending,Marketplace
+O00045,C0045,2024-07-25,Pending,Web
+O00046,C0133,2025-05-09,Cancelled,Marketplace
+O00047,C0132,2024-03-18,Pending,Web
+O00048,C0080,2025-12-21,Cancelled,Web
+O00049,C0118,2024-08-10,Completed,Mobile App
+O00050,C0143,2025-12-28,Cancelled,Web
+O00051,C0035,2025-04-19,Completed,Web
+O00052,C0109,2025-06-22,Completed,Marketplace
+O00053,C0087,2024-01-10,Completed,Marketplace
+O00054,C0027,2024-12-21,Returned,Marketplace
+O00055,C0011,2025-03-16,Completed,Mobile App
+O00056,C0120,2025-11-10,Completed,Web
+O00057,C0008,2025-01-13,Pending,Marketplace
+O00058,C0080,2024-04-22,Completed,Mobile App
+O00059,C0113,2025-12-18,Completed,Mobile App
+O00060,C0144,2024-03-19,Completed,Marketplace
+O00061,C0134,2025-10-17,Returned,Web
+O00062,C0059,2024-01-31,Completed,Marketplace
+O00063,C0029,2025-04-26,Completed,Mobile App
+O00064,C0115,2025-11-04,Completed,Web
+O00065,C0074,2025-08-31,Completed,Web
+O00066,C0009,2024-09-27,Completed,Marketplace
+O00067,C0001,2024-07-03,Cancelled,Marketplace
+O00068,C0148,2024-11-30,Pending,Mobile App
+O00069,C0143,2024-11-09,Completed,Web
+O00070,C0131,2025-09-13,Cancelled,Marketplace
+O00071,C0071,2025-12-19,Completed,Web
+O00072,C0095,2025-08-11,Cancelled,Mobile App
+O00073,C0014,2025-12-16,Completed,Mobile App
+O00074,C0114,2025-09-20,Pending,Mobile App
+O00075,C0080,2025-11-10,Returned,Marketplace
+O00076,C0147,2024-09-16,Completed,Mobile App
+O00077,C0138,2025-04-30,Completed,Web
+O00078,C0013,2024-07-19,Returned,Marketplace
+O00079,C0022,2024-04-27,Pending,Marketplace
+O00080,C0043,2025-07-10,Completed,Web
+O00081,C0050,2024-07-12,Completed,Web
+O00082,C0119,2025-10-07,Completed,Web
+O00083,C0037,2024-11-13,Returned,Mobile App
+O00084,C0149,2024-10-24,Cancelled,Marketplace
+O00085,C0074,2025-08-27,Completed,Web
+O00086,C0119,2024-03-30,Returned,Web
+O00087,C0049,2025-08-31,Cancelled,Marketplace
+O00088,C0104,2024-09-17,Pending,Marketplace
+O00089,C0093,2025-05-07,Cancelled,Marketplace
+O00090,C0006,2025-04-01,Returned,Web
+O00091,C0026,2025-02-07,Completed,Web
+O00092,C0067,2025-10-17,Completed,Web
+O00093,C0031,2024-10-29,Returned,Mobile App
+O00094,C0031,2025-04-17,Returned,Mobile App
+O00095,C0142,2025-09-06,Cancelled,Marketplace
+O00096,C0128,2025-08-18,Pending,Mobile App
+O00097,C0088,2024-11-29,Pending,Mobile App
+O00098,C0076,2025-02-16,Completed,Web
+O00099,C0062,2025-01-08,Pending,Mobile App
+O00100,C0121,2024-04-05,Completed,Web
+O00101,C0141,2025-09-06,Cancelled,Web
+O00102,C0121,2024-07-07,Completed,Web
+O00103,C0048,2024-05-26,Completed,Mobile App
+O00104,C0057,2025-11-12,Completed,Marketplace
+O00105,C0100,2025-03-31,Pending,Marketplace
+O00106,C0051,2024-06-04,Completed,Mobile App
+O00107,C0125,2025-04-10,Cancelled,Web
+O00108,C0121,2025-03-20,Cancelled,Web
+O00109,C0035,2024-09-12,Returned,Web
+O00110,C0137,2025-11-04,Completed,Marketplace
+O00111,C0115,2025-08-15,Completed,Marketplace
+O00112,C0024,2024-11-11,Completed,Mobile App
+O00113,C0026,2025-04-19,Completed,Mobile App
+O00114,C0058,2025-06-02,Cancelled,Web
+O00115,C0007,2025-07-03,Completed,Marketplace
+O00116,C0092,2025-02-17,Completed,Marketplace
+O00117,C0112,2024-02-25,Pending,Marketplace
+O00118,C0033,2025-09-05,Cancelled,Marketplace
+O00119,C0100,2024-08-22,Returned,Marketplace
+O00120,C0024,2024-12-29,Cancelled,Mobile App
+O00121,C0148,2025-03-03,Completed,Mobile App
+O00122,C0041,2024-01-26,Completed,Mobile App
+O00123,C0138,2025-11-30,Completed,Mobile App
+O00124,C0132,2025-11-26,Cancelled,Mobile App
+O00125,C0051,2024-05-27,Returned,Marketplace
+O00126,C0062,2025-12-20,Completed,Web
+O00127,C0046,2024-09-25,Cancelled,Marketplace
+O00128,C0046,2024-01-22,Completed,Marketplace
+O00129,C0091,2025-04-26,Returned,Mobile App
+O00130,C0114,2025-04-25,Returned,Marketplace
+O00131,C0016,2025-02-02,Pending,Marketplace
+O00132,C0021,2024-09-25,Cancelled,Marketplace
+O00133,C0082,2025-08-14,Returned,Web
+O00134,C0144,2024-05-10,Cancelled,Marketplace
+O00135,C0137,2025-10-06,Returned,Mobile App
+O00136,C0127,2024-04-04,Cancelled,Web
+O00137,C0140,2025-04-20,Pending,Mobile App
+O00138,C0038,2024-02-15,Completed,Marketplace
+O00139,C0048,2025-04-24,Cancelled,Mobile App
+O00140,C0010,2024-08-27,Returned,Marketplace
+O00141,C0079,2025-04-07,Completed,Mobile App
+O00142,C0006,2025-11-27,Cancelled,Mobile App
+O00143,C0052,2025-04-14,Cancelled,Mobile App
+O00144,C0018,2024-08-05,Pending,Web
+O00145,C0092,2025-04-05,Returned,Mobile App
+O00146,C0086,2024-08-16,Completed,Web
+O00147,C0062,2024-02-08,Completed,Mobile App
+O00148,C0129,2025-09-27,Pending,Marketplace
+O00149,C0046,2024-08-07,Pending,Web
+O00150,C0007,2024-03-10,Completed,Mobile App
+O00151,C0058,2025-02-28,Completed,Web
+O00152,C0082,2024-10-29,Completed,Marketplace
+O00153,C0116,2025-04-22,Cancelled,Marketplace
+O00154,C0009,2025-06-20,Completed,Mobile App
+O00155,C0072,2025-06-04,Returned,Marketplace
+O00156,C0038,2024-04-19,Completed,Mobile App
+O00157,C0047,2025-08-08,Returned,Marketplace
+O00158,C0119,2025-01-08,Completed,Mobile App
+O00159,C0023,2025-03-22,Returned,Web
+O00160,C0045,2025-04-28,Completed,Marketplace
+O00161,C0074,2024-02-27,Completed,Mobile App
+O00162,C0037,2024-04-05,Cancelled,Mobile App
+O00163,C0013,2025-05-16,Completed,Mobile App
+O00164,C0033,2024-06-09,Returned,Web
+O00165,C0062,2025-07-23,Completed,Web
+O00166,C0029,2024-03-26,Pending,Mobile App
+O00167,C0007,2025-11-27,Returned,Marketplace
+O00168,C0061,2024-08-11,Pending,Marketplace
+O00169,C0117,2025-06-25,Pending,Mobile App
+O00170,C0132,2024-12-07,Pending,Web
+O00171,C0075,2024-07-23,Cancelled,Mobile App
+O00172,C0091,2025-09-03,Cancelled,Web
+O00173,C0109,2024-03-28,Completed,Marketplace
+O00174,C0009,2025-08-08,Completed,Mobile App
+O00175,C0109,2025-11-29,Completed,Web
+O00176,C0092,2025-06-08,Completed,Mobile App
+O00177,C0030,2024-11-05,Cancelled,Mobile App
+O00178,C0002,2025-07-24,Cancelled,Mobile App
+O00179,C0132,2025-03-14,Completed,Marketplace
+O00180,C0023,2024-09-21,Completed,Web
+O00181,C0014,2024-06-27,Completed,Marketplace
+O00182,C0032,2025-08-20,Returned,Web
+O00183,C0127,2025-02-14,Completed,Web
+O00184,C0059,2024-08-02,Pending,Mobile App
+O00185,C0030,2024-03-09,Cancelled,Web
+O00186,C0105,2024-06-13,Completed,Mobile App
+O00187,C0031,2025-05-09,Cancelled,Mobile App
+O00188,C0041,2025-12-14,Completed,Mobile App
+O00189,C0095,2025-05-28,Completed,Web
+O00190,C0108,2024-11-12,Returned,Marketplace
+O00191,C0136,2025-05-18,Returned,Mobile App
+O00192,C0061,2025-09-02,Completed,Mobile App
+O00193,C0106,2024-01-29,Completed,Mobile App
+O00194,C0078,2025-09-20,Completed,Marketplace
+O00195,C0102,2025-02-06,Completed,Mobile App
+O00196,C0017,2024-08-12,Completed,Web
+O00197,C0115,2024-04-10,Completed,Marketplace
+O00198,C0038,2024-03-28,Completed,Mobile App
+O00199,C0136,2025-11-01,Completed,Marketplace
+O00200,C0117,2024-02-11,Completed,Marketplace
+O00201,C0113,2025-10-14,Completed,Mobile App
+O00202,C0037,2024-06-15,Cancelled,Mobile App
+O00203,C0022,2025-09-19,Completed,Mobile App
+O00204,C0089,2024-05-23,Completed,Marketplace
+O00205,C0034,2024-03-28,Completed,Web
+O00206,C0091,2025-01-03,Returned,Web
+O00207,C0087,2025-11-10,Completed,Mobile App
+O00208,C0143,2025-01-28,Completed,Mobile App
+O00209,C0070,2025-08-17,Returned,Mobile App
+O00210,C0120,2024-08-19,Completed,Web
+O00211,C0013,2024-06-12,Completed,Web
+O00212,C0043,2024-03-05,Cancelled,Marketplace
+O00213,C0103,2025-06-21,Completed,Marketplace
+O00214,C0057,2025-04-23,Completed,Web
+O00215,C0120,2025-11-22,Returned,Web
+O00216,C0099,2024-07-02,Returned,Web
+O00217,C0096,2024-03-25,Pending,Web
+O00218,C0026,2025-04-14,Pending,Web
+O00219,C0014,2025-10-04,Cancelled,Marketplace
+O00220,C0031,2024-07-30,Cancelled,Mobile App
+O00221,C0049,2025-02-02,Cancelled,Web
+O00222,C0064,2024-04-14,Returned,Marketplace
+O00223,C0143,2025-06-12,Completed,Marketplace
+O00224,C0058,2025-03-21,Cancelled,Marketplace
+O00225,C0061,2025-11-13,Returned,Web
+O00226,C0134,2024-04-12,Pending,Mobile App
+O00227,C0003,2024-05-12,Completed,Mobile App
+O00228,C0096,2025-11-25,Returned,Mobile App
+O00229,C0117,2024-10-18,Completed,Mobile App
+O00230,C0078,2025-08-21,Pending,Web
+O00231,C0113,2025-02-06,Returned,Marketplace
+O00232,C0088,2025-06-05,Returned,Marketplace
+O00233,C0078,2025-01-12,Completed,Marketplace
+O00234,C0027,2025-05-02,Cancelled,Marketplace
+O00235,C0127,2024-09-22,Completed,Web
+O00236,C0076,2024-06-25,Completed,Web
+O00237,C0123,2024-12-01,Returned,Marketplace
+O00238,C0119,2024-10-02,Completed,Mobile App
+O00239,C0058,2025-12-16,Completed,Mobile App
+O00240,C0098,2025-08-29,Returned,Marketplace
+O00241,C0099,2025-06-27,Returned,Marketplace
+O00242,C0115,2025-03-05,Completed,Mobile App
+O00243,C0130,2024-04-27,Completed,Mobile App
+O00244,C0110,2024-11-19,Returned,Web
+O00245,C0030,2025-03-13,Completed,Marketplace
+O00246,C0130,2024-08-28,Cancelled,Marketplace
+O00247,C0101,2024-10-09,Pending,Mobile App
+O00248,C0067,2025-02-19,Pending,Web
+O00249,C0015,2025-05-07,Completed,Mobile App
+O00250,C0001,2024-08-06,Completed,Marketplace
+O00251,C0138,2024-08-22,Pending,Marketplace
+O00252,C0094,2025-05-28,Cancelled,Mobile App
+O00253,C0102,2025-02-17,Completed,Mobile App
+O00254,C0137,2025-12-01,Cancelled,Web
+O00255,C0097,2024-10-14,Completed,Mobile App
+O00256,C0145,2025-10-03,Returned,Web
+O00257,C0117,2025-12-23,Pending,Web
+O00258,C0017,2024-07-29,Returned,Mobile App
+O00259,C0057,2024-05-15,Completed,Web
+O00260,C0012,2025-05-18,Completed,Marketplace
+O00261,C0036,2024-09-07,Completed,Web
+O00262,C0129,2024-07-12,Returned,Marketplace
+O00263,C0145,2024-04-23,Completed,Marketplace
+O00264,C0108,2025-01-12,Completed,Web
+O00265,C0146,2024-03-25,Cancelled,Mobile App
+O00266,C0023,2024-12-04,Completed,Marketplace
+O00267,C0101,2024-04-07,Pending,Web
+O00268,C0133,2024-06-07,Cancelled,Web
+O00269,C0076,2024-08-18,Completed,Marketplace
+O00270,C0136,2025-07-12,Cancelled,Marketplace
+O00271,C0107,2024-12-04,Cancelled,Web
+O00272,C0086,2024-12-16,Pending,Marketplace
+O00273,C0112,2024-08-11,Completed,Mobile App
+O00274,C0019,2024-08-26,Cancelled,Web
+O00275,C0087,2025-07-29,Returned,Web
+O00276,C0061,2024-06-11,Pending,Web
+O00277,C0079,2025-05-14,Pending,Mobile App
+O00278,C0106,2024-03-16,Completed,Mobile App
+O00279,C0147,2024-02-17,Completed,Mobile App
+O00280,C0040,2024-12-20,Completed,Marketplace
+O00281,C0004,2024-06-09,Completed,Marketplace
+O00282,C0116,2024-06-14,Completed,Marketplace
+O00283,C0140,2024-03-04,Completed,Web
+O00284,C0014,2025-03-21,Completed,Web
+O00285,C0045,2025-12-20,Completed,Web
+O00286,C0124,2025-04-09,Completed,Marketplace
+O00287,C0051,2025-02-08,Pending,Marketplace
+O00288,C0008,2025-06-01,Completed,Web
+O00289,C0082,2024-01-13,Pending,Marketplace
+O00290,C0073,2024-03-09,Pending,Web
+O00291,C0023,2024-09-28,Cancelled,Web
+O00292,C0024,2025-11-26,Completed,Marketplace
+O00293,C0076,2025-10-06,Pending,Web
+O00294,C0081,2025-08-08,Completed,Mobile App
+O00295,C0115,2024-08-30,Completed,Marketplace
+O00296,C0097,2024-11-20,Pending,Mobile App
+O00297,C0021,2024-07-23,Pending,Marketplace
+O00298,C0130,2025-02-09,Cancelled,Mobile App
+O00299,C0150,2025-12-19,Completed,Mobile App
+O00300,C0069,2024-05-20,Completed,Mobile App
